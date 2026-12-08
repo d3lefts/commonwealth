@@ -16,6 +16,7 @@
 <script defer src="commonwealth-shell.js"></script>
 <script type="module" src="commonwealth-warrant.mjs"></script>
 <script type="module" src="commonwealth-legislative-stress.mjs"></script>
+<script type="module" src="commonwealth-legal-integrity.mjs"></script>
 <title>The Warrant — Commonwealth</title>
 </head>
 <body class="cw-warrant">
@@ -24,7 +25,7 @@
 <header class="header"><div class="wrap header-inner">
   <a href="commonwealth.html" class="brand" aria-label="Commonwealth civic home"><span class="cw-warrant-mark" aria-hidden="true">✦</span><span class="brand-copy">COMMONWEALTH <span>A MORE INFORMED REPUBLIC</span></span></a>
   <button type="button" class="menu-toggle" id="menu-button" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation">MENU +</button>
-  <nav class="nav" id="site-nav" aria-label="Commonwealth navigation"><a href="commonwealth.html">The Republic</a><a href="#three-layers">How it works</a><a href="#warrant-case">Explore a case</a><a href="#status-guide">Evidence status</a><a href="#budget-warrant">Budget example</a><a class="nav-call" href="commonwealth-browser/index.html#cwui-assurance">Technical checker ↗</a></nav>
+  <nav class="nav" id="site-nav" aria-label="Commonwealth navigation"><a href="commonwealth.html">The Republic</a><a href="#three-layers">How it works</a><a href="#warrant-case">Explore a case</a><a href="#legal-integrity">Legal integrity</a><a href="#status-guide">Evidence status</a><a href="#budget-warrant">Budget example</a><a class="nav-call" href="commonwealth-browser/index.html#cwui-assurance">Technical checker ↗</a></nav>
 </div></header>
 <main id="main">
 <section class="cw-warrant-hero wrap" aria-labelledby="warrant-title">
@@ -98,6 +99,31 @@
       <p>Research inspiration: Alan Yahya, Lexifina, <a href="https://lexifina.com/blog/formalizing-the-us-tax-code">Formalizing the US tax code</a> and <a href="https://lexifina.com/blog/one-master-equation-for-all-global-tax">One master equation for all global tax</a>. Commonwealth's implementation is original; no tax model or certification is imported.</p>
     </div>
   </div>
+</section>
+<section id="legal-integrity" class="cw-warrant-case wrap" aria-labelledby="legal-integrity-heading">
+  <p class="cw-warrant-kicker">THE WARRANT / LEGISLATIVE INTEGRITY</p>
+  <h2 id="legal-integrity-heading">Inspect the law an amendment would leave behind.</h2>
+  <p>A proposal can change more than its own words. Removing a section may invalidate other provisions that depend on it. The following exercise separates a repeatable structural check from the legal interpretation and democratic decision that must follow.</p>
+  <div class="cw-warrant-grid">
+    <article><span>01 / BEFORE</span><h3>Freeze the baseline</h3><p>Record a source version, provision identities and explicit references before editing.</p></article>
+    <article><span>02 / AFTER</span><h3>Compare the result</h3><p>Apply the proposed change and examine broken dependencies, including provisions not directly amended.</p></article>
+    <article><span>03 / REVIEW</span><h3>Explain and challenge</h3><p>Keep structural findings, interpretive objections, official records and kernel-checked evidence distinct. Humans decide whether and how to repair the text.</p></article>
+  </div>
+  <div class="cw-warrant-board"><div class="cw-warrant-view">
+    <h3>Try the amendment</h3><p>Three invented provisions in a closed register. No real law or official legislative action.</p>
+    <p><label for="cw-lint-choice">Amendment scenario</label> <select id="cw-lint-choice"><option value="original">Original register</option><option value="delete" selected>Delete section 2 without updating references</option><option value="repair">Replace section 2 and explicitly update both references</option></select></p>
+    <pre id="cw-lint-register" style="white-space:pre-wrap;overflow-wrap:anywhere">R1 and R3 refer to removed provision R2.</pre>
+    <p id="cw-lint-output" role="status" aria-live="polite">Two dangling references in the fictional closed register.</p>
+    <details><summary>Inspect the technical-check Warrant</summary><pre id="cw-lint-receipt" style="white-space:pre-wrap;overflow-wrap:anywhere">Local deterministic check; no legal authority.</pre></details>
+    <p><strong>Scope:</strong> local JavaScript structural replay only, not a Lean proof; missing references outside a complete source set are unresolved coverage, not established defects.</p>
+  </div></div>
+  <div class="cw-warrant-board"><div class="cw-warrant-view">
+    <p class="cw-warrant-kicker">EXTERNAL RESEARCH / VERSIONED SNAPSHOT</p><h3>Legal integrity at federal scale</h3>
+    <p>Alan Yahya and Lexifina's <a href="https://lexifina.com/blog/logical-errors-in-us-law">December 5, 2026 research</a> distinguishes formal structural proofs, mechanical findings and reviewed readings. Commonwealth preserves those evidence categories instead of presenting them all as certified.</p>
+    <div class="cw-warrant-grid"><article><span>UPSTREAM-REPORTED PROVED</span><h3>26,199</h3><p>Not independently replayed here.</p></article><article><span>UPSTREAM MECHANICAL</span><h3>7,577</h3><p>Checks or official records; not proof claims.</p></article><article><span>UPSTREAM READING</span><h3>31,512</h3><p>Reviewed interpretations; not kernel proofs.</p></article></div>
+    <p>Source snapshot: 65,288 upstream-reported records, retrieved December 7, 2026. Counts are for the pinned repository summary, not the earlier article. No Commonwealth legal verification of the corpus is claimed.</p>
+    <p><a href="https://github.com/lexifina/lean-us-law/blob/d4b263e6bcf15c8686a10246fb8ef3e392c2b04a/results/summary.json">Pinned upstream summary</a> · <a href="commonwealth-legal-source.json">Download source metadata and summary JSON</a> · <a href="https://github.com/lexifina/lean-us-law/blob/d4b263e6bcf15c8686a10246fb8ef3e392c2b04a/LICENSE">CC0 license</a> · <a href="https://lexifina.com/watch/us-law-errors">Explore upstream findings</a></p>
+  </div></div>
 </section>
 <section id="status-guide" class="cw-warrant-guide wrap" aria-labelledby="status-title">
   <p class="cw-warrant-kicker">STATUS VOCABULARY / DO NOT CONFUSE EVIDENCE WITH AUTHORITY</p>

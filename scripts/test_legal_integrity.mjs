@@ -1,0 +1,17 @@
+import assert from "node:assert/strict";
+import fs from "node:fs";
+import {simulate,lint,inspect} from "../site/commonwealth-legal-integrity.mjs";
+assert.deepEqual(inspect("original").after,[]);
+assert.deepEqual(inspect("delete").after,[{kind:"dangling-reference",site:"R1",target:"R2"},{kind:"dangling-reference",site:"R3",target:"R2"}]);
+assert.deepEqual(inspect("repair").after,[]);
+assert.equal(lint(simulate("delete")).every(x=>x.kind==="unresolved-coverage"),true);
+assert.throws(()=>simulate("other"),RangeError);
+const duplicate=[{id:"a",designation:"1",refs:[]},{id:"b",designation:"1",refs:[]}];
+assert.deepEqual(lint(duplicate,{closed:true}),[{kind:"duplicate-designation",site:"b",target:"1"}]);
+assert.equal(inspect("repair").semanticReview,"NOT_PERFORMED");
+assert.equal(inspect("repair").legalAuthority,"NOT_ESTABLISHED");
+const s=JSON.parse(fs.readFileSync(new URL("../site/commonwealth-legal-source.json",import.meta.url),"utf8"));
+assert.equal(s.assurance,"EXTERNAL_REPORTED_NOT_REPLAYED");
+for(const group of [s.summary.by_family,s.summary.by_basis])assert.equal(Object.values(group).reduce((a,b)=>a+b,0),s.summary.faults);
+assert.equal(s.summary.rows.reduce((a,b)=>a+b.faults,0),s.summary.faults);
+console.log("PASS: fictional structural regression and external aggregate consistency; no legal or kernel certification.");

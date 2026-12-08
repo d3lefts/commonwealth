@@ -188,16 +188,16 @@
       "source_sha256": "d50a769ae69fab83db927b07779fb38b952d7556760168dba9a8f28ca4257a7f"
     },
     "commonwealth.html": {
-      "published_sha256": "3035a8a617deded60d285b9dc9351b10cfba5fdad8ba387f16c62d3cd767fe27",
+      "published_sha256": "7d49ab38cb0a199205965f82199566fe53f4bd82b84c4d2dba3cfd891c078ba3",
       "source_sha256": "be7cab3eb313c0e1daa6fc356eaaaf940eb61f846c4f56c0f2a642b760c5af82",
-      "independent_site_edit": "2026-11-24: original legislative stress-test integration; historical source hash retained."
+      "independent_site_edit": "2026-12-07: legal integrity integration; historical source hash retained."
     },
     "index.html": {
       "source_sha256": "5acb3fdf39076b76626e31975fbbb32bddf78c5e8acd83d7d5230a0a46dc6dac",
-      "published_sha256": "3035a8a617deded60d285b9dc9351b10cfba5fdad8ba387f16c62d3cd767fe27",
+      "published_sha256": "7d49ab38cb0a199205965f82199566fe53f4bd82b84c4d2dba3cfd891c078ba3",
       "source_repository": "d3lefts/commonwealth",
       "provenance_scope": "independent product-owned asset; not part of historical NIGHTFALL source commit",
-      "independent_site_edit": "2026-11-24: original legislative stress-test integration; historical source hash retained."
+      "independent_site_edit": "2026-12-07: legal integrity integration; historical source hash retained."
     },
     "journey.html": {
       "source_sha256": "cb1ad3f9ff322f9d6fb35935b408c1259255fd15bbb9f5eab88f98a80566d656",
@@ -235,11 +235,11 @@
     },
     "commonwealth-warrant.html": {
       "source_sha256": "b3e331a474c6b911a4881472eacc53db1167f1bd9574bd3ee82d00d45384bf75",
-      "published_sha256": "8ac713581b9174f2c4548bcec4df81460a08d875335222d66411409d87a40b08",
+      "published_sha256": "fe652686050f29c47233b6431b24a67caadc45547fd050762f0b41c16d93e9e1",
       "source_repository": "d3lefts/d3lefts",
       "source_ref": "1eac242d5b6250b50ee4d0d05e8e38aaadf08ca9",
       "provenance_scope": "Fictional Warrant legal-evidence interface, independently released by Commonwealth",
-      "independent_site_edit": "2026-11-24: legislative stress test and scoped Lean verification evidence; historical source hash retained."
+      "independent_site_edit": "2026-12-07: legal integrity integration; historical source hash retained."
     },
     "commonwealth-warrant.css": {
       "source_sha256": "7ef02ca1ba4f87a84fbf9810c04db1993cd4ea0efa28cb83082d2c241fc05205",
@@ -289,6 +289,18 @@
       "published_sha256": "d497d67b341c5092e045b48c4d77ae5dc44cc6483ab5f9a1172b2062c0e8e642",
       "source_repository": "d3lefts/commonwealth",
       "provenance_scope": "Original fictional Commonwealth legislative stress test; Lexifina contributed research concepts only."
+    },
+    "commonwealth-legal-integrity.mjs": {
+      "source_sha256": "75f237dddb68f30ed990222b8bcc49b0e8b488fa065c992af43d6b52132c9716",
+      "published_sha256": "75f237dddb68f30ed990222b8bcc49b0e8b488fa065c992af43d6b52132c9716",
+      "source_repository": "d3lefts/commonwealth",
+      "provenance_scope": "Original Commonwealth fictional structural checker"
+    },
+    "commonwealth-legal-source.json": {
+      "source_sha256": "874e7b37dd43357b602aa4bd70efc4ba6446aadd540ca75b16ea1addbc782eb4",
+      "published_sha256": "874e7b37dd43357b602aa4bd70efc4ba6446aadd540ca75b16ea1addbc782eb4",
+      "source_repository": "d3lefts/commonwealth",
+      "provenance_scope": "CC0 upstream summary with pinned source and external-only assurance"
     }
   },
   "format": "commonwealth-static-release/v1",
