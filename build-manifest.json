@@ -235,11 +235,11 @@
     },
     "commonwealth-warrant.html": {
       "source_sha256": "b3e331a474c6b911a4881472eacc53db1167f1bd9574bd3ee82d00d45384bf75",
-      "published_sha256": "af16ce02f9a029d57e657bb1d9d6a46ebd86ab3aa57e12a40fc2b497461590b0",
+      "published_sha256": "da1de87adc3db64c7d2d9a637863e868551c66bf9248fbeb06781871835ea51d",
       "source_repository": "d3lefts/d3lefts",
       "source_ref": "1eac242d5b6250b50ee4d0d05e8e38aaadf08ca9",
       "provenance_scope": "Fictional Warrant legal-evidence interface, independently released by Commonwealth",
-      "independent_site_edit": "2026-12-07: individual record and theorem source linkage; plain public terminology."
+      "independent_site_edit": "Full pinned federal findings, lazy local search and detail shards."
     },
     "commonwealth-warrant.css": {
       "source_sha256": "7ef02ca1ba4f87a84fbf9810c04db1993cd4ea0efa28cb83082d2c241fc05205",
@@ -304,10 +304,10 @@
     },
     "commonwealth-legal-findings.mjs": {
       "source_sha256": "3062b5ceb369d245eba3cbfaebb4ad035677991ca3c7f46706ad0229bea417f4",
-      "published_sha256": "a0be44315ec27e119838151802173ab6f3f2f76bd4fc8db314218fd482881c83",
+      "published_sha256": "14bef2560d227d29986f53c5d6275ef09271a4913d4a8be5bd5a5f5ba4868454",
       "source_repository": "d3lefts/commonwealth",
       "provenance_scope": "Original local explorer",
-      "independent_site_edit": "2026-12-07: individual record and theorem source linkage; plain public terminology."
+      "independent_site_edit": "Full pinned federal findings, lazy local search and detail shards."
     },
     "commonwealth-legal-findings-data.mjs": {
       "source_sha256": "a38dc358116b2619bbfc25de1a118e7c6a96ca75abcefafb0b22af02a614fb45",
@@ -315,6 +315,1840 @@
       "source_repository": "d3lefts/commonwealth",
       "provenance_scope": "Pinned CC0 upstream result rows, not independently replayed",
       "independent_site_edit": "2026-12-07: individual record and theorem source linkage; plain public terminology."
+    },
+    "legal-findings/catalog.json": {
+      "source_sha256": "3fcca4036e1a551d3122c0d03c6dd8e30a60699f3ebc91651282cfeaec90a629",
+      "published_sha256": "3fcca4036e1a551d3122c0d03c6dd8e30a60699f3ebc91651282cfeaec90a629",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/index-logic.json": {
+      "source_sha256": "374cfaf3eeff4114faafbca1c6e843e9e94ca64aa167ba37822d14491dff24c9",
+      "published_sha256": "374cfaf3eeff4114faafbca1c6e843e9e94ca64aa167ba37822d14491dff24c9",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/index-numbering.json": {
+      "source_sha256": "2e97eb34eb88125cf65a2acd532ee196a049e0a9198d760dd46bf42fd36d91ee",
+      "published_sha256": "2e97eb34eb88125cf65a2acd532ee196a049e0a9198d760dd46bf42fd36d91ee",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/index-outdated.json": {
+      "source_sha256": "b3794b44387a488c60eeba6a5bf8d9cf5689681f48e7155f1e4c641ab9efb852",
+      "published_sha256": "b3794b44387a488c60eeba6a5bf8d9cf5689681f48e7155f1e4c641ab9efb852",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/index-reference.json": {
+      "source_sha256": "b143d602e1deb6e31d9bb79691b4026b4808df02f7079e228eaa70b70d3ac069",
+      "published_sha256": "b143d602e1deb6e31d9bb79691b4026b4808df02f7079e228eaa70b70d3ac069",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/index-wording.json": {
+      "source_sha256": "d74008465d9430a0e4839060f4f4f38d7ba57006c03db8e8205f636b64d19e0e",
+      "published_sha256": "d74008465d9430a0e4839060f4f4f38d7ba57006c03db8e8205f636b64d19e0e",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-00.json": {
+      "source_sha256": "3defe32a2e9eb3dbf654c77628c715d1e32e84e38cd47d44ee60bc0cfc7b00ab",
+      "published_sha256": "3defe32a2e9eb3dbf654c77628c715d1e32e84e38cd47d44ee60bc0cfc7b00ab",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-01.json": {
+      "source_sha256": "45d36eb80138f6f85cce5920171935aeae535b6553c769e482c900e565c4ffdf",
+      "published_sha256": "45d36eb80138f6f85cce5920171935aeae535b6553c769e482c900e565c4ffdf",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-02.json": {
+      "source_sha256": "7d5b1323f24e1bd74d48ba0127bd902b2b028bb24d2d0c0066653f53a67ee475",
+      "published_sha256": "7d5b1323f24e1bd74d48ba0127bd902b2b028bb24d2d0c0066653f53a67ee475",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-03.json": {
+      "source_sha256": "e18d5d03b0b666a03a01627a641d1a4ce3e3411c3d320fd8635178fce0652e0d",
+      "published_sha256": "e18d5d03b0b666a03a01627a641d1a4ce3e3411c3d320fd8635178fce0652e0d",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-04.json": {
+      "source_sha256": "1e9f4a468ac6f2a24623aca77b29b737fc5c7c64c62db67e10439203352b1980",
+      "published_sha256": "1e9f4a468ac6f2a24623aca77b29b737fc5c7c64c62db67e10439203352b1980",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-05.json": {
+      "source_sha256": "494dfd3834cd78001ce38ae730f1de25ed6af8d3d430ac6c25b257c509f00489",
+      "published_sha256": "494dfd3834cd78001ce38ae730f1de25ed6af8d3d430ac6c25b257c509f00489",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-06.json": {
+      "source_sha256": "042612f4a30bfd9f02955987be1ed0eb9ee1cc57442216b993520ecdd2f3e990",
+      "published_sha256": "042612f4a30bfd9f02955987be1ed0eb9ee1cc57442216b993520ecdd2f3e990",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-07.json": {
+      "source_sha256": "5b5f9532f5608905298feb9c2c6ee9aee4d9695740b9034b6ad8c210ca784b57",
+      "published_sha256": "5b5f9532f5608905298feb9c2c6ee9aee4d9695740b9034b6ad8c210ca784b57",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-08.json": {
+      "source_sha256": "941b143f208e81cf4ee202e9182d2caf000fc2a5b89599e2ccb0f318c830f4b9",
+      "published_sha256": "941b143f208e81cf4ee202e9182d2caf000fc2a5b89599e2ccb0f318c830f4b9",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-09.json": {
+      "source_sha256": "b2b669fea6cfc13ec3b5c366845b7b899879b8690883d45ae72acf5f955df7bf",
+      "published_sha256": "b2b669fea6cfc13ec3b5c366845b7b899879b8690883d45ae72acf5f955df7bf",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-0a.json": {
+      "source_sha256": "08b1d6f1ce3715e708559171c07498c3c3f83a0a734fd0583bd0c0443d966ddc",
+      "published_sha256": "08b1d6f1ce3715e708559171c07498c3c3f83a0a734fd0583bd0c0443d966ddc",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-0b.json": {
+      "source_sha256": "32b4896eeb79caea5dbcf2907d5905f6fd4cc65edabe824ce9a668fbd53901de",
+      "published_sha256": "32b4896eeb79caea5dbcf2907d5905f6fd4cc65edabe824ce9a668fbd53901de",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-0c.json": {
+      "source_sha256": "5b553d074ce436e9dcd7159f2e59c20449757ddac8c3f15a2bbafb5235ffadaf",
+      "published_sha256": "5b553d074ce436e9dcd7159f2e59c20449757ddac8c3f15a2bbafb5235ffadaf",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-0d.json": {
+      "source_sha256": "4daca029b61d9b2ad1ce3bdd700c1eb0bd7eaadc8bc6c9db65d57c5f5370539b",
+      "published_sha256": "4daca029b61d9b2ad1ce3bdd700c1eb0bd7eaadc8bc6c9db65d57c5f5370539b",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-0e.json": {
+      "source_sha256": "9337aa5b82b6b1d61df4ecf5d5194de8579458354e4ce6843dee38df7cbd5531",
+      "published_sha256": "9337aa5b82b6b1d61df4ecf5d5194de8579458354e4ce6843dee38df7cbd5531",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-0f.json": {
+      "source_sha256": "e6368619045ad8ac9302d8a1a52c919bd03a8af88a4573301af70c05bbb898e7",
+      "published_sha256": "e6368619045ad8ac9302d8a1a52c919bd03a8af88a4573301af70c05bbb898e7",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-10.json": {
+      "source_sha256": "1a855a53c14b81b34148e5d2f63faf57ee37f2137f0074b63ac19c1f81d37bbc",
+      "published_sha256": "1a855a53c14b81b34148e5d2f63faf57ee37f2137f0074b63ac19c1f81d37bbc",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-11.json": {
+      "source_sha256": "7e44596c6ec53fe2cc49c25775644275b56cd8bab3710593b9c1bd06b4d20f1f",
+      "published_sha256": "7e44596c6ec53fe2cc49c25775644275b56cd8bab3710593b9c1bd06b4d20f1f",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-12.json": {
+      "source_sha256": "53db67f2b6f503e4059fb7e6581bf14717d6727a2ecac4484ec2e3e837edcccb",
+      "published_sha256": "53db67f2b6f503e4059fb7e6581bf14717d6727a2ecac4484ec2e3e837edcccb",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-13.json": {
+      "source_sha256": "2553f0e8e02b01c3823c1b96edbb808e14354b909a265ddfaa86174807bc1bd5",
+      "published_sha256": "2553f0e8e02b01c3823c1b96edbb808e14354b909a265ddfaa86174807bc1bd5",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-14.json": {
+      "source_sha256": "9e05235f36771ee1a975c2bb6bd619b64a2ed987aa1b693106816118fc8c1d47",
+      "published_sha256": "9e05235f36771ee1a975c2bb6bd619b64a2ed987aa1b693106816118fc8c1d47",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-15.json": {
+      "source_sha256": "b52d4c16506f821f2ca2f8d1b7bb56903875363b51c74404e4787c965b722e36",
+      "published_sha256": "b52d4c16506f821f2ca2f8d1b7bb56903875363b51c74404e4787c965b722e36",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-16.json": {
+      "source_sha256": "2b8346e64cd8c92133b0394b6c05ef430cd38f7c8109776fb2635c6a4987dadb",
+      "published_sha256": "2b8346e64cd8c92133b0394b6c05ef430cd38f7c8109776fb2635c6a4987dadb",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-17.json": {
+      "source_sha256": "d627c0c0f46d72e428502616e7f9a73519828c7b8bf644c721dc2abf4b4fee2a",
+      "published_sha256": "d627c0c0f46d72e428502616e7f9a73519828c7b8bf644c721dc2abf4b4fee2a",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-18.json": {
+      "source_sha256": "152293235a580db328354b2ba47b5977b54e1f81e5095112871f77be0ea3b912",
+      "published_sha256": "152293235a580db328354b2ba47b5977b54e1f81e5095112871f77be0ea3b912",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-19.json": {
+      "source_sha256": "675dbe3c27788f88ce87314641cd6aaf57a36bf048317c6e8a68d3c79674ce50",
+      "published_sha256": "675dbe3c27788f88ce87314641cd6aaf57a36bf048317c6e8a68d3c79674ce50",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-1a.json": {
+      "source_sha256": "d7e3ecc18a701445cc49df5d300b35f1353d08786d67a9a56f1297582934f425",
+      "published_sha256": "d7e3ecc18a701445cc49df5d300b35f1353d08786d67a9a56f1297582934f425",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-1b.json": {
+      "source_sha256": "36a491cb38ce55f27929adb01ef1e6d8f06836e617afe020cd782d6bade4963e",
+      "published_sha256": "36a491cb38ce55f27929adb01ef1e6d8f06836e617afe020cd782d6bade4963e",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-1c.json": {
+      "source_sha256": "2406d143b7915eefa44a65ed29709f7b07930349a821ba62dca114d77e52184b",
+      "published_sha256": "2406d143b7915eefa44a65ed29709f7b07930349a821ba62dca114d77e52184b",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-1d.json": {
+      "source_sha256": "1d7cd14abc657058f6aabeeda52007f115da12c7a497ca9563b4d31f93a748e3",
+      "published_sha256": "1d7cd14abc657058f6aabeeda52007f115da12c7a497ca9563b4d31f93a748e3",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-1e.json": {
+      "source_sha256": "34fc2a95e54c5cfc4131519b05d8d7247f65057d91876fe87d9613e0139f8fde",
+      "published_sha256": "34fc2a95e54c5cfc4131519b05d8d7247f65057d91876fe87d9613e0139f8fde",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-1f.json": {
+      "source_sha256": "05d55c2590ff24b73560f339c79953d84da2830316aa068f0706ddc1ca7a85cd",
+      "published_sha256": "05d55c2590ff24b73560f339c79953d84da2830316aa068f0706ddc1ca7a85cd",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-20.json": {
+      "source_sha256": "93ae1809f9ae99b340f5c0bbbd4c866e386b2f22e2f7e571751008f2f16310e9",
+      "published_sha256": "93ae1809f9ae99b340f5c0bbbd4c866e386b2f22e2f7e571751008f2f16310e9",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-21.json": {
+      "source_sha256": "4c8111591222b44a72729060908ae6a19ec5fa790cb46b65dc4ff245dcc8706e",
+      "published_sha256": "4c8111591222b44a72729060908ae6a19ec5fa790cb46b65dc4ff245dcc8706e",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-22.json": {
+      "source_sha256": "a2a66d3e69c7115511c1ae9c42c4f355c944a3498dcc5127db60c343e3c72e27",
+      "published_sha256": "a2a66d3e69c7115511c1ae9c42c4f355c944a3498dcc5127db60c343e3c72e27",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-23.json": {
+      "source_sha256": "38f917a88f578372d8ff6794dd83f9e8d97c8295d60986b5c8030bd32bffa1f0",
+      "published_sha256": "38f917a88f578372d8ff6794dd83f9e8d97c8295d60986b5c8030bd32bffa1f0",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-24.json": {
+      "source_sha256": "603c45fd9aacdddcc11024ca7595f11df50d9f19a2c539655a97569ecc0116b6",
+      "published_sha256": "603c45fd9aacdddcc11024ca7595f11df50d9f19a2c539655a97569ecc0116b6",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-25.json": {
+      "source_sha256": "284f2386e4f19bc79464b1d17e5e432948c8011e54ed9f15eaa8d65d054fe002",
+      "published_sha256": "284f2386e4f19bc79464b1d17e5e432948c8011e54ed9f15eaa8d65d054fe002",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-26.json": {
+      "source_sha256": "c296d6c984bbd5038a8c64a8105780af9d457e25076af42496b90e3b06dfb48a",
+      "published_sha256": "c296d6c984bbd5038a8c64a8105780af9d457e25076af42496b90e3b06dfb48a",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-27.json": {
+      "source_sha256": "a6a90a7c3663d4a62c4fc99d6171a0b803596e5a52aaa3c2f94bacd4e9617d66",
+      "published_sha256": "a6a90a7c3663d4a62c4fc99d6171a0b803596e5a52aaa3c2f94bacd4e9617d66",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-28.json": {
+      "source_sha256": "1e34b3ce6cff66c7f8de682788d662aa6e54b56bd4e980b104a33e3dbf3102d8",
+      "published_sha256": "1e34b3ce6cff66c7f8de682788d662aa6e54b56bd4e980b104a33e3dbf3102d8",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-29.json": {
+      "source_sha256": "8470f8c0691f596d54cf14f1fa835cb8c55f0944e1c221e4eee6a36830522e90",
+      "published_sha256": "8470f8c0691f596d54cf14f1fa835cb8c55f0944e1c221e4eee6a36830522e90",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-2a.json": {
+      "source_sha256": "9772d5a686d4074a8c6bbdab23f33c2609e07fcae92852c648f65efeb0e7aee3",
+      "published_sha256": "9772d5a686d4074a8c6bbdab23f33c2609e07fcae92852c648f65efeb0e7aee3",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-2b.json": {
+      "source_sha256": "1ca3ea00f0d4213a5d12fc0db312a94c0062fa7894dbafeb2d3902c0f04725a4",
+      "published_sha256": "1ca3ea00f0d4213a5d12fc0db312a94c0062fa7894dbafeb2d3902c0f04725a4",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-2c.json": {
+      "source_sha256": "2ef4ca292a539054b45d2f67b423bcf756cd31a576775c635ed620789f78acc3",
+      "published_sha256": "2ef4ca292a539054b45d2f67b423bcf756cd31a576775c635ed620789f78acc3",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-2d.json": {
+      "source_sha256": "15a948de08afd06f8113cf992ac3ffda123d965f389e5ddf5ee00d89c13b406a",
+      "published_sha256": "15a948de08afd06f8113cf992ac3ffda123d965f389e5ddf5ee00d89c13b406a",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-2e.json": {
+      "source_sha256": "d9eedce37b1ccad2faebaf5798d3b82de1cb80b85bcbc37a324a2fe84079f7f6",
+      "published_sha256": "d9eedce37b1ccad2faebaf5798d3b82de1cb80b85bcbc37a324a2fe84079f7f6",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-2f.json": {
+      "source_sha256": "d42e908daa9c432667663c8be5a470319cf311e72c09e442e858dd43350d86ff",
+      "published_sha256": "d42e908daa9c432667663c8be5a470319cf311e72c09e442e858dd43350d86ff",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-30.json": {
+      "source_sha256": "c647c04994533f1932bf0fc28511fd3bb32126bdb5cd24bc7a63ed67dfad563e",
+      "published_sha256": "c647c04994533f1932bf0fc28511fd3bb32126bdb5cd24bc7a63ed67dfad563e",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-31.json": {
+      "source_sha256": "826812d15dd84d67474c82d90a6333f18b4b76eaffc797257001d83d5a633582",
+      "published_sha256": "826812d15dd84d67474c82d90a6333f18b4b76eaffc797257001d83d5a633582",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-32.json": {
+      "source_sha256": "8e4ee344a89b9dc5ed3bbf0ae70407f6374c9acd15f784dd214671512e80b933",
+      "published_sha256": "8e4ee344a89b9dc5ed3bbf0ae70407f6374c9acd15f784dd214671512e80b933",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-33.json": {
+      "source_sha256": "ac764c1242e1af51a12212aed20d48a05bec1f1e84dcdf45bf364c3731440d04",
+      "published_sha256": "ac764c1242e1af51a12212aed20d48a05bec1f1e84dcdf45bf364c3731440d04",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-34.json": {
+      "source_sha256": "2ec0e0f5c0fec20181a2112a8fa989e8e321da08a6653ddd3117f9aa9e0861e2",
+      "published_sha256": "2ec0e0f5c0fec20181a2112a8fa989e8e321da08a6653ddd3117f9aa9e0861e2",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-35.json": {
+      "source_sha256": "0f06b5e823ea35369962e17028573b9fbe4d1b6b5a104ec46f1349d6d6a86a52",
+      "published_sha256": "0f06b5e823ea35369962e17028573b9fbe4d1b6b5a104ec46f1349d6d6a86a52",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-36.json": {
+      "source_sha256": "e4494449aca1dd463d89eee9bd252707d3b8204819e473c0f36f5f5b307c0f8e",
+      "published_sha256": "e4494449aca1dd463d89eee9bd252707d3b8204819e473c0f36f5f5b307c0f8e",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-37.json": {
+      "source_sha256": "b3a1484294a70b4f58eb51bdf860808e2fc723a85572aaab225065b7b8b79a3f",
+      "published_sha256": "b3a1484294a70b4f58eb51bdf860808e2fc723a85572aaab225065b7b8b79a3f",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-38.json": {
+      "source_sha256": "296927ac17b741e9529c0f6b9c6f1363964a889630c54debd3841df42b369411",
+      "published_sha256": "296927ac17b741e9529c0f6b9c6f1363964a889630c54debd3841df42b369411",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-39.json": {
+      "source_sha256": "ca9c130567e9e1565fc58d9c8c0c3a691ef14a1b779e748b7d676f2d391383a9",
+      "published_sha256": "ca9c130567e9e1565fc58d9c8c0c3a691ef14a1b779e748b7d676f2d391383a9",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-3a.json": {
+      "source_sha256": "6e05711f50914e310b5bdaa340ae3d0f30bba168364961c5cef89419dd1608c0",
+      "published_sha256": "6e05711f50914e310b5bdaa340ae3d0f30bba168364961c5cef89419dd1608c0",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-3b.json": {
+      "source_sha256": "0c105e2e795800dfbaf9d059740ab2c387dfb8ccc37acd402f645a1a48b75c01",
+      "published_sha256": "0c105e2e795800dfbaf9d059740ab2c387dfb8ccc37acd402f645a1a48b75c01",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-3c.json": {
+      "source_sha256": "cd8403926d2cbe936fa96fa0aa451a23c06de5febdae95128900830997c46c4f",
+      "published_sha256": "cd8403926d2cbe936fa96fa0aa451a23c06de5febdae95128900830997c46c4f",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-3d.json": {
+      "source_sha256": "159493bcaadf00a9bd51fca606617754b5dfa191e24f0c2188e3ab7fc8de7641",
+      "published_sha256": "159493bcaadf00a9bd51fca606617754b5dfa191e24f0c2188e3ab7fc8de7641",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-3e.json": {
+      "source_sha256": "828c314caf8035ec2923698725ff629ea82c8df691b805174bed55a770bdda6e",
+      "published_sha256": "828c314caf8035ec2923698725ff629ea82c8df691b805174bed55a770bdda6e",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-3f.json": {
+      "source_sha256": "e486380a692b5ff1ce3dd313f11882be92c719883aa099bb7771dcf301218d91",
+      "published_sha256": "e486380a692b5ff1ce3dd313f11882be92c719883aa099bb7771dcf301218d91",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-40.json": {
+      "source_sha256": "cc2249d12c72dd1434ffaec3aeba80e92cc69020b91192b381683792f21cc0fb",
+      "published_sha256": "cc2249d12c72dd1434ffaec3aeba80e92cc69020b91192b381683792f21cc0fb",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-41.json": {
+      "source_sha256": "8017b86c834bf9d980b57eaf533cedf58bd191b7721e5ad016a136fa5ffa4dc5",
+      "published_sha256": "8017b86c834bf9d980b57eaf533cedf58bd191b7721e5ad016a136fa5ffa4dc5",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-42.json": {
+      "source_sha256": "48bc04fa8ad789012d21e368a8f776bd840ccef5b5e62ad1057629d03f499197",
+      "published_sha256": "48bc04fa8ad789012d21e368a8f776bd840ccef5b5e62ad1057629d03f499197",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-43.json": {
+      "source_sha256": "abf91f6fb836e6f2296cc4c0da7b874cd43a977c96048f18b5f1b5401caaeb6b",
+      "published_sha256": "abf91f6fb836e6f2296cc4c0da7b874cd43a977c96048f18b5f1b5401caaeb6b",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-44.json": {
+      "source_sha256": "d98a645924d8c2fcff844f54e74283251d5c2566a4a29329e1522cdbe400ae55",
+      "published_sha256": "d98a645924d8c2fcff844f54e74283251d5c2566a4a29329e1522cdbe400ae55",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-45.json": {
+      "source_sha256": "8bd0b00fc76d1b24100783fba0c37b26de4c0b345f487279050510a10fb2636b",
+      "published_sha256": "8bd0b00fc76d1b24100783fba0c37b26de4c0b345f487279050510a10fb2636b",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-46.json": {
+      "source_sha256": "3f4f192e9e0b048f03f027825789f472964d8158a2e1c8442fdc05613090d72b",
+      "published_sha256": "3f4f192e9e0b048f03f027825789f472964d8158a2e1c8442fdc05613090d72b",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-47.json": {
+      "source_sha256": "4aad6bc3d90d63d1fc14a6b107e40ea0e506c307a87f98521a3e699818c21ffb",
+      "published_sha256": "4aad6bc3d90d63d1fc14a6b107e40ea0e506c307a87f98521a3e699818c21ffb",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-48.json": {
+      "source_sha256": "2deea2081acb2dcc663285cf87786fde9e7ed8d83f55dcc90d890dd9a9218d83",
+      "published_sha256": "2deea2081acb2dcc663285cf87786fde9e7ed8d83f55dcc90d890dd9a9218d83",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-49.json": {
+      "source_sha256": "2c0aded0a5ace29c8b555a3dcdf1fc57378519b27e8074853b714a306bcb2eda",
+      "published_sha256": "2c0aded0a5ace29c8b555a3dcdf1fc57378519b27e8074853b714a306bcb2eda",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-4a.json": {
+      "source_sha256": "9d4f4a812d20dff455f1dbceb979c4ae81ef6891dfce5b517ea1d6c18eeffdb0",
+      "published_sha256": "9d4f4a812d20dff455f1dbceb979c4ae81ef6891dfce5b517ea1d6c18eeffdb0",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-4b.json": {
+      "source_sha256": "2c235dba49a627024e8422cb5d3460390bb64105d36681a4d1cc77106325dbcf",
+      "published_sha256": "2c235dba49a627024e8422cb5d3460390bb64105d36681a4d1cc77106325dbcf",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-4c.json": {
+      "source_sha256": "4a294031415f89c371aa605128272c05653bd82679cf54fc5cb580c20ef7a7e4",
+      "published_sha256": "4a294031415f89c371aa605128272c05653bd82679cf54fc5cb580c20ef7a7e4",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-4d.json": {
+      "source_sha256": "9de9d5870f6e886b0f3fc0cd8f859cfc432bd3912fc3cf96083607a9ae0e8e60",
+      "published_sha256": "9de9d5870f6e886b0f3fc0cd8f859cfc432bd3912fc3cf96083607a9ae0e8e60",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-4e.json": {
+      "source_sha256": "7610ddf4b40d327a8fe46aec5389aa4fb8ae362db4bbe3ea4f97505efd436ec9",
+      "published_sha256": "7610ddf4b40d327a8fe46aec5389aa4fb8ae362db4bbe3ea4f97505efd436ec9",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-4f.json": {
+      "source_sha256": "74e48301cf406176b6262dd76793d6aee1f1c626a9481089805123fd9777bdaf",
+      "published_sha256": "74e48301cf406176b6262dd76793d6aee1f1c626a9481089805123fd9777bdaf",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-50.json": {
+      "source_sha256": "b388b03e14195676186daffdad86bb4fd98da886ff62018bb8ad53f702676740",
+      "published_sha256": "b388b03e14195676186daffdad86bb4fd98da886ff62018bb8ad53f702676740",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-51.json": {
+      "source_sha256": "af8cb1d4a10a7d5b045e02f13970426a82f9307b9cf1b53a62c99b441d145434",
+      "published_sha256": "af8cb1d4a10a7d5b045e02f13970426a82f9307b9cf1b53a62c99b441d145434",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-52.json": {
+      "source_sha256": "442782c503f596bc5447995870a7802e673280644ae37fd81d1f41c1146cc6d4",
+      "published_sha256": "442782c503f596bc5447995870a7802e673280644ae37fd81d1f41c1146cc6d4",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-53.json": {
+      "source_sha256": "6c97615d008090c91dff6405c239575450d79b686b7aedbdd9a1d487193adf17",
+      "published_sha256": "6c97615d008090c91dff6405c239575450d79b686b7aedbdd9a1d487193adf17",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-54.json": {
+      "source_sha256": "ed8aefbe469d0b9aa4e8d9f7a6ddf0301bb08d3fdcff3de934c7639a4eb94918",
+      "published_sha256": "ed8aefbe469d0b9aa4e8d9f7a6ddf0301bb08d3fdcff3de934c7639a4eb94918",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-55.json": {
+      "source_sha256": "8b34766d8f9815ecb87477f79970d8aeda49ee431a8304ba78381012a8d1b2ca",
+      "published_sha256": "8b34766d8f9815ecb87477f79970d8aeda49ee431a8304ba78381012a8d1b2ca",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-56.json": {
+      "source_sha256": "2c90c2f6fd0b1e06bcf63524326ba45bd03e0a5e1bd727d92d00c1bf1cd21fab",
+      "published_sha256": "2c90c2f6fd0b1e06bcf63524326ba45bd03e0a5e1bd727d92d00c1bf1cd21fab",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-57.json": {
+      "source_sha256": "3a848d956d06d47b0d21f4bb4145b9fff8cb9a38fbafa81f4ed8da62d9ef6f6b",
+      "published_sha256": "3a848d956d06d47b0d21f4bb4145b9fff8cb9a38fbafa81f4ed8da62d9ef6f6b",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-58.json": {
+      "source_sha256": "7f373516853acdbbbbec2f10134281e8fdd26a5c8fb3e2441b9bd28e815cd332",
+      "published_sha256": "7f373516853acdbbbbec2f10134281e8fdd26a5c8fb3e2441b9bd28e815cd332",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-59.json": {
+      "source_sha256": "2db7c8de2010f4535da4cd9176c45d1843f73019980c205a62d0b40633af1933",
+      "published_sha256": "2db7c8de2010f4535da4cd9176c45d1843f73019980c205a62d0b40633af1933",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-5a.json": {
+      "source_sha256": "0ec2eb37ef6c078d7b5b54ff2f066eca5c1d2769bb936371800c7f48ba9aede9",
+      "published_sha256": "0ec2eb37ef6c078d7b5b54ff2f066eca5c1d2769bb936371800c7f48ba9aede9",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-5b.json": {
+      "source_sha256": "d5c9982db862106cc6bf5a106c1320bc672fee3104491190e8b9208be06749d5",
+      "published_sha256": "d5c9982db862106cc6bf5a106c1320bc672fee3104491190e8b9208be06749d5",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-5c.json": {
+      "source_sha256": "7987b225be4b9f74126060fef0908b6940835c6a9ba70199c7cad398d1745c1a",
+      "published_sha256": "7987b225be4b9f74126060fef0908b6940835c6a9ba70199c7cad398d1745c1a",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-5d.json": {
+      "source_sha256": "3bf84913051b0f3f3608482bf39d8c4c7015c84e9b2f56e60dca02655dd34282",
+      "published_sha256": "3bf84913051b0f3f3608482bf39d8c4c7015c84e9b2f56e60dca02655dd34282",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-5e.json": {
+      "source_sha256": "4904d8c5af6167d87848d0b2aed96a20eaf19880b2812ffda01159d94b69f6a1",
+      "published_sha256": "4904d8c5af6167d87848d0b2aed96a20eaf19880b2812ffda01159d94b69f6a1",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-5f.json": {
+      "source_sha256": "a1a19afda4a4bd13c6e4b54fab62e41cec6db093c8ba480fd839aded0c718ca8",
+      "published_sha256": "a1a19afda4a4bd13c6e4b54fab62e41cec6db093c8ba480fd839aded0c718ca8",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-60.json": {
+      "source_sha256": "24e2f956f9cd754b999aeda1ff2ca16ceaeabd41b3e13b564ed4341aea2891da",
+      "published_sha256": "24e2f956f9cd754b999aeda1ff2ca16ceaeabd41b3e13b564ed4341aea2891da",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-61.json": {
+      "source_sha256": "31e218a8a923c78c6a3188938e0e3b6e9ae259fe0bbbcb7affcfb02d1d37be87",
+      "published_sha256": "31e218a8a923c78c6a3188938e0e3b6e9ae259fe0bbbcb7affcfb02d1d37be87",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-62.json": {
+      "source_sha256": "8aba1967ad3bbeda9a0b76c7c365682b4d4af905052ac46ed31bad3d8a42d215",
+      "published_sha256": "8aba1967ad3bbeda9a0b76c7c365682b4d4af905052ac46ed31bad3d8a42d215",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-63.json": {
+      "source_sha256": "049cd2a75bccf884390202e5294ba38fd2aa38c0345afba35dca959f4abecb02",
+      "published_sha256": "049cd2a75bccf884390202e5294ba38fd2aa38c0345afba35dca959f4abecb02",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-64.json": {
+      "source_sha256": "414831f90c4b9dba66ece514737088fb0a3f07826598233528342eb845027509",
+      "published_sha256": "414831f90c4b9dba66ece514737088fb0a3f07826598233528342eb845027509",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-65.json": {
+      "source_sha256": "91a149594c69ba92e8caae2ed2c041dcc68d2a397d9f861dbefa09a86aedf0af",
+      "published_sha256": "91a149594c69ba92e8caae2ed2c041dcc68d2a397d9f861dbefa09a86aedf0af",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-66.json": {
+      "source_sha256": "a7bc3019e36603b8965b4b0ad5e9d78c493a7fed8f49bbb168917ffb64149822",
+      "published_sha256": "a7bc3019e36603b8965b4b0ad5e9d78c493a7fed8f49bbb168917ffb64149822",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-67.json": {
+      "source_sha256": "bee6e920b5ed059c918a44d3358130a7e575f691f0f601cabc34e237ade19fcf",
+      "published_sha256": "bee6e920b5ed059c918a44d3358130a7e575f691f0f601cabc34e237ade19fcf",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-68.json": {
+      "source_sha256": "3bd048252ab8ddb49758cd6bc288e1dc1d7396ed8f7fffb8603e63dc3ecec38e",
+      "published_sha256": "3bd048252ab8ddb49758cd6bc288e1dc1d7396ed8f7fffb8603e63dc3ecec38e",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-69.json": {
+      "source_sha256": "c3cae6abf4350f82fbf958e274a1ca7f138f55e6c725afd2d148f6545e04227a",
+      "published_sha256": "c3cae6abf4350f82fbf958e274a1ca7f138f55e6c725afd2d148f6545e04227a",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-6a.json": {
+      "source_sha256": "deebbf0f770454a84d3bf64a5a773728f3280b00d58b939493c206059f5bfb22",
+      "published_sha256": "deebbf0f770454a84d3bf64a5a773728f3280b00d58b939493c206059f5bfb22",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-6b.json": {
+      "source_sha256": "7a63fe389b17268eeb77216175aaec1047d2a17d087627f8474a1411136d5201",
+      "published_sha256": "7a63fe389b17268eeb77216175aaec1047d2a17d087627f8474a1411136d5201",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-6c.json": {
+      "source_sha256": "5a23b32e56ad08bb7a33381282b9bb466f8f70991eb2f0d987d247688a11ed22",
+      "published_sha256": "5a23b32e56ad08bb7a33381282b9bb466f8f70991eb2f0d987d247688a11ed22",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-6d.json": {
+      "source_sha256": "f9272947edd6f88e1f7e96f3a06e7e55503572e33ca7fd7fd72455e74fae576b",
+      "published_sha256": "f9272947edd6f88e1f7e96f3a06e7e55503572e33ca7fd7fd72455e74fae576b",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-6e.json": {
+      "source_sha256": "2456bb0b7e0a71fba9156da403b2560794428791514b9a4db7154d735099a835",
+      "published_sha256": "2456bb0b7e0a71fba9156da403b2560794428791514b9a4db7154d735099a835",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-6f.json": {
+      "source_sha256": "4250c7ffc8850caaad2fdfaae6bd8a72f780596d78a4f2961e986fd9a6b9ba78",
+      "published_sha256": "4250c7ffc8850caaad2fdfaae6bd8a72f780596d78a4f2961e986fd9a6b9ba78",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-70.json": {
+      "source_sha256": "90cc5a1b746e298bb74c5c4de6f9205292a8b9ab8548e998a0b0cb9b2700ee88",
+      "published_sha256": "90cc5a1b746e298bb74c5c4de6f9205292a8b9ab8548e998a0b0cb9b2700ee88",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-71.json": {
+      "source_sha256": "47aee1154a1bda2ea004ac556a91cbcec05ee749b445b7e7e0cbfe7b85937954",
+      "published_sha256": "47aee1154a1bda2ea004ac556a91cbcec05ee749b445b7e7e0cbfe7b85937954",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-72.json": {
+      "source_sha256": "e18a8e868938eb84513b8c21d89e96e5f9769084032b0c27be1d61a01138c770",
+      "published_sha256": "e18a8e868938eb84513b8c21d89e96e5f9769084032b0c27be1d61a01138c770",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-73.json": {
+      "source_sha256": "0c9e63a2fd88b764fb7fe78b119800cb87d8dd63a4b4c153b55f4247c2d6ec52",
+      "published_sha256": "0c9e63a2fd88b764fb7fe78b119800cb87d8dd63a4b4c153b55f4247c2d6ec52",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-74.json": {
+      "source_sha256": "ecc627c91378d3b5f866ce4080d1b1fe3c8a23775afecbf547fc1776b30b6b28",
+      "published_sha256": "ecc627c91378d3b5f866ce4080d1b1fe3c8a23775afecbf547fc1776b30b6b28",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-75.json": {
+      "source_sha256": "dff5975500f00871d4166d2fd696bf0bbfeacb7ed1f1321eed732da1fa39c155",
+      "published_sha256": "dff5975500f00871d4166d2fd696bf0bbfeacb7ed1f1321eed732da1fa39c155",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-76.json": {
+      "source_sha256": "cf3e92178323592ccb996061e4362eb7e01dba32c94e8a3e5bc2492c6d131ed8",
+      "published_sha256": "cf3e92178323592ccb996061e4362eb7e01dba32c94e8a3e5bc2492c6d131ed8",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-77.json": {
+      "source_sha256": "c6de61ffc18c65325f13a21c0de02be6de2e3f3aacdd5273aecce18a34f289f0",
+      "published_sha256": "c6de61ffc18c65325f13a21c0de02be6de2e3f3aacdd5273aecce18a34f289f0",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-78.json": {
+      "source_sha256": "781fe2c4ff0447fb17504560e7e82d85821e25c95abd49f273fcffa689430f2e",
+      "published_sha256": "781fe2c4ff0447fb17504560e7e82d85821e25c95abd49f273fcffa689430f2e",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-79.json": {
+      "source_sha256": "0e22709f183fde5575d9d90336ff9a67f1c0860c5774d736f7b7b776e111da6f",
+      "published_sha256": "0e22709f183fde5575d9d90336ff9a67f1c0860c5774d736f7b7b776e111da6f",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-7a.json": {
+      "source_sha256": "987091ea3dbbcde51103666396ac26c2181ce95c7aa8d0fb056bcdc88673838d",
+      "published_sha256": "987091ea3dbbcde51103666396ac26c2181ce95c7aa8d0fb056bcdc88673838d",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-7b.json": {
+      "source_sha256": "1798d5c4e1245f05ccacd328cb341997c4496c59c5e9119b68f6edc7bf959101",
+      "published_sha256": "1798d5c4e1245f05ccacd328cb341997c4496c59c5e9119b68f6edc7bf959101",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-7c.json": {
+      "source_sha256": "8ddf8f50745663d903077e3075ac0e69b343c9c6583027a1f5d24e008e5a2f15",
+      "published_sha256": "8ddf8f50745663d903077e3075ac0e69b343c9c6583027a1f5d24e008e5a2f15",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-7d.json": {
+      "source_sha256": "3da1b3af7dbc97ebb16dcc27269f8ab877d621c494fc81aa0fb46b432d16c4f7",
+      "published_sha256": "3da1b3af7dbc97ebb16dcc27269f8ab877d621c494fc81aa0fb46b432d16c4f7",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-7e.json": {
+      "source_sha256": "18f4d1bec91f14321349b6c51411843b5d3df11e7246b060aee4dfeea62d3947",
+      "published_sha256": "18f4d1bec91f14321349b6c51411843b5d3df11e7246b060aee4dfeea62d3947",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-7f.json": {
+      "source_sha256": "ef1d4bbbc59e3bf475283fcdde35fdca5d799b07924c3d3f9ba439edc889b75b",
+      "published_sha256": "ef1d4bbbc59e3bf475283fcdde35fdca5d799b07924c3d3f9ba439edc889b75b",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-80.json": {
+      "source_sha256": "ccd4b6b51b8b169b332066f6f1cf50b88cbcb0d3b0d9e2006305adaa7fc049de",
+      "published_sha256": "ccd4b6b51b8b169b332066f6f1cf50b88cbcb0d3b0d9e2006305adaa7fc049de",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-81.json": {
+      "source_sha256": "439a8935d365019c8cba5afee25be084b45f69a887c1c32c5a4dcc9a09258223",
+      "published_sha256": "439a8935d365019c8cba5afee25be084b45f69a887c1c32c5a4dcc9a09258223",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-82.json": {
+      "source_sha256": "986ca911c73ecadef81cd200d4fe8e3f505ea73512666878e69969b5e1a94cd3",
+      "published_sha256": "986ca911c73ecadef81cd200d4fe8e3f505ea73512666878e69969b5e1a94cd3",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-83.json": {
+      "source_sha256": "fc37364386f990692c891f19267f67d49da00d42194014c88dab355052412a4b",
+      "published_sha256": "fc37364386f990692c891f19267f67d49da00d42194014c88dab355052412a4b",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-84.json": {
+      "source_sha256": "b6f27377877a1fc36797aa35255f0a3ff092522e35df6f44683d1de2f22a4b5f",
+      "published_sha256": "b6f27377877a1fc36797aa35255f0a3ff092522e35df6f44683d1de2f22a4b5f",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-85.json": {
+      "source_sha256": "f55149b7c2a2e4efdcf77dd98a9e8b0fbf39a3339c308381f4511e0d4c952eea",
+      "published_sha256": "f55149b7c2a2e4efdcf77dd98a9e8b0fbf39a3339c308381f4511e0d4c952eea",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-86.json": {
+      "source_sha256": "f6b412c99b862d99665efe3baae683486adf882b76fb92a68b7311cecb7dc430",
+      "published_sha256": "f6b412c99b862d99665efe3baae683486adf882b76fb92a68b7311cecb7dc430",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-87.json": {
+      "source_sha256": "be2df1a0a4762eaa0d5077c2f9057bf636fe00c2127008faa8418263488f7de4",
+      "published_sha256": "be2df1a0a4762eaa0d5077c2f9057bf636fe00c2127008faa8418263488f7de4",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-88.json": {
+      "source_sha256": "e8c9b220b0d11b583dc69483c87ba3b25a0fe941b6b030900d3e5c78097ef13b",
+      "published_sha256": "e8c9b220b0d11b583dc69483c87ba3b25a0fe941b6b030900d3e5c78097ef13b",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-89.json": {
+      "source_sha256": "9202896492d9d9434be45d432d05b6f21a7ef61b1453d2a15009b1f8fe2d37c0",
+      "published_sha256": "9202896492d9d9434be45d432d05b6f21a7ef61b1453d2a15009b1f8fe2d37c0",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-8a.json": {
+      "source_sha256": "60e03ebed3a4daea393be10049540d5de034df783fa10ee1b97cbacf5186d92e",
+      "published_sha256": "60e03ebed3a4daea393be10049540d5de034df783fa10ee1b97cbacf5186d92e",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-8b.json": {
+      "source_sha256": "d79049256ddbedc2952d40bd264b4eb3ecb3eadfed0986419635616605c399fc",
+      "published_sha256": "d79049256ddbedc2952d40bd264b4eb3ecb3eadfed0986419635616605c399fc",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-8c.json": {
+      "source_sha256": "070c6fa2dda5ef9a6f34fd8d49da27e957fda5271b389057f2869ad41a476852",
+      "published_sha256": "070c6fa2dda5ef9a6f34fd8d49da27e957fda5271b389057f2869ad41a476852",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-8d.json": {
+      "source_sha256": "8c8185585f26e675464613d4cfb7ff4b67aa9893adb34848694c2b8e76a5709c",
+      "published_sha256": "8c8185585f26e675464613d4cfb7ff4b67aa9893adb34848694c2b8e76a5709c",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-8e.json": {
+      "source_sha256": "cbf12f39fd47f37e704aa52ffc22904530aa96895a4d1dddfb3f2a09771541d1",
+      "published_sha256": "cbf12f39fd47f37e704aa52ffc22904530aa96895a4d1dddfb3f2a09771541d1",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-8f.json": {
+      "source_sha256": "43c723ac1c22a5d791e482b600457eabd6cd1688c522e7d8770e97b5b63e726e",
+      "published_sha256": "43c723ac1c22a5d791e482b600457eabd6cd1688c522e7d8770e97b5b63e726e",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-90.json": {
+      "source_sha256": "15038d24323b716ce7f3db15a797acad339460b220225920ad42791bafc7e764",
+      "published_sha256": "15038d24323b716ce7f3db15a797acad339460b220225920ad42791bafc7e764",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-91.json": {
+      "source_sha256": "31fce6344b71e1c84e3bdf0458327dbba1e2b87ea7571be304793bd0d5fa6c17",
+      "published_sha256": "31fce6344b71e1c84e3bdf0458327dbba1e2b87ea7571be304793bd0d5fa6c17",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-92.json": {
+      "source_sha256": "2c543f163e9ce55a64527e2f9ba50bdbb48f9b4c1d9bfd5266bccc1e92495215",
+      "published_sha256": "2c543f163e9ce55a64527e2f9ba50bdbb48f9b4c1d9bfd5266bccc1e92495215",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-93.json": {
+      "source_sha256": "25770eec72a2a6967b980f8a1bf52ef43c9b412f691d1bb22a2672ca96176fcf",
+      "published_sha256": "25770eec72a2a6967b980f8a1bf52ef43c9b412f691d1bb22a2672ca96176fcf",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-94.json": {
+      "source_sha256": "9891897d364364f59e1f85da1c61c336f2a0318e4d4c11f31f65adeb9e1a67a6",
+      "published_sha256": "9891897d364364f59e1f85da1c61c336f2a0318e4d4c11f31f65adeb9e1a67a6",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-95.json": {
+      "source_sha256": "bc25fba71cccb7f9cd0577d0bed7d140aaff6ffba0d1cbc762be0e9343078e3e",
+      "published_sha256": "bc25fba71cccb7f9cd0577d0bed7d140aaff6ffba0d1cbc762be0e9343078e3e",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-96.json": {
+      "source_sha256": "81db8237d394832e08a48bd72d8be83f25f008abc405a15ffa579682b90026b0",
+      "published_sha256": "81db8237d394832e08a48bd72d8be83f25f008abc405a15ffa579682b90026b0",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-97.json": {
+      "source_sha256": "536949b6bec2c7ca4527215127d2623b7871356962b6439fab2ff872caae40fd",
+      "published_sha256": "536949b6bec2c7ca4527215127d2623b7871356962b6439fab2ff872caae40fd",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-98.json": {
+      "source_sha256": "4e18cd6b35a2749840291fcae3c740e268876f7d5d46b4e9c5a4adb423a4cf37",
+      "published_sha256": "4e18cd6b35a2749840291fcae3c740e268876f7d5d46b4e9c5a4adb423a4cf37",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-99.json": {
+      "source_sha256": "a19a6e8e48bc8324cbd8c8ca0a37faba7aa9130e1a02e6a85e0911ccfd070711",
+      "published_sha256": "a19a6e8e48bc8324cbd8c8ca0a37faba7aa9130e1a02e6a85e0911ccfd070711",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-9a.json": {
+      "source_sha256": "14d231587f6fbeb270994d8282897d4bd2d934bd5a26b692b4d494fc050eb094",
+      "published_sha256": "14d231587f6fbeb270994d8282897d4bd2d934bd5a26b692b4d494fc050eb094",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-9b.json": {
+      "source_sha256": "a80325c33980335943d09e70d320d4a925ed88255f8ac3adbb096f8093898fb1",
+      "published_sha256": "a80325c33980335943d09e70d320d4a925ed88255f8ac3adbb096f8093898fb1",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-9c.json": {
+      "source_sha256": "7cff93a64cff0ec43ab9647ad77710e35e9f6b6dbe22f5c357d856d9eae5a9c5",
+      "published_sha256": "7cff93a64cff0ec43ab9647ad77710e35e9f6b6dbe22f5c357d856d9eae5a9c5",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-9d.json": {
+      "source_sha256": "74d7ee15e00fa97c8c88e2c22d6ca927afab5701e50bdb1981898a7af6da82bb",
+      "published_sha256": "74d7ee15e00fa97c8c88e2c22d6ca927afab5701e50bdb1981898a7af6da82bb",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-9e.json": {
+      "source_sha256": "22f981cfa6c23885c8e6e901e88a4abeb4d4a91721b73bf68588d437193b3dc7",
+      "published_sha256": "22f981cfa6c23885c8e6e901e88a4abeb4d4a91721b73bf68588d437193b3dc7",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-9f.json": {
+      "source_sha256": "be9a9a0afb51ca1e7bb294fc34f543191511062a1940b11da75f8ab9e85cabf7",
+      "published_sha256": "be9a9a0afb51ca1e7bb294fc34f543191511062a1940b11da75f8ab9e85cabf7",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-a0.json": {
+      "source_sha256": "58a5a653bf904ee71d3ddbf6a4514df2766a0cdc626e38ecc925e9dda54849a5",
+      "published_sha256": "58a5a653bf904ee71d3ddbf6a4514df2766a0cdc626e38ecc925e9dda54849a5",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-a1.json": {
+      "source_sha256": "f1624ad6fcef0bea4637ebdaaad0f175a0a4831b7fff3cce07f22929a6e515d7",
+      "published_sha256": "f1624ad6fcef0bea4637ebdaaad0f175a0a4831b7fff3cce07f22929a6e515d7",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-a2.json": {
+      "source_sha256": "f94519a29947e23325a58407b9a8093ad4fdf922032a98a809dc12821921335e",
+      "published_sha256": "f94519a29947e23325a58407b9a8093ad4fdf922032a98a809dc12821921335e",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-a3.json": {
+      "source_sha256": "3075eeb4214a983b8ba189305231224c529e3bea9ce5ef70b905a1abbdcdbb49",
+      "published_sha256": "3075eeb4214a983b8ba189305231224c529e3bea9ce5ef70b905a1abbdcdbb49",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-a4.json": {
+      "source_sha256": "6fc88926276859c8143ce8625f638898f25592c26a7efdfc351efb6208937c5a",
+      "published_sha256": "6fc88926276859c8143ce8625f638898f25592c26a7efdfc351efb6208937c5a",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-a5.json": {
+      "source_sha256": "817125ce1d55ff247130aa435e3d2bbf8e36fea017b3291f3a0384e570466c72",
+      "published_sha256": "817125ce1d55ff247130aa435e3d2bbf8e36fea017b3291f3a0384e570466c72",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-a6.json": {
+      "source_sha256": "10647f8d6a7d3b481eb90f4704ca2a3a6ba79f32b1d962a18b20691faeb13d46",
+      "published_sha256": "10647f8d6a7d3b481eb90f4704ca2a3a6ba79f32b1d962a18b20691faeb13d46",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-a7.json": {
+      "source_sha256": "1a46accaefb3429aeb3a66bd4a52acfd20f3ba1993b71064726c9eb214c44e8b",
+      "published_sha256": "1a46accaefb3429aeb3a66bd4a52acfd20f3ba1993b71064726c9eb214c44e8b",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-a8.json": {
+      "source_sha256": "b8ca3e502ab33934bec616e6ce9e035989b9698853e71c0a56ef88de377d76af",
+      "published_sha256": "b8ca3e502ab33934bec616e6ce9e035989b9698853e71c0a56ef88de377d76af",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-a9.json": {
+      "source_sha256": "5e6690d8531e7a04f221cbdccdc7753169da0873ce986f06afa6f5b6d8daeb77",
+      "published_sha256": "5e6690d8531e7a04f221cbdccdc7753169da0873ce986f06afa6f5b6d8daeb77",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-aa.json": {
+      "source_sha256": "38eac1d667d13a3f8696a20a5428315cf9c9b6e6ca6d7f883486b7b0fdcf25a9",
+      "published_sha256": "38eac1d667d13a3f8696a20a5428315cf9c9b6e6ca6d7f883486b7b0fdcf25a9",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-ab.json": {
+      "source_sha256": "4b86c724e11fd86b76b8979ba1e373a75a09301750edbc05debdbd71111bc025",
+      "published_sha256": "4b86c724e11fd86b76b8979ba1e373a75a09301750edbc05debdbd71111bc025",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-ac.json": {
+      "source_sha256": "e2749e458d6cd86a74531f57528eacd48d77816c99866b3b597f8e025fc2dc12",
+      "published_sha256": "e2749e458d6cd86a74531f57528eacd48d77816c99866b3b597f8e025fc2dc12",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-ad.json": {
+      "source_sha256": "23b0062dac6f89fa2a7da11458ec187b154e1695718c7e4ceefbe3e0698dcb7e",
+      "published_sha256": "23b0062dac6f89fa2a7da11458ec187b154e1695718c7e4ceefbe3e0698dcb7e",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-ae.json": {
+      "source_sha256": "86f829b81fd9f086328cc5129e8e8e4a4967c1b0dba8d5741623984b67eeb735",
+      "published_sha256": "86f829b81fd9f086328cc5129e8e8e4a4967c1b0dba8d5741623984b67eeb735",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-af.json": {
+      "source_sha256": "b606e14c9e5e60ce6bd235b50b6e86170c10dccd5677c8747f5c6841d05624d0",
+      "published_sha256": "b606e14c9e5e60ce6bd235b50b6e86170c10dccd5677c8747f5c6841d05624d0",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-b0.json": {
+      "source_sha256": "f64d0211f3588ed0317f2b3871d356125d2358bbad454bd54599871fd8c898d6",
+      "published_sha256": "f64d0211f3588ed0317f2b3871d356125d2358bbad454bd54599871fd8c898d6",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-b1.json": {
+      "source_sha256": "3fe4aa3f96d60339cfc7c0ef19e3c9c5896970367a77689a179e9ec99affd49f",
+      "published_sha256": "3fe4aa3f96d60339cfc7c0ef19e3c9c5896970367a77689a179e9ec99affd49f",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-b2.json": {
+      "source_sha256": "974818ca62a448407d08366233b0d0e0e22c2b00ac0005ed7bbd08b02741b528",
+      "published_sha256": "974818ca62a448407d08366233b0d0e0e22c2b00ac0005ed7bbd08b02741b528",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-b3.json": {
+      "source_sha256": "fd7d3f66e0d7d905a285bbd334eaeb99b211f3734625423d8cdabb0dbe9725c6",
+      "published_sha256": "fd7d3f66e0d7d905a285bbd334eaeb99b211f3734625423d8cdabb0dbe9725c6",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-b4.json": {
+      "source_sha256": "4d4d7a181e447a0d23052846b1ae084a96e6d3d888b88ffab584f947995b4f41",
+      "published_sha256": "4d4d7a181e447a0d23052846b1ae084a96e6d3d888b88ffab584f947995b4f41",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-b5.json": {
+      "source_sha256": "425bcb4745924c3b7fadbc1371fca64b64bb37206c0046b4c7b035d1121ca1dc",
+      "published_sha256": "425bcb4745924c3b7fadbc1371fca64b64bb37206c0046b4c7b035d1121ca1dc",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-b6.json": {
+      "source_sha256": "a9e98dd6bd7d30c4e2fc431c669105bc9a63fb60bec8807a0ca5b201076d03f8",
+      "published_sha256": "a9e98dd6bd7d30c4e2fc431c669105bc9a63fb60bec8807a0ca5b201076d03f8",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-b7.json": {
+      "source_sha256": "b2b14a9d0407c98d5247db87ea364785ec1830717042625079b19960d9e6a1fd",
+      "published_sha256": "b2b14a9d0407c98d5247db87ea364785ec1830717042625079b19960d9e6a1fd",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-b8.json": {
+      "source_sha256": "49998b204add26d5920b95ba97acfa919caffd1d4b9e2037ef8c00cb8b69dfcb",
+      "published_sha256": "49998b204add26d5920b95ba97acfa919caffd1d4b9e2037ef8c00cb8b69dfcb",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-b9.json": {
+      "source_sha256": "752feabf441d921a49b856fcc1d6f04d1fa2e56c7c6e7c7fac5c1237cc71e1a1",
+      "published_sha256": "752feabf441d921a49b856fcc1d6f04d1fa2e56c7c6e7c7fac5c1237cc71e1a1",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-ba.json": {
+      "source_sha256": "66d186c6b390273c8e98f2d7e935418486b04de93995b3d1b28b1a4c7e4534fd",
+      "published_sha256": "66d186c6b390273c8e98f2d7e935418486b04de93995b3d1b28b1a4c7e4534fd",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-bb.json": {
+      "source_sha256": "2f19bfc6043d8eae28514b5cab59dbba85f7fed906ec337c8cf6cb9e11c6d457",
+      "published_sha256": "2f19bfc6043d8eae28514b5cab59dbba85f7fed906ec337c8cf6cb9e11c6d457",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-bc.json": {
+      "source_sha256": "601249b70d4b61f8829b5e11e8b29c73fc003256c56575a075070a77ed789932",
+      "published_sha256": "601249b70d4b61f8829b5e11e8b29c73fc003256c56575a075070a77ed789932",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-bd.json": {
+      "source_sha256": "8a3d53d8033a7b0b523c3cf72283cc4e725db69a7a1a246e17bb6796fb3c05fb",
+      "published_sha256": "8a3d53d8033a7b0b523c3cf72283cc4e725db69a7a1a246e17bb6796fb3c05fb",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-be.json": {
+      "source_sha256": "e560d840a3b0219705397c4b8e179729ce781093e8bb2f1af75048520c007310",
+      "published_sha256": "e560d840a3b0219705397c4b8e179729ce781093e8bb2f1af75048520c007310",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-bf.json": {
+      "source_sha256": "0b9bdfe99e65413c5d1a04186b021f734477c82a2049803a503a43ddc4f3ccf0",
+      "published_sha256": "0b9bdfe99e65413c5d1a04186b021f734477c82a2049803a503a43ddc4f3ccf0",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-c0.json": {
+      "source_sha256": "632c1c4eae5d89357d5765afe08be80f918cb898785c0f42b1dd9efff9a0bb97",
+      "published_sha256": "632c1c4eae5d89357d5765afe08be80f918cb898785c0f42b1dd9efff9a0bb97",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-c1.json": {
+      "source_sha256": "0f51fd8e702dff14f6203545f740e19e26568ca4247ca03eecbe3994706c70a4",
+      "published_sha256": "0f51fd8e702dff14f6203545f740e19e26568ca4247ca03eecbe3994706c70a4",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-c2.json": {
+      "source_sha256": "6a94a7ad3ddae17b7399dc432feabccf669896f81fa538f45651068114d3f769",
+      "published_sha256": "6a94a7ad3ddae17b7399dc432feabccf669896f81fa538f45651068114d3f769",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-c3.json": {
+      "source_sha256": "3e5cc160359eadcc98a780a9e9d59be61f421a1214c6eea9bb4fc82c09d8669a",
+      "published_sha256": "3e5cc160359eadcc98a780a9e9d59be61f421a1214c6eea9bb4fc82c09d8669a",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-c4.json": {
+      "source_sha256": "4b92dc71828e3e567f6144e4d7c4ce35d4a4d7aee32fd735c3175d4866fa7905",
+      "published_sha256": "4b92dc71828e3e567f6144e4d7c4ce35d4a4d7aee32fd735c3175d4866fa7905",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-c5.json": {
+      "source_sha256": "2e89522fd323cdd708e19705776b83035876ac76212613060b6989b1f56669a5",
+      "published_sha256": "2e89522fd323cdd708e19705776b83035876ac76212613060b6989b1f56669a5",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-c6.json": {
+      "source_sha256": "f3ce725a7b1fb885b76984137ec9876a53557ba91fd749641a04bfa932a09845",
+      "published_sha256": "f3ce725a7b1fb885b76984137ec9876a53557ba91fd749641a04bfa932a09845",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-c7.json": {
+      "source_sha256": "196d132dce3da6d2959b0dbda399e63eb9033a163cfa18e23cb998b5281ec464",
+      "published_sha256": "196d132dce3da6d2959b0dbda399e63eb9033a163cfa18e23cb998b5281ec464",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-c8.json": {
+      "source_sha256": "cff4cdb99f5d78c5416937fc0a681990f9a8c259b5f97a5681e8b3ae090273f6",
+      "published_sha256": "cff4cdb99f5d78c5416937fc0a681990f9a8c259b5f97a5681e8b3ae090273f6",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-c9.json": {
+      "source_sha256": "2a9c32ccf9d1ffbb33b3be6730b15167d615b868cfacf698f19ab4f8e6dc19e3",
+      "published_sha256": "2a9c32ccf9d1ffbb33b3be6730b15167d615b868cfacf698f19ab4f8e6dc19e3",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-ca.json": {
+      "source_sha256": "cba21d25521a0a6baedea6fce16e69cfb135ac8053a816fa9d17d64dbd123ac8",
+      "published_sha256": "cba21d25521a0a6baedea6fce16e69cfb135ac8053a816fa9d17d64dbd123ac8",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-cb.json": {
+      "source_sha256": "088b3d5ed9de623cd3305362a02fdd029d7da688141b618ca2be50ee88c0040f",
+      "published_sha256": "088b3d5ed9de623cd3305362a02fdd029d7da688141b618ca2be50ee88c0040f",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-cc.json": {
+      "source_sha256": "13fdc965a6d5ca00082169610ad73bdf41a9986ecd6981d18cd7396b931e7366",
+      "published_sha256": "13fdc965a6d5ca00082169610ad73bdf41a9986ecd6981d18cd7396b931e7366",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-cd.json": {
+      "source_sha256": "a3a6e8e82c4e4fd20585c0a414f84118ab7b9c97acc608e28b85fd36a28c8a7d",
+      "published_sha256": "a3a6e8e82c4e4fd20585c0a414f84118ab7b9c97acc608e28b85fd36a28c8a7d",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-ce.json": {
+      "source_sha256": "ca5a8bfbef13384a66bcff36bd6e4f4ef23367c80d647c2351bb5038fd10ebf7",
+      "published_sha256": "ca5a8bfbef13384a66bcff36bd6e4f4ef23367c80d647c2351bb5038fd10ebf7",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-cf.json": {
+      "source_sha256": "d7ef44813b2ef9a5c3dcbbeda079f85f007e0d8e9a06091d49408bbfe496ebea",
+      "published_sha256": "d7ef44813b2ef9a5c3dcbbeda079f85f007e0d8e9a06091d49408bbfe496ebea",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-d0.json": {
+      "source_sha256": "8f6344eb67aa681680004ea4fbf8e4683d44b11c24f87278996cae7f20c1c3bf",
+      "published_sha256": "8f6344eb67aa681680004ea4fbf8e4683d44b11c24f87278996cae7f20c1c3bf",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-d1.json": {
+      "source_sha256": "fbabc1f92a966c7a6a9b93ad5f0355ba0ebabf7c48c0d59c1bbeb4b582233a89",
+      "published_sha256": "fbabc1f92a966c7a6a9b93ad5f0355ba0ebabf7c48c0d59c1bbeb4b582233a89",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-d2.json": {
+      "source_sha256": "7edd20f9e736ffac91aa65c3b7eb16bb391f9e3ac0ad4441a08518761e086053",
+      "published_sha256": "7edd20f9e736ffac91aa65c3b7eb16bb391f9e3ac0ad4441a08518761e086053",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-d3.json": {
+      "source_sha256": "0dde0da98344d181215236d314fed7c1f888db916078f4c84d0a5d4fd4ac707b",
+      "published_sha256": "0dde0da98344d181215236d314fed7c1f888db916078f4c84d0a5d4fd4ac707b",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-d4.json": {
+      "source_sha256": "c939afc5b8761517853ea35feac52479612de8cf482d836581e5f39fdf985f16",
+      "published_sha256": "c939afc5b8761517853ea35feac52479612de8cf482d836581e5f39fdf985f16",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-d5.json": {
+      "source_sha256": "ad7cb3b82ecf4662ab0a359982ebef11abe7c7feac6160455861b0b7bf07b620",
+      "published_sha256": "ad7cb3b82ecf4662ab0a359982ebef11abe7c7feac6160455861b0b7bf07b620",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-d6.json": {
+      "source_sha256": "bdd3618a209da08c3a29083b47a8ade6142e64324a9724bc4df3233cdc62ad9c",
+      "published_sha256": "bdd3618a209da08c3a29083b47a8ade6142e64324a9724bc4df3233cdc62ad9c",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-d7.json": {
+      "source_sha256": "9dd1a5ea845ccec7c99500879554fd749e6c99429e61ce4488d84c10d13a2f54",
+      "published_sha256": "9dd1a5ea845ccec7c99500879554fd749e6c99429e61ce4488d84c10d13a2f54",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-d8.json": {
+      "source_sha256": "d943d92c3fafb572ab6b1c58e6eb741b24c2feee71316483719563d6a2beb6dd",
+      "published_sha256": "d943d92c3fafb572ab6b1c58e6eb741b24c2feee71316483719563d6a2beb6dd",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-d9.json": {
+      "source_sha256": "7702ca7ea1be5b170bb06bd294992efe945e067459c402c2366e3182769f73c6",
+      "published_sha256": "7702ca7ea1be5b170bb06bd294992efe945e067459c402c2366e3182769f73c6",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-da.json": {
+      "source_sha256": "89405f9d26ad7cdf89ab3ab8e1368903abe2a529517d2825a704da6863f97f63",
+      "published_sha256": "89405f9d26ad7cdf89ab3ab8e1368903abe2a529517d2825a704da6863f97f63",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-db.json": {
+      "source_sha256": "83a3fa95de24e32d8321ba8e6a8e2315afaf8a6b7895ad1ab504c32a9e878a14",
+      "published_sha256": "83a3fa95de24e32d8321ba8e6a8e2315afaf8a6b7895ad1ab504c32a9e878a14",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-dc.json": {
+      "source_sha256": "8c5f5e6f17171ce800c4231ce74889cdd2eff35b5871b91c3bbc942327534436",
+      "published_sha256": "8c5f5e6f17171ce800c4231ce74889cdd2eff35b5871b91c3bbc942327534436",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-dd.json": {
+      "source_sha256": "7f137c317e360dfe9527d25ed611d894d5b1db0f989ae67ce79f7bf9be172797",
+      "published_sha256": "7f137c317e360dfe9527d25ed611d894d5b1db0f989ae67ce79f7bf9be172797",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-de.json": {
+      "source_sha256": "872ba3d6279675b74a305eaf69f785b387c7bbdbd94f165c71bd1fecaa805a2a",
+      "published_sha256": "872ba3d6279675b74a305eaf69f785b387c7bbdbd94f165c71bd1fecaa805a2a",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-df.json": {
+      "source_sha256": "f76200386a47041ae982190b2f93ddbc7b1519caf70394de7c61bcd9dfcbf574",
+      "published_sha256": "f76200386a47041ae982190b2f93ddbc7b1519caf70394de7c61bcd9dfcbf574",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-e0.json": {
+      "source_sha256": "ae2292f214001d2794d0ec4165c68d89313d8bf57c9af56da55dede010be2da1",
+      "published_sha256": "ae2292f214001d2794d0ec4165c68d89313d8bf57c9af56da55dede010be2da1",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-e1.json": {
+      "source_sha256": "a6574d77dd38acafc615c43ca2307d6fded8512bc0757da61e60e9634808e00a",
+      "published_sha256": "a6574d77dd38acafc615c43ca2307d6fded8512bc0757da61e60e9634808e00a",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-e2.json": {
+      "source_sha256": "23ac7b884bf7ab2b65a3f40f0b8e9425742303db875ca9521415e77937269b1f",
+      "published_sha256": "23ac7b884bf7ab2b65a3f40f0b8e9425742303db875ca9521415e77937269b1f",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-e3.json": {
+      "source_sha256": "35b7bad40410a3746fc0679a1e4de35b3be11e5e41ae5a0a04cecec7e88192b4",
+      "published_sha256": "35b7bad40410a3746fc0679a1e4de35b3be11e5e41ae5a0a04cecec7e88192b4",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-e4.json": {
+      "source_sha256": "70f844ca7a5f3039f3c5e83f01aba824a551a9a4f8ce9d42ec88b40f321c103e",
+      "published_sha256": "70f844ca7a5f3039f3c5e83f01aba824a551a9a4f8ce9d42ec88b40f321c103e",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-e5.json": {
+      "source_sha256": "e0beccf6a0acd2e31f1c1dda0d671d43c08931b116432fcf96d0ef1f05bf15b9",
+      "published_sha256": "e0beccf6a0acd2e31f1c1dda0d671d43c08931b116432fcf96d0ef1f05bf15b9",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-e6.json": {
+      "source_sha256": "1aae31dd426ce40258f11d80a499ce7f2364edaa57a2caf66eadb73b4d2e6166",
+      "published_sha256": "1aae31dd426ce40258f11d80a499ce7f2364edaa57a2caf66eadb73b4d2e6166",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-e7.json": {
+      "source_sha256": "2485f50404d12fcde38352142c66f5f921a5068762b6f3f43521b3fd7f10e7b0",
+      "published_sha256": "2485f50404d12fcde38352142c66f5f921a5068762b6f3f43521b3fd7f10e7b0",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-e8.json": {
+      "source_sha256": "c83c63ec6367185d5b1c3e6530b3ef1ade3ad6ab72050a3efd378960446b6be5",
+      "published_sha256": "c83c63ec6367185d5b1c3e6530b3ef1ade3ad6ab72050a3efd378960446b6be5",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-e9.json": {
+      "source_sha256": "5943d78579a46c8871a15d3d91fad0ff5d245b8661b11277ec75de9a584d1a62",
+      "published_sha256": "5943d78579a46c8871a15d3d91fad0ff5d245b8661b11277ec75de9a584d1a62",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-ea.json": {
+      "source_sha256": "0a272aab696a19dd046f4633fe74bc9e782cea82c4c0c0569817b9d5946744b4",
+      "published_sha256": "0a272aab696a19dd046f4633fe74bc9e782cea82c4c0c0569817b9d5946744b4",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-eb.json": {
+      "source_sha256": "2ec55d1f59377d4558705f77c12279631182bb5f11e5639574f8f7687b966b66",
+      "published_sha256": "2ec55d1f59377d4558705f77c12279631182bb5f11e5639574f8f7687b966b66",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-ec.json": {
+      "source_sha256": "777b4cbbaad8c1bc54a8324e6fe7507bc587b7c1261b3a6fd371c6a44961a9c6",
+      "published_sha256": "777b4cbbaad8c1bc54a8324e6fe7507bc587b7c1261b3a6fd371c6a44961a9c6",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-ed.json": {
+      "source_sha256": "8ae53f5229a80ef284572c402fc8f6926bf6c96680762c49cf8c6faafaa01731",
+      "published_sha256": "8ae53f5229a80ef284572c402fc8f6926bf6c96680762c49cf8c6faafaa01731",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-ee.json": {
+      "source_sha256": "5ea807a1af7390409ff10a458612c37f13e1afd4357d37127179e8f183c8afd1",
+      "published_sha256": "5ea807a1af7390409ff10a458612c37f13e1afd4357d37127179e8f183c8afd1",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-ef.json": {
+      "source_sha256": "c4ea6731b3cf9687f9769f73f04c42885072a56b7d864377b3cfc8381ed3c6e0",
+      "published_sha256": "c4ea6731b3cf9687f9769f73f04c42885072a56b7d864377b3cfc8381ed3c6e0",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-f0.json": {
+      "source_sha256": "bad4a0fabd705171dbd509dbed556d5ce31337bbf29c0c909d902e5e9c86b9f2",
+      "published_sha256": "bad4a0fabd705171dbd509dbed556d5ce31337bbf29c0c909d902e5e9c86b9f2",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-f1.json": {
+      "source_sha256": "50d17384f6e0469b070b33106e6ca2513569ac4408b6cc07446c8499535f782b",
+      "published_sha256": "50d17384f6e0469b070b33106e6ca2513569ac4408b6cc07446c8499535f782b",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-f2.json": {
+      "source_sha256": "42e611a7854b5f969efb682e21cb2afe12f213b190f4401ddca725ca97a76070",
+      "published_sha256": "42e611a7854b5f969efb682e21cb2afe12f213b190f4401ddca725ca97a76070",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-f3.json": {
+      "source_sha256": "b7cb1f8487b252e6452b42a04b3160a202c39d3a70aada4b127fd94d90c22904",
+      "published_sha256": "b7cb1f8487b252e6452b42a04b3160a202c39d3a70aada4b127fd94d90c22904",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-f4.json": {
+      "source_sha256": "99a3fafcb62d5d3b4d672513ccab1be7a8f1ce0de3a535cd273b4a382a44b6fb",
+      "published_sha256": "99a3fafcb62d5d3b4d672513ccab1be7a8f1ce0de3a535cd273b4a382a44b6fb",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-f5.json": {
+      "source_sha256": "ce58b092f73474200cf0763261b8599c4ae259a5a81de61fb64d79a617ff11f2",
+      "published_sha256": "ce58b092f73474200cf0763261b8599c4ae259a5a81de61fb64d79a617ff11f2",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-f6.json": {
+      "source_sha256": "cf51d9dfcb93d4c90577c668abe9751e6baa1322ca77eae4bb41f6268eb5645a",
+      "published_sha256": "cf51d9dfcb93d4c90577c668abe9751e6baa1322ca77eae4bb41f6268eb5645a",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-f7.json": {
+      "source_sha256": "b65334475057fe0ebe83b279c0605d5b5428c9d4ee4fc5c09700c0dbc7a03c24",
+      "published_sha256": "b65334475057fe0ebe83b279c0605d5b5428c9d4ee4fc5c09700c0dbc7a03c24",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-f8.json": {
+      "source_sha256": "428754bfa58e873dffa27f8a8451c8281be03cc93f8cff7cad691ff281bffe25",
+      "published_sha256": "428754bfa58e873dffa27f8a8451c8281be03cc93f8cff7cad691ff281bffe25",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-f9.json": {
+      "source_sha256": "4fd77f6082dc3de24ee0f3ff93deddd1b3cc854abeab380c990a3b5a0a5588be",
+      "published_sha256": "4fd77f6082dc3de24ee0f3ff93deddd1b3cc854abeab380c990a3b5a0a5588be",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-fa.json": {
+      "source_sha256": "b45c6f6a72fb55507c7e8232a4e7fe3d37f4af15fa5dcbd4d6e329ae2c3981d7",
+      "published_sha256": "b45c6f6a72fb55507c7e8232a4e7fe3d37f4af15fa5dcbd4d6e329ae2c3981d7",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-fb.json": {
+      "source_sha256": "4c493b2ce5b48901c30f68352d60a5ec0f297cbbc9ce8cf6f8068ed270d24f00",
+      "published_sha256": "4c493b2ce5b48901c30f68352d60a5ec0f297cbbc9ce8cf6f8068ed270d24f00",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-fc.json": {
+      "source_sha256": "865eccee4fbebcfdd8dbfeb502d78465c54bf4aa3ed86de00b63e180e8a3179b",
+      "published_sha256": "865eccee4fbebcfdd8dbfeb502d78465c54bf4aa3ed86de00b63e180e8a3179b",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-fd.json": {
+      "source_sha256": "1027a7231930b2afcdc74f0c7ca3175a819d95765c05b98e3031a55245e4695a",
+      "published_sha256": "1027a7231930b2afcdc74f0c7ca3175a819d95765c05b98e3031a55245e4695a",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-fe.json": {
+      "source_sha256": "5d2ff3e923756851f8df4c4372fa8736f568a4d0043d677b5efb9007e1b36e57",
+      "published_sha256": "5d2ff3e923756851f8df4c4372fa8736f568a4d0043d677b5efb9007e1b36e57",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
+    },
+    "legal-findings/records-ff.json": {
+      "source_sha256": "eeeede1472eabdea050863be82c49a4e521b04b6087b86a0be5ada4e477f778b",
+      "published_sha256": "eeeede1472eabdea050863be82c49a4e521b04b6087b86a0be5ada4e477f778b",
+      "source_repository": "lexifina/lean-us-law",
+      "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+      "provenance_scope": "Deterministic derivative of pinned CC0 export; external evidence only"
     }
   },
   "format": "commonwealth-static-release/v1",
