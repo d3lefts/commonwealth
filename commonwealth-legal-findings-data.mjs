@@ -1841,7 +1841,15 @@ export default {
           "line": 1,
           "blob_sha": "213b2a12b115db906686680a6c2f3f8e300fa599"
         }
-      ]
+      ],
+      "proof_reference": {
+        "file": "UsLaw/Faults/Cfr/DanglingRef/F176.lean",
+        "line": 259,
+        "theorem": "ok0",
+        "statement": "theorem ok0 : [f_c1b1b7e4a2ec, f_5e5057f4886f, f_da29bcf33e4f, f_5c9cd637ada2, f_d35316361420, f_d50286a31361, f_a8f1d02d6fda, f_eb43df64fbc3, f_296aef0902ef, f_df83cbb2f731].all Fault.ok = true := by decide +kernel",
+        "blob_sha": "19cae3717bf4cb20a86a1635d6d16e21266bf540",
+        "status": "SOURCE_LOCATED_NOT_REPLAYED"
+      }
     },
     {
       "id": "05bcf1862c95",
@@ -1876,7 +1884,15 @@ export default {
           "line": 2,
           "blob_sha": "213b2a12b115db906686680a6c2f3f8e300fa599"
         }
-      ]
+      ],
+      "proof_reference": {
+        "file": "UsLaw/Faults/Cfr/DanglingRef/F169.lean",
+        "line": 241,
+        "theorem": "ok7",
+        "statement": "theorem ok7 : [f_8f265a9097ae, f_359f7ae41f54, f_fa0b1594dc22, f_38b4917eb366, f_05bcf1862c95, f_4a4f914159b4, f_fc2578583ea7, f_8e67142128c6, f_408d98c5832e, f_477e0eebf598].all Fault.ok = true := by decide +kernel",
+        "blob_sha": "338e9f4c2276e1d0a1e3b07dad6082bc6656ad9b",
+        "status": "SOURCE_LOCATED_NOT_REPLAYED"
+      }
     },
     {
       "id": "22e48de60863",
@@ -1911,7 +1927,15 @@ export default {
           "line": 3,
           "blob_sha": "213b2a12b115db906686680a6c2f3f8e300fa599"
         }
-      ]
+      ],
+      "proof_reference": {
+        "file": "UsLaw/Faults/Cfr/DanglingRef/F174.lean",
+        "line": 242,
+        "theorem": "ok6",
+        "statement": "theorem ok6 : [f_947788d4902a, f_04879850bba5, f_aeaf2f58d5b8, f_22e48de60863, f_3321025985da, f_64e400869f6f, f_2acba1921d97, f_951b71bd5070, f_999697434308, f_d97215c553d9].all Fault.ok = true := by decide +kernel",
+        "blob_sha": "819de5af36425306708ae88132f41a635adfec29",
+        "status": "SOURCE_LOCATED_NOT_REPLAYED"
+      }
     },
     {
       "id": "28ae35867ff3",
@@ -1946,7 +1970,15 @@ export default {
           "line": 10,
           "blob_sha": "213b2a12b115db906686680a6c2f3f8e300fa599"
         }
-      ]
+      ],
+      "proof_reference": {
+        "file": "UsLaw/Faults/Cfr/DanglingRef/F159.lean",
+        "line": 261,
+        "theorem": "ok7",
+        "statement": "theorem ok7 : [f_10eb22436c75, f_28ae35867ff3, f_1335c2824250, f_855f3abead1b, f_182a991d337f, f_331d17f73168, f_17b356926368, f_78ebcf0d0468, f_ce2654feab17, f_b65a0ba7e67a].all Fault.ok = true := by decide +kernel",
+        "blob_sha": "b6e50338c305f5dea239dfc04e3ad5317e55d42d",
+        "status": "SOURCE_LOCATED_NOT_REPLAYED"
+      }
     },
     {
       "id": "7cc73fdb225d",
@@ -1981,7 +2013,15 @@ export default {
           "line": 11,
           "blob_sha": "213b2a12b115db906686680a6c2f3f8e300fa599"
         }
-      ]
+      ],
+      "proof_reference": {
+        "file": "UsLaw/Faults/Cfr/DanglingRef/F154.lean",
+        "line": 269,
+        "theorem": "ok1",
+        "statement": "theorem ok1 : [f_b77c86054ed3, f_c286fa8f14d0, f_7a60261d28c6, f_95f05d02e489, f_e8311b147db8, f_d4b10e76b71d, f_4234c8c64bb7, f_ac8826558cd3, f_aa42c56b248e, f_7cc73fdb225d].all Fault.ok = true := by decide +kernel",
+        "blob_sha": "b66fad920e3be18c144e68fe665dcecdde13302f",
+        "status": "SOURCE_LOCATED_NOT_REPLAYED"
+      }
     },
     {
       "id": "514fea03eb3c",
@@ -2016,7 +2056,15 @@ export default {
           "line": 12,
           "blob_sha": "213b2a12b115db906686680a6c2f3f8e300fa599"
         }
-      ]
+      ],
+      "proof_reference": {
+        "file": "UsLaw/Faults/Cfr/DanglingRef/F177.lean",
+        "line": 294,
+        "theorem": "ok5",
+        "statement": "theorem ok5 : [f_9de7ae30b9bc, f_3e31e17313b3, f_7d23e70f69db, f_1d618d10a8cc, f_f0b804a6f2ba, f_ad4413b2f7a1, f_d03e561d40e0, f_0081708f14bc, f_514fea03eb3c, f_52efefe5658e].all Fault.ok = true := by decide +kernel",
+        "blob_sha": "9f11803276ad188ff9da7dd0138298994a0d6b25",
+        "status": "SOURCE_LOCATED_NOT_REPLAYED"
+      }
     },
     {
       "id": "408f957cf724",
@@ -2051,7 +2099,15 @@ export default {
           "line": 13,
           "blob_sha": "213b2a12b115db906686680a6c2f3f8e300fa599"
         }
-      ]
+      ],
+      "proof_reference": {
+        "file": "UsLaw/Faults/Cfr/DanglingRef/F0.lean",
+        "line": 79,
+        "theorem": "ok0",
+        "statement": "theorem ok0 : [f_408f957cf724].all Fault.ok = true := by decide +kernel",
+        "blob_sha": "25086ee82682886aa9d7a29b730769aa55c7e2f1",
+        "status": "SOURCE_LOCATED_NOT_REPLAYED"
+      }
     },
     {
       "id": "76b71564d4cf",
@@ -2191,7 +2247,15 @@ export default {
           "line": 17,
           "blob_sha": "213b2a12b115db906686680a6c2f3f8e300fa599"
         }
-      ]
+      ],
+      "proof_reference": {
+        "file": "UsLaw/Faults/Cfr/DanglingRef/F0.lean",
+        "line": 94,
+        "theorem": "ok15",
+        "statement": "theorem ok15 : [f_ee2dfdae977a].all Fault.ok = true := by decide +kernel",
+        "blob_sha": "25086ee82682886aa9d7a29b730769aa55c7e2f1",
+        "status": "SOURCE_LOCATED_NOT_REPLAYED"
+      }
     },
     {
       "id": "a4a20f47b739",
@@ -2226,7 +2290,15 @@ export default {
           "line": 18,
           "blob_sha": "213b2a12b115db906686680a6c2f3f8e300fa599"
         }
-      ]
+      ],
+      "proof_reference": {
+        "file": "UsLaw/Faults/Cfr/DanglingRef/F0.lean",
+        "line": 95,
+        "theorem": "ok16",
+        "statement": "theorem ok16 : [f_a4a20f47b739].all Fault.ok = true := by decide +kernel",
+        "blob_sha": "25086ee82682886aa9d7a29b730769aa55c7e2f1",
+        "status": "SOURCE_LOCATED_NOT_REPLAYED"
+      }
     },
     {
       "id": "12047802489e",
