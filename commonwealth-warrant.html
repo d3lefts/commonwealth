@@ -19,6 +19,7 @@
 <script type="module" src="commonwealth-legal-integrity.mjs"></script>
 <script type="module" src="commonwealth-legal-findings.mjs"></script>
 <title>Formalized Law — Commonwealth</title>
+<link rel="stylesheet" href="commonwealth-visual.css">
 </head>
 <body class="cw-warrant">
 <a class="skip" href="#main">Skip to the evidence record</a>
@@ -37,20 +38,22 @@
     <div class="cw-warrant-actions"><a class="cw-warrant-primary" href="#legal-findings">Explore individual findings ↓</a><a class="cw-warrant-primary" href="#warrant-case">Explore a fictional case ↓</a><a href="#three-layers">Explore the three layers ↓</a></div>
     <p class="cw-warrant-boundary" role="note"><strong>Research tools, not a judicial warrant or permission to act.</strong> Explore real pinned federal findings alongside fictional decision and amendment checks. Upstream structural proofs are source-linked, not independently replayed by Commonwealth.</p>
   </div>
-  <div class="cw-warrant-seal" aria-hidden="true"><span>THE PUBLIC RECORD</span><div>⚖</div><strong>AUTHORITY · EVIDENCE · ASSURANCE</strong><small>SCOPE BEFORE CONCLUSION</small></div>
+  <aside class="cw2-law-summary" aria-label="Composition of the pinned federal findings corpus"><p>Federal law · pinned snapshot</p><strong>65,288</strong><span>Findings across five defect families</span><div class="cw2-law-breakdown"><div><span>Reviewed readings</span><b>31,512</b><i aria-hidden="true"><span style="width:48.266%"></span></i></div><div><span>Upstream-proved</span><b>26,199</b><i aria-hidden="true"><span style="width:40.128%"></span></i></div><div><span>Mechanical findings</span><b>7,577</b><i aria-hidden="true"><span style="width:11.606%"></span></i></div></div><small>Source: Lexifina / Alan Yahya · full pinned CC0 findings export. Structural proof references are source-linked, not independently replayed.</small></aside>
 </section>
 <section id="legal-findings" class="cw-warrant-case wrap" aria-labelledby="legal-findings-heading">
 <p class="cw-warrant-kicker">FORMALIZED LAW / FEDERAL RESEARCH</p><h2 id="legal-findings-heading">Search federal legal findings.</h2>
 <p>Search every finding in Alan Yahya and Lexifina’s pinned CC0 federal-law export. Follow the official text, affected provisions, reported defect, original reviewer reasoning and formal source. Distinguish a recorded reading from a structural theorem; neither alone establishes legal authority.</p>
-<p><strong>Federal findings · complete pinned export:</strong> 65,288 findings across all five families. All exported Lean source references are retained; Structural proof source locations and membership statements are linked for all upstream-proved findings. Detailed upstream judgments are imported by exact finding ID from the eleven pinned review archives. Open a record to inspect direct judgments, inherited pattern judgments where recoverable, layout decisions, presidential-status context, and structural proof statements. Unmatched records are explicitly marked. Official links may show newer law. The index searches citations, provision IDs, defect kinds, evidence basis and record IDs; open a record for full text and explanation.</p>
+<p>Filter by defect family or evidence basis. Each record exposes the source, original judgment where available, and exact structural theorem references for upstream-proved findings. Official links may show newer law. The corpus is a findings export, not the complete text of U.S. law.</p>
 <div class="cw-warrant-board"><div class="cw-warrant-view">
-<p><label for="cw-find-query">Search citation, provision, defect kind or finding ID</label> <input type="search" id="cw-find-query" placeholder="e.g. 40 U.S.C. or danglingRef" style="max-width:100%"></p>
-<p><label for="cw-find-family">Finding family</label> <select id="cw-find-family"><option value="">All</option><option>reference</option><option>numbering</option><option>wording</option><option>logic</option><option>outdated</option></select>
-<label for="cw-find-basis">Evidence basis</label> <select id="cw-find-basis"><option value="">All</option><option value="proved">Upstream proved</option><option value="mechanical">Mechanical</option><option value="reading">Reviewed reading</option></select></p>
-<p role="status" id="cw-find-count" aria-live="polite">65,288 records available. Select Search to load the local index.</p><p><button type="button" id="cw-find-load" class="cw-warrant-primary">Search records</button></p><div id="cw-find-list" style="overflow-wrap:anywhere"></div>
-<p><button type="button" id="cw-find-prev" class="cw-warrant-secondary">Previous</button> <button type="button" id="cw-find-next" class="cw-warrant-secondary">Next</button></p>
-<p><a href="https://lexifina.com/watch/us-law-errors">Explore the full upstream corpus</a> · <a href="https://github.com/lexifina/lean-us-law/tree/d4b263e6bcf15c8686a10246fb8ef3e392c2b04a">Pinned upstream repository</a> · <a href="legal-findings/catalog.json">Inspect full snapshot metadata</a> · <a href="legal-reviews/catalog.json">Review-history coverage and archive hashes</a> · <a href="legal-evidence/catalog.json">Supplemental evidence coverage</a> · <a href="https://github.com/lexifina/lean-us-law/blob/d4b263e6bcf15c8686a10246fb8ef3e392c2b04a/results/faults.jsonl">Download original upstream export</a></p>
-</div></div></section>
+<div class="cw2-law-search" role="search" aria-label="Search federal legal findings">
+<div><label for="cw-find-query">Citation, provision, defect or ID</label><input type="search" id="cw-find-query" placeholder="e.g. 40 U.S.C. or danglingRef"></div>
+<div><label for="cw-find-family">Finding family</label><select id="cw-find-family"><option value="">All</option><option>reference</option><option>numbering</option><option>wording</option><option>logic</option><option>outdated</option></select></div>
+<div><label for="cw-find-basis">Evidence basis</label><select id="cw-find-basis"><option value="">All</option><option value="proved">Upstream proved</option><option value="mechanical">Mechanical</option><option value="reading">Reviewed reading</option></select></div>
+<button type="button" id="cw-find-load" class="cw-warrant-primary">Search records</button>
+</div><div class="cw2-law-results"><p role="status" id="cw-find-count" aria-live="polite">65,288 records available. Select Search to load the local index.</p><div id="cw-find-list" style="overflow-wrap:anywhere"></div>
+<div class="cw2-law-pagination"><button type="button" id="cw-find-prev" class="cw-warrant-secondary" disabled>Previous</button><button type="button" id="cw-find-next" class="cw-warrant-secondary" disabled>Next</button></div></div>
+<div class="cw2-law-sources"><p><a href="https://lexifina.com/watch/us-law-errors">Explore the full upstream corpus</a> · <a href="https://github.com/lexifina/lean-us-law/tree/d4b263e6bcf15c8686a10246fb8ef3e392c2b04a">Pinned upstream repository</a> · <a href="legal-findings/catalog.json">Inspect full snapshot metadata</a> · <a href="legal-reviews/catalog.json">Review-history coverage and archive hashes</a> · <a href="legal-evidence/catalog.json">Supplemental evidence coverage</a> · <a href="https://github.com/lexifina/lean-us-law/blob/d4b263e6bcf15c8686a10246fb8ef3e392c2b04a/results/faults.jsonl">Download original upstream export</a></p>
+</div></div></div></section>
 <section id="three-layers" class="cw-warrant-layers wrap" aria-labelledby="layers-title">
   <p class="cw-warrant-kicker">GOVERNING RULES / THREE DISTINCT QUESTIONS</p>
   <h2 id="layers-title">A reason to act is not the same as permission to act.</h2>

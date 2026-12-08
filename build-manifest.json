@@ -75,9 +75,9 @@
       "source_sha256": "0ae25a20b94bd1db5148762698c7926c93b035989d4d739ecdb99bb0c56e547b"
     },
     "commonwealth-browser/index.html": {
-      "published_sha256": "ffc4ffce9130ae63213d5871f58c873f9db23026ca1b9242c4cb68c8aa2d65a9",
+      "published_sha256": "172b5be22e0376c4fc2256a95c40fcb350a393fb61ff3c6c514eb188001bcdc9",
       "source_sha256": "f901dc38a02553145915438092f3e79599ef388ba9603921cc6b856662396baa",
-      "independent_site_edit": "2026-12-07: coherent representative-first Commonwealth product narrative; scoped status and actual federal corpus coverage."
+      "independent_site_edit": "2026-12-08: civic editorial visual system and navigable product architecture."
     },
     "commonwealth-browser/participation-core.mjs": {
       "published_sha256": "42087d37826bcfc3f3e3125a80c7ab900a9bbf673efc7fbe876c4ccf58220ea9",
@@ -116,9 +116,9 @@
       "independent_site_edit": "2026-11-22: scoped Warrant language, living-voter trade-off bridge, exact replay and privacy boundaries; historical origin SHA retained where applicable."
     },
     "commonwealth-demos/living-voter.html": {
-      "published_sha256": "4e94d173e81e8c23dbe4f97aabafbe18b0a3d1d6f36b54a6f8d1440b2be70ede",
+      "published_sha256": "29cb07a07d92d41171d2bec85ed0c9cd96c0a9425011ac1e2d3a4ad0b6f72360",
       "source_sha256": "abc31211c36b1b6ea117b9904a954fd6c9b73cec9df745547cc6cf66620f9d1d",
-      "independent_site_edit": "2026-12-07: coherent representative-first Commonwealth product narrative; scoped status and actual federal corpus coverage."
+      "independent_site_edit": "2026-12-08: civic editorial visual system and navigable product architecture."
     },
     "commonwealth-family.css": {
       "published_sha256": "b2c07439c49ab3c7f0e1971555cd15b3d831375771f7e61fa3247d590f043461",
@@ -145,9 +145,9 @@
       "source_sha256": "b5452c15473542fc9f7f943dbf6d2ba906e48001e6f951f291f3cc5ae107d565"
     },
     "commonwealth-intelligence.html": {
-      "published_sha256": "2a82ac4b4d15950f552f53722fc5f348dbb2096a91995eaaaaa6c6c65928fe63",
+      "published_sha256": "8599a2439468f98a603cf84ccc2b582410eb8e31bcb24f864d7734a6bd9e935f",
       "source_sha256": "85597186f1f5c5f443f453445a94325b64695e8fbb43441808584a0aaea594b3",
-      "independent_site_edit": "2026-12-07: coherent representative-first Commonwealth product narrative; scoped status and actual federal corpus coverage."
+      "independent_site_edit": "2026-12-08: civic editorial visual system and navigable product architecture."
     },
     "commonwealth-intelligence.js": {
       "published_sha256": "af244d50dcdd9d30fee4edc9a1c7ed41675f11d462def1407bc4d343197abdf1",
@@ -162,9 +162,9 @@
       "source_sha256": "7ebaea8cf2e57f9e1c76bed104c2b0c85428e8876303cb7f58d23423038b4386"
     },
     "commonwealth-os.html": {
-      "published_sha256": "2828587bea8dac8a03fb9041e8f10f8fc5f7b2ce2847a38b52daf1154e10de39",
+      "published_sha256": "4f04ec51780ce958721434395a6ea8feaba90246a899292723e776d5ddcf36d1",
       "source_sha256": "36898a7d3153069813243337d6483b7b0b5c99e2f450d6ac8c1728e0be29edcc",
-      "independent_site_edit": "2026-12-07: coherent representative-first Commonwealth product narrative; scoped status and actual federal corpus coverage."
+      "independent_site_edit": "2026-12-08: civic editorial visual system and navigable product architecture."
     },
     "commonwealth-os.js": {
       "published_sha256": "4d7b4149c66bb8653acb3e0ced5816eee2093bf0811dbba428e9f0859edbf281",
@@ -188,23 +188,23 @@
       "source_sha256": "d50a769ae69fab83db927b07779fb38b952d7556760168dba9a8f28ca4257a7f"
     },
     "commonwealth.html": {
-      "published_sha256": "24640e8d7aedd12e0c6eb537f87f118c4012ff99cfb954bb870a7d52e2efb9fb",
+      "published_sha256": "598603b39a301d598a43daa12d0d06e2a6eb88079c6287b91c387e2a764488ac",
       "source_sha256": "be7cab3eb313c0e1daa6fc356eaaaf940eb61f846c4f56c0f2a642b760c5af82",
-      "independent_site_edit": "2026-12-07: coherent representative-first Commonwealth product narrative; scoped status and actual federal corpus coverage."
+      "independent_site_edit": "2026-12-08: civic editorial visual system and navigable product architecture."
     },
     "index.html": {
       "source_sha256": "5acb3fdf39076b76626e31975fbbb32bddf78c5e8acd83d7d5230a0a46dc6dac",
-      "published_sha256": "24640e8d7aedd12e0c6eb537f87f118c4012ff99cfb954bb870a7d52e2efb9fb",
+      "published_sha256": "598603b39a301d598a43daa12d0d06e2a6eb88079c6287b91c387e2a764488ac",
       "source_repository": "d3lefts/commonwealth",
       "provenance_scope": "independent product-owned asset; not part of historical NIGHTFALL source commit",
-      "independent_site_edit": "2026-12-07: coherent representative-first Commonwealth product narrative; scoped status and actual federal corpus coverage."
+      "independent_site_edit": "2026-12-08: civic editorial visual system and navigable product architecture."
     },
     "journey.html": {
       "source_sha256": "cb1ad3f9ff322f9d6fb35935b408c1259255fd15bbb9f5eab88f98a80566d656",
-      "published_sha256": "ff0354b4b4ac9186f1c3436513b1875ddeabe64e965de0d068385367cdab6fac",
+      "published_sha256": "0aebbed5e854356bb9600ab0d544a67dd47c815d0e90b85ac93e3e41467e8dd8",
       "source_repository": "d3lefts/commonwealth",
       "provenance_scope": "independent product-owned asset; not part of historical NIGHTFALL source commit",
-      "independent_site_edit": "2026-12-07: coherent representative-first Commonwealth product narrative; scoped status and actual federal corpus coverage."
+      "independent_site_edit": "2026-12-08: civic editorial visual system and navigable product architecture."
     },
     "sitemap.xml": {
       "source_sha256": "7bcf7b31331f3bd7d9879a40958b9d6cc7f102b8f2edac5cef9c90d5b7c83c66",
@@ -235,11 +235,11 @@
     },
     "commonwealth-warrant.html": {
       "source_sha256": "b3e331a474c6b911a4881472eacc53db1167f1bd9574bd3ee82d00d45384bf75",
-      "published_sha256": "72f58f6d6d43e1cbf3cce706e651032da97dbe74f2de01b0e1c7772bde7c588c",
+      "published_sha256": "b535def2168510ceefd0cb3ce14e47e1588abe1c35d3b52f3167147ea8c4278f",
       "source_repository": "d3lefts/d3lefts",
       "source_ref": "1eac242d5b6250b50ee4d0d05e8e38aaadf08ca9",
       "provenance_scope": "Fictional Warrant legal-evidence interface, independently released by Commonwealth",
-      "independent_site_edit": "2026-12-07: coherent representative-first Commonwealth product narrative; scoped status and actual federal corpus coverage."
+      "independent_site_edit": "2026-12-08: civic editorial visual system and navigable product architecture."
     },
     "commonwealth-warrant.css": {
       "source_sha256": "7ef02ca1ba4f87a84fbf9810c04db1993cd4ea0efa28cb83082d2c241fc05205",
@@ -257,11 +257,11 @@
       "provenance_scope": "Fictional Warrant legal-evidence interface, independently released by Commonwealth"
     },
     "civic-tradeoffs.html": {
-      "published_sha256": "3a336f52a85edcbc07be6f8ee3d7acdf9cdd8b1e1c2ce2d414480a4604e8da7a",
+      "published_sha256": "c3eec7b892dfba2e84cf73eaea48534e2a95213c53187f63953f230e07aaada6",
       "source_sha256": "2edacdc4174c4b7cbd559dac22124857758e0ab1e614b33ba4b07ecbeff73fd9",
       "source_repository": "d3lefts/commonwealth",
       "provenance_scope": "Original synthetic Commonwealth Civic Trade-off Lab; external site contributed interaction concepts only, no copied code or media.",
-      "independent_site_edit": "2026-12-07: coherent representative-first Commonwealth product narrative; scoped status and actual federal corpus coverage."
+      "independent_site_edit": "2026-12-08: civic editorial visual system and navigable product architecture."
     },
     "civic-tradeoffs.css": {
       "published_sha256": "4f52d0e9c67a0bc7b51375812432565d736d0abc7cc859144d1c028a1872116f",
@@ -10752,6 +10752,13 @@
       "source_repository": "lexifina/lean-us-law",
       "source_ref": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
       "provenance_scope": "Pinned supplemental review and theorem source evidence; no independent kernel replay"
+    },
+    "commonwealth-visual.css": {
+      "source_sha256": "12b36b3d5ee62dc59b0f86fad8eeadec68f18e31f0858689872f91742ef85942",
+      "source_repository": "d3lefts/commonwealth",
+      "provenance_scope": "Original Commonwealth product visual system",
+      "published_sha256": "12b36b3d5ee62dc59b0f86fad8eeadec68f18e31f0858689872f91742ef85942",
+      "independent_site_edit": "2026-12-08: civic editorial visual system and navigable product architecture."
     }
   },
   "format": "commonwealth-static-release/v1",
