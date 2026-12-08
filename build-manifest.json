@@ -188,16 +188,16 @@
       "source_sha256": "d50a769ae69fab83db927b07779fb38b952d7556760168dba9a8f28ca4257a7f"
     },
     "commonwealth.html": {
-      "published_sha256": "7d49ab38cb0a199205965f82199566fe53f4bd82b84c4d2dba3cfd891c078ba3",
+      "published_sha256": "901768b32ccac261e317182ba2c96c91820b6394cdda7dcd1ed9d46cbdc50c43",
       "source_sha256": "be7cab3eb313c0e1daa6fc356eaaaf940eb61f846c4f56c0f2a642b760c5af82",
-      "independent_site_edit": "2026-12-07: legal integrity integration; historical source hash retained."
+      "independent_site_edit": "2026-12-07: public formalized-law explorer; legacy URLs retained."
     },
     "index.html": {
       "source_sha256": "5acb3fdf39076b76626e31975fbbb32bddf78c5e8acd83d7d5230a0a46dc6dac",
-      "published_sha256": "7d49ab38cb0a199205965f82199566fe53f4bd82b84c4d2dba3cfd891c078ba3",
+      "published_sha256": "901768b32ccac261e317182ba2c96c91820b6394cdda7dcd1ed9d46cbdc50c43",
       "source_repository": "d3lefts/commonwealth",
       "provenance_scope": "independent product-owned asset; not part of historical NIGHTFALL source commit",
-      "independent_site_edit": "2026-12-07: legal integrity integration; historical source hash retained."
+      "independent_site_edit": "2026-12-07: public formalized-law explorer; legacy URLs retained."
     },
     "journey.html": {
       "source_sha256": "cb1ad3f9ff322f9d6fb35935b408c1259255fd15bbb9f5eab88f98a80566d656",
@@ -235,11 +235,11 @@
     },
     "commonwealth-warrant.html": {
       "source_sha256": "b3e331a474c6b911a4881472eacc53db1167f1bd9574bd3ee82d00d45384bf75",
-      "published_sha256": "fe652686050f29c47233b6431b24a67caadc45547fd050762f0b41c16d93e9e1",
+      "published_sha256": "7565ac1ee0767a6a46eaef653853449cff50ca38a7b6726d01da7fea3ca852b1",
       "source_repository": "d3lefts/d3lefts",
       "source_ref": "1eac242d5b6250b50ee4d0d05e8e38aaadf08ca9",
       "provenance_scope": "Fictional Warrant legal-evidence interface, independently released by Commonwealth",
-      "independent_site_edit": "2026-12-07: legal integrity integration; historical source hash retained."
+      "independent_site_edit": "2026-12-07: public formalized-law explorer; legacy URLs retained."
     },
     "commonwealth-warrant.css": {
       "source_sha256": "7ef02ca1ba4f87a84fbf9810c04db1993cd4ea0efa28cb83082d2c241fc05205",
@@ -301,6 +301,18 @@
       "published_sha256": "874e7b37dd43357b602aa4bd70efc4ba6446aadd540ca75b16ea1addbc782eb4",
       "source_repository": "d3lefts/commonwealth",
       "provenance_scope": "CC0 upstream summary with pinned source and external-only assurance"
+    },
+    "commonwealth-legal-findings.mjs": {
+      "source_sha256": "3062b5ceb369d245eba3cbfaebb4ad035677991ca3c7f46706ad0229bea417f4",
+      "published_sha256": "3062b5ceb369d245eba3cbfaebb4ad035677991ca3c7f46706ad0229bea417f4",
+      "source_repository": "d3lefts/commonwealth",
+      "provenance_scope": "Original local explorer"
+    },
+    "commonwealth-legal-findings-data.mjs": {
+      "source_sha256": "a38dc358116b2619bbfc25de1a118e7c6a96ca75abcefafb0b22af02a614fb45",
+      "published_sha256": "a38dc358116b2619bbfc25de1a118e7c6a96ca75abcefafb0b22af02a614fb45",
+      "source_repository": "d3lefts/commonwealth",
+      "provenance_scope": "Pinned CC0 upstream result rows, not independently replayed"
     }
   },
   "format": "commonwealth-static-release/v1",
