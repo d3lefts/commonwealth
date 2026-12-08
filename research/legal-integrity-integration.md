@@ -1,0 +1,20 @@
+# Legal integrity integration — 2026-12-07
+
+Source: Alan Yahya, Lexifina, [Formally detecting logical errors in US law](https://lexifina.com/blog/logical-errors-in-us-law), Dec 5. [Pinned CC0 source](https://github.com/lexifina/lean-us-law/tree/d4b263e6bcf15c8686a10246fb8ef3e392c2b04a); [schema](https://github.com/lexifina/lean-us-law/blob/d4b263e6bcf15c8686a10246fb8ef3e392c2b04a/results/SCHEMA.md). Exact summary blob 2c0f37e6c802d86fd221d69c07384e36fc6d8ba9; SHA-256 a73e7136743b68dd95a6a2188cfd00c16aa769085559dcea06a47cec772f8de2. Upstream Lean 4.35.0; Commonwealth retains its separate pinned compiler. Upstream totals differ from the article; do not mix releases or infer independent validation. Snapshot is summary only, not individual evidence or proof receipts.
+
+## Phase 1
+Native Warrant section, homepage link, pinned external summary, original closed-register amendment example, and automated release gate. Prediction: deleting R2 introduces exactly two dangling references; explicit repair removes them; an incomplete register yields unresolved coverage rather than a definitive dangling-reference label. Counterexample fixture: duplicate designations. Test with node scripts/test_legal_integrity.mjs. No Lean proof or independent human legal review of this new checker.
+
+## Phase 2 (not implemented)
+Ingest a small pinned upstream per-fault sample with exact official citation, words, source edition, stable ID, kind, basis, screen note, and Lean declaration path. Distinguish source identity, effectivity, model completeness, interpretation, proof replay and authority. Compare a stratified sample with official sources and an independent reviewer. Do not translate upstream proved into Commonwealth certified. Preserve disagreements and withdrawals. Confirm licenses per corpus before reuse.
+
+## Phase 3 (not implemented)
+Build a versioned provision graph and typed amendment transaction with unique location/word matching, explicit effective intervals, historical references, dependency closure, coverage failures, before/after deltas and replay receipts. Model semantic clashes as review candidates; preserve policy choices and contested findings. Start with one official bill and a bounded source snapshot. Independently check amended text against official sources; legal experts adjudicate interpretations. Separate formal and legal status from human authorization. No official ballots, privacy-sensitive profile ingestion, automated publication or institutional decision authority.
+
+## Individual-record integration — 2026-12-07
+
+Imported eight exact JSONL slices (160 rows, 146 unique IDs). Preserved source row numbers, blob SHAs, original record fields, and upstream snapshot SHA. Family coverage: reference 26, numbering 20, wording 20, logic 60, outdated 20. Basis coverage: proved 32, mechanical 7, reading 107. This selection is an initial nonrepresentative set, not all findings or an estimate of the defect distribution. The public explorer supports full local search and evidence/family filtering. Each record links directly to the pinned source result row, Lean file, official law and upstream review archive. Detailed review judgments are still missing; direct download in this session failed due to network/DNS restrictions. The displayed upstream source field is a review summary, not a reconstructed history. Future ingestion must join compressed judgments by exact stable ID (hash of fid for reading reviews; candidate IDs for mechanical triage; explicit IDs for round-three changes) and preserve ambiguous/unmatched cases. No proof replay or legal adjudication claimed.
+
+Public product terminology retired: use Formalized Law and plain evidence terms; keep historical compatibility routes. Existing release tests are extended to exercise source record search, basis filters, evidence expansion, and links. No novelty claim.
+
+All 32 upstream-proved records now carry an inspected theorem source location, declaration name, statement, and file blob SHA. The fault declaration itself is a Lean data value, not a theorem; the UI links the separate theorem. The source was inspected, not kernel-replayed by Commonwealth.

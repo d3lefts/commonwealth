@@ -1,0 +1,264 @@
+{
+  "format": "cw-external-legal-summary/v1",
+  "provider": "Lexifina / Alan Yahya",
+  "repository": "https://github.com/lexifina/lean-us-law",
+  "commit": "d4b263e6bcf15c8686a10246fb8ef3e392c2b04a",
+  "source_path": "results/summary.json",
+  "source_blob_sha": "2c0f37e6c802d86fd221d69c07384e36fc6d8ba9",
+  "source_sha256": "a73e7136743b68dd95a6a2188cfd00c16aa769085559dcea06a47cec772f8de2",
+  "license": "CC0-1.0",
+  "retrieved_on": "2026-12-07",
+  "assurance": "EXTERNAL_REPORTED_NOT_REPLAYED",
+  "summary": {
+    "faults": 65288,
+    "by_basis": {
+      "proved": 26199,
+      "mechanical": 7577,
+      "reading": 31512
+    },
+    "by_family": {
+      "reference": 33991,
+      "numbering": 311,
+      "wording": 21777,
+      "logic": 1516,
+      "outdated": 7693
+    },
+    "in_force": 65261,
+    "screened": 8,
+    "rows": [
+      {
+        "family": "reference",
+        "kind": "danglingRef",
+        "basis": "mechanical",
+        "faults": 1524
+      },
+      {
+        "family": "reference",
+        "kind": "danglingRef",
+        "basis": "proved",
+        "faults": 14925
+      },
+      {
+        "family": "reference",
+        "kind": "danglingRef",
+        "basis": "reading",
+        "faults": 121
+      },
+      {
+        "family": "reference",
+        "kind": "refToInactive",
+        "basis": "mechanical",
+        "faults": 416
+      },
+      {
+        "family": "reference",
+        "kind": "refToInactive",
+        "basis": "proved",
+        "faults": 9281
+      },
+      {
+        "family": "reference",
+        "kind": "refToInactive",
+        "basis": "reading",
+        "faults": 10
+      },
+      {
+        "family": "reference",
+        "kind": "wrongReference",
+        "basis": "mechanical",
+        "faults": 1128
+      },
+      {
+        "family": "reference",
+        "kind": "wrongReference",
+        "basis": "proved",
+        "faults": 269
+      },
+      {
+        "family": "reference",
+        "kind": "wrongReference",
+        "basis": "reading",
+        "faults": 6317
+      },
+      {
+        "family": "numbering",
+        "kind": "designationGap",
+        "basis": "mechanical",
+        "faults": 18
+      },
+      {
+        "family": "numbering",
+        "kind": "designationGap",
+        "basis": "proved",
+        "faults": 29
+      },
+      {
+        "family": "numbering",
+        "kind": "designationGap",
+        "basis": "reading",
+        "faults": 28
+      },
+      {
+        "family": "numbering",
+        "kind": "duplicateDesignation",
+        "basis": "mechanical",
+        "faults": 50
+      },
+      {
+        "family": "numbering",
+        "kind": "duplicateDesignation",
+        "basis": "proved",
+        "faults": 163
+      },
+      {
+        "family": "numbering",
+        "kind": "duplicateDesignation",
+        "basis": "reading",
+        "faults": 23
+      },
+      {
+        "family": "wording",
+        "kind": "extraWord",
+        "basis": "mechanical",
+        "faults": 463
+      },
+      {
+        "family": "wording",
+        "kind": "extraWord",
+        "basis": "reading",
+        "faults": 3067
+      },
+      {
+        "family": "wording",
+        "kind": "figureSlip",
+        "basis": "mechanical",
+        "faults": 1
+      },
+      {
+        "family": "wording",
+        "kind": "figureSlip",
+        "basis": "reading",
+        "faults": 685
+      },
+      {
+        "family": "wording",
+        "kind": "missingWord",
+        "basis": "mechanical",
+        "faults": 542
+      },
+      {
+        "family": "wording",
+        "kind": "missingWord",
+        "basis": "reading",
+        "faults": 2762
+      },
+      {
+        "family": "wording",
+        "kind": "punctuation",
+        "basis": "mechanical",
+        "faults": 2013
+      },
+      {
+        "family": "wording",
+        "kind": "punctuation",
+        "basis": "proved",
+        "faults": 1532
+      },
+      {
+        "family": "wording",
+        "kind": "punctuation",
+        "basis": "reading",
+        "faults": 1471
+      },
+      {
+        "family": "wording",
+        "kind": "wrongWord",
+        "basis": "mechanical",
+        "faults": 1397
+      },
+      {
+        "family": "wording",
+        "kind": "wrongWord",
+        "basis": "reading",
+        "faults": 7844
+      },
+      {
+        "family": "logic",
+        "kind": "circular",
+        "basis": "reading",
+        "faults": 88
+      },
+      {
+        "family": "logic",
+        "kind": "conflictingDefinition",
+        "basis": "reading",
+        "faults": 64
+      },
+      {
+        "family": "logic",
+        "kind": "contradiction",
+        "basis": "reading",
+        "faults": 967
+      },
+      {
+        "family": "logic",
+        "kind": "gap",
+        "basis": "reading",
+        "faults": 55
+      },
+      {
+        "family": "logic",
+        "kind": "impossibleRule",
+        "basis": "mechanical",
+        "faults": 2
+      },
+      {
+        "family": "logic",
+        "kind": "impossibleRule",
+        "basis": "reading",
+        "faults": 231
+      },
+      {
+        "family": "logic",
+        "kind": "invertedRule",
+        "basis": "reading",
+        "faults": 109
+      },
+      {
+        "family": "outdated",
+        "kind": "expired",
+        "basis": "reading",
+        "faults": 6227
+      },
+      {
+        "family": "outdated",
+        "kind": "heldUnconstitutional",
+        "basis": "mechanical",
+        "faults": 21
+      },
+      {
+        "family": "outdated",
+        "kind": "staleName",
+        "basis": "mechanical",
+        "faults": 2
+      },
+      {
+        "family": "outdated",
+        "kind": "staleName",
+        "basis": "reading",
+        "faults": 1443
+      }
+    ],
+    "files": {
+      "faults": 65288,
+      "by-family/reference": 33991,
+      "by-family/numbering": 311,
+      "by-family/wording": 21777,
+      "by-family/logic": 1516,
+      "by-family/outdated": 7693,
+      "mechanical": 33776,
+      "logical": 1516,
+      "proved": 26199
+    }
+  }
+}

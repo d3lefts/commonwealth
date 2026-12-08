@@ -45,7 +45,7 @@ try{
       ["commonwealth-demos/living-voter.html","Living Voter"],
       ["journey.html","Commonwealth"],
       ["civic-tradeoffs.html","Commonwealth"],
-      ["commonwealth-warrant.html","The Warrant"]
+      ["commonwealth-warrant.html","Formalized Law"]
     ];
     for(const [route,title] of journeys){
       const response=await page.goto(origin+route,{waitUntil:"load",timeout:30000});
@@ -123,6 +123,26 @@ try{
     // Public Warrant never promotes fictional evidence into legal authorization.
     await page.goto(origin+"commonwealth-warrant.html",{waitUntil:"load"});
     assert.equal(await page.locator("#warrant-case-status").innerText(),"ILLUSTRATIVE");
+    await page.locator("#cw-find-load").click();
+    await page.waitForFunction(()=>document.getElementById("cw-find-count").textContent.includes("65288 matching"));
+    assert.match(await page.locator("#cw-find-count").innerText(),/65288 matching imported records/);
+    await page.locator("#cw-find-basis").selectOption("proved");
+    await page.waitForFunction(()=>document.getElementById("cw-find-count").textContent.includes("26199 matching"));
+    assert.match(await page.locator("#cw-find-count").innerText(),/26199 matching imported records/);
+    await page.locator("#cw-find-query").fill("eb43df64fbc3");
+    await page.locator("#cw-find-load").click();
+    await page.waitForFunction(()=>document.getElementById("cw-find-count").textContent.startsWith("1 matching"));
+    assert.match(await page.locator("#cw-find-count").innerText(),/1 matching imported records/);
+    await page.locator("#cw-find-list summary").click();
+    await page.waitForFunction(()=>document.getElementById("cw-find-list").textContent.includes("49 U.S.C. 1657"));
+    assert.match(await page.locator("#cw-find-list").innerText(),/49 U.S.C. 1657/);
+    assert.equal(await page.locator('#cw-find-list a[href^="https://www.ecfr.gov/"]').count(),1);
+    await page.locator(".cw-legal-review").waitFor({state:"visible"});
+    assert.match(await page.locator(".cw-legal-review").innerText(),/exact-ID judgment/);
+    assert.equal(await page.locator(".cw-legal-review a").first().isVisible(),true);
+    assert.match(await page.locator(".cw-legal-review").innerText(),/Structural proof/);
+    await page.locator("#cw-find-query").fill("");
+    await page.locator("#cw-find-basis").selectOption("");
     assert.equal(await page.locator("#budget-warrant").isVisible(),true);
     assert.equal(await page.locator('#budget-warrant a[href="civic-tradeoffs.html#builder"]').count(),1);
 

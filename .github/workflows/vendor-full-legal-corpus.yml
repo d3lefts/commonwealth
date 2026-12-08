@@ -1,0 +1,43 @@
+name: Vendor full pinned federal legal corpus
+on:
+  push:
+    branches: [legal-integrity-lint]
+    paths:
+      - "scripts/import_full_legal_corpus.py"
+      - ".github/workflows/vendor-full-legal-corpus.yml"
+permissions:
+  contents: write
+concurrency:
+  group: commonwealth-pinned-corpus-import
+  cancel-in-progress: false
+jobs:
+  vendor:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: legal-integrity-lint
+      - name: Verify expected branch head and import all records
+        run: |
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          python3 scripts/import_full_legal_corpus.py
+          python3 scripts/test_full_legal_corpus.py
+          python3 scripts/test_standalone.py .
+          node scripts/test_legal_integrity.mjs
+          node scripts/test_civic_tradeoffs.mjs
+      - name: Commit deterministic vendored assets to integration branch only
+        run: |
+          git config user.name "Commonwealth corpus importer"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/legal-findings legal-findings site/build-manifest.json build-manifest.json site/commonwealth-warrant.html commonwealth-warrant.html site/commonwealth-legal-findings.mjs commonwealth-legal-findings.mjs
+          git diff --cached --stat | tail -n 3
+          if ! git diff --cached --quiet; then
+            git commit -m "Vendor all 65,288 pinned federal findings with verified indexes"
+            git push origin HEAD:refs/heads/legal-integrity-lint
+          fi
+          git rev-parse HEAD
+      - uses: actions/upload-artifact@v4
+        with:
+          name: full-federal-corpus-catalog
+          path: site/legal-findings/catalog.json

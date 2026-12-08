@@ -74,7 +74,7 @@ for(const stance of STANCES){
  assert.equal(w.livingVoter.stance,stance);
  assert.equal(w.livingVoter.storedOrSubmitted,false);
  assert.equal(JSON.parse(exportedPlan(p,stance)).warrant.livingVoter.stance,stance);
- assert.match(receipt(p,stance),/THE WARRANT: CW-W-HARBORVIEW-001/);
+ assert.match(receipt(p,stance),/DECISION EVIDENCE: CW-W-HARBORVIEW-001/);
 }
 assert.throws(()=>decisionWarrant(p,"official-vote"),RangeError);
 assert.throws(()=>receipt(p,"official-vote"),RangeError);

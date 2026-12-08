@@ -59,7 +59,7 @@ export function evaluatePlan({scenario="baseline",selected=[],levy=0}={}) {
   };
 }
 
-/** Decision Warrant: scope-limited snapshot, never an authorization. */
+/** Decision evidence: scope-limited snapshot, never an authorization. */
 export const WARRANT_ID = "CW-W-HARBORVIEW-001";
 export const STANCES = Object.freeze(["support","oppose","unsure","no-preference","not-stated"]);
 export function decisionWarrant(plan, stance="not-stated") {
@@ -87,7 +87,7 @@ export function decisionWarrant(plan, stance="not-stated") {
     representation:{status:"NO_COMPARABLE_RECORDED_VOTE",fictionalMembersOnly:true},
     assurance:{status:"ARITHMETIC_REPLAY_SCOPE_ONLY",legalReview:"NOT_PERFORMED",
       fundingForecast:"NOT_VALIDATED",independentFiscalAudit:"NOT_PERFORMED"},
-    limitation:"No real jurisdiction, vote, fiscal forecast, legal approval, personal profile sync or official Warrant issuance."
+    limitation:"No real jurisdiction, vote, fiscal forecast, legal approval, personal profile sync or official authorization."
   };
 }
 
@@ -113,7 +113,7 @@ export function receipt(plan, stance="not-stated") {
   lines.push("Cuts: "+money(p.cuts)+"; Revenue: "+money(p.revenue));
   lines.push("Gap closed: "+money(p.covered)+"; Remaining: "+money(p.remaining)+"; Surplus: "+money(p.surplus));
   lines.push("Target met: "+(p.targetMet?"YES":"NO"));
-  lines.push("THE WARRANT: "+warrant.id+" · "+warrant.class);
+  lines.push("DECISION EVIDENCE: "+warrant.id+" · "+warrant.class);
   lines.push("Authority: "+warrant.authority.status+"; Evidence: "+warrant.evidence.status+"; Arithmetic: "+warrant.cost.status);
   lines.push("Living Voter stance: "+stance+" (hypothetical, not a ballot; no representative record)");
   lines.push("Assumptions: fixed annual amounts; no behavioral, equity, tax incidence, legal or second-order effects modeled.");

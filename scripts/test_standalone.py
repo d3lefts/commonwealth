@@ -79,7 +79,7 @@ def audit(root: Path):
     voter = (site / "commonwealth-demos/living-voter.html").read_text()
     assert 'href="../civic-tradeoffs.html#builder"' in voter
     # User-facing terminology: historic JS identifiers/anchors may remain for compatibility,
-    # but the published narrative must call the artifacts Warrants, never Proof Passports.
+    # but the public narrative uses plain legal evidence language, never Proof Passports.
     legacy = re.compile(r'(?i)\b(?:technical\s+)?proof\s+passports?\b|'
                         r'\bdemocratic\s+assurance\s+passports?\b|\bevidence\s+passport\b')
     for public in list(site.rglob("*.html")) + list(site.rglob("*.mjs")):
@@ -91,7 +91,10 @@ def audit(root: Path):
     for dangerous in ("localStorage", "sessionStorage", "sendBeacon", "fetch(", "XMLHttpRequest"):
         assert dangerous not in guided_script, "Guided preferences must be local-only: " + dangerous
     assert "not saved" in (site / "journey.html").read_text().lower()
-    assert "The Warrant" in (site / "commonwealth.html").read_text()
+    assert "Formalized Law" in (site / "commonwealth.html").read_text()
+    assert 'id="legal-findings"' in warrant
+    assert "commonwealth-legal-findings-data.mjs" in manifest["files"]
+    assert "commonwealth-legal-findings.mjs" in manifest["files"]
     assert "not a judicial warrant" in (site / "commonwealth-warrant.html").read_text()
     assert "commonwealth-warrant.html" in (site / "sitemap.xml").read_text()
     all_links = 0

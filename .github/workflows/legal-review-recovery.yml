@@ -1,0 +1,43 @@
+name: Recover pinned legal review histories
+on:
+  push:
+    branches: [legal-integrity-lint]
+    paths:
+      - "scripts/recover_legal_review_histories.py"
+      - "scripts/test_legal_review_histories.py"
+      - ".github/workflows/legal-review-recovery.yml"
+permissions:
+  contents: write
+concurrency:
+  group: commonwealth-pinned-review-import
+  cancel-in-progress: false
+jobs:
+  recover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: legal-integrity-lint
+      - name: Recover and independently verify all exact-ID review judgments
+        run: |
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          command -v zstd || (sudo apt-get update && sudo apt-get install -y zstd)
+          python3 scripts/recover_legal_review_histories.py
+          python3 scripts/test_legal_review_histories.py
+          python3 scripts/test_full_legal_corpus.py
+          python3 scripts/test_standalone.py .
+      - name: Commit vendored review evidence to integration branch
+        run: |
+          git config user.name "Commonwealth corpus importer"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/legal-reviews legal-reviews site/build-manifest.json build-manifest.json site/commonwealth-warrant.html commonwealth-warrant.html site/commonwealth-legal-findings.mjs commonwealth-legal-findings.mjs
+          if ! git diff --cached --quiet; then
+            git commit -m "Vendor full exact-ID upstream review histories"
+            git push origin HEAD:refs/heads/legal-integrity-lint
+          fi
+          git rev-parse HEAD
+      - uses: actions/upload-artifact@v4
+        with:
+          name: full-legal-review-catalog
+          path: site/legal-reviews/catalog.json
