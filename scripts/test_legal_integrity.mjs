@@ -18,15 +18,16 @@ console.log("PASS: fictional structural regression and external aggregate consis
 
 import records from "../site/commonwealth-legal-findings-data.mjs";
 import {searchFindings} from "../site/commonwealth-legal-findings.mjs";
+const all=Object.keys(s.summary.by_family).flatMap(f=>JSON.parse(fs.readFileSync(new URL("../site/legal-findings/index-"+f+".json",import.meta.url),"utf8")));
 assert.equal(records.records.length,146);
 assert.equal(new Set(records.records.map(r=>r.id)).size,146);
 assert.equal(records.upstream_commit,s.commit);
-assert.equal(searchFindings("","","proved").length,32);
-assert.equal(searchFindings("","","mechanical").length,7);
-assert.equal(searchFindings("","","reading").length,107);
-assert.equal(searchFindings("","logic").length,60);
-assert.equal(searchFindings("eb43df64fbc3").length,1);
-assert.equal(searchFindings("nonexistent unique record").length,0);
+assert.equal(searchFindings(all,"","proved").length,26199);
+assert.equal(searchFindings(all,"","mechanical").length,7577);
+assert.equal(searchFindings(all,"","reading").length,31512);
+assert.equal(JSON.parse(fs.readFileSync(new URL("../site/legal-findings/index-logic.json",import.meta.url),"utf8")).length,1516);
+assert.equal(searchFindings(all,"eb43df64fbc3").length,1);
+assert.equal(searchFindings(all,"nonexistent unique record").length,0);
 for(const r of records.records){
  assert.match(r.id,/^[a-f0-9]{12}$/);
  assert.ok(r.citation&&r.provision_id&&r.source&&r.explanation&&r.lean_file&&r.lean_decl);

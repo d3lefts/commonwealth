@@ -17,7 +17,7 @@ paths = ["", "commonwealth.html", "commonwealth-os.html",
          "commonwealth-intelligence.html", "commonwealth-browser/index.html",
          "commonwealth-demos/living-voter.html", "journey.html", "commonwealth-guided.css",
          "commonwealth-guided.js", "commonwealth-shell.css",
-         "commonwealth-shell.js", "commonwealth-mark.svg", "build-manifest.json"]
+         "commonwealth-shell.js", "commonwealth-mark.svg", "commonwealth-warrant.html", "legal-findings/catalog.json", "legal-findings/index-logic.json", "legal-findings/records-eb.json", "build-manifest.json"]
 for path in paths:
     local = SITE / (path or "index.html")
     expected = hashlib.sha256(local.read_bytes()).hexdigest()

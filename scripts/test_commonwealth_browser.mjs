@@ -123,13 +123,18 @@ try{
     // Public Warrant never promotes fictional evidence into legal authorization.
     await page.goto(origin+"commonwealth-warrant.html",{waitUntil:"load"});
     assert.equal(await page.locator("#warrant-case-status").innerText(),"ILLUSTRATIVE");
-    await page.locator("#cw-find-count").waitFor({state:"visible"});
-    assert.match(await page.locator("#cw-find-count").innerText(),/146 matching imported records/);
+    await page.locator("#cw-find-load").click();
+    await page.waitForFunction(()=>document.getElementById("cw-find-count").textContent.includes("65288 matching"));
+    assert.match(await page.locator("#cw-find-count").innerText(),/65288 matching imported records/);
     await page.locator("#cw-find-basis").selectOption("proved");
-    assert.match(await page.locator("#cw-find-count").innerText(),/32 matching imported records/);
+    await page.waitForFunction(()=>document.getElementById("cw-find-count").textContent.includes("26199 matching"));
+    assert.match(await page.locator("#cw-find-count").innerText(),/26199 matching imported records/);
     await page.locator("#cw-find-query").fill("eb43df64fbc3");
+    await page.locator("#cw-find-load").click();
+    await page.waitForFunction(()=>document.getElementById("cw-find-count").textContent.startsWith("1 matching"));
     assert.match(await page.locator("#cw-find-count").innerText(),/1 matching imported records/);
     await page.locator("#cw-find-list summary").click();
+    await page.waitForFunction(()=>document.getElementById("cw-find-list").textContent.includes("49 U.S.C. 1657"));
     assert.match(await page.locator("#cw-find-list").innerText(),/49 U.S.C. 1657/);
     assert.equal(await page.locator('#cw-find-list a[href^="https://www.ecfr.gov/"]').count(),1);
     await page.locator("#cw-find-query").fill("");
