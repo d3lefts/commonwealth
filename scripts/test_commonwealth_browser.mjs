@@ -38,7 +38,7 @@ try{
         errors.push("HTTP "+response.status()+" "+response.url());
     });
     const journeys=[
-      ["index.html","A More Informed Republic"],
+      ["index.html","Democracy, in the present tense"],
       ["commonwealth-os.html","Commonwealth"],
       ["commonwealth-intelligence.html","Commonwealth"],
       ["commonwealth-browser/index.html","Commonwealth"],
@@ -56,6 +56,11 @@ try{
         route+" overflows "+width+"px screen");
       await page.waitForTimeout(200);
     }
+    await page.goto(origin+"index.html",{waitUntil:"load"});
+    assert.match(await page.locator("h1").innerText(),/Democracy,\s*in the present tense/);
+    assert.match(await page.locator(".cw-intro").innerText(),/65,288/);
+    assert.match(await page.locator("#legislative-workbench").innerText(),/Chamber.*Steward/s);
+    assert.ok(await page.evaluate(()=>document.getElementById("legislative-workbench").compareDocumentPosition(document.getElementById("living-voter")) & Node.DOCUMENT_POSITION_FOLLOWING));
     // New role-specific first visit, synthetic disagreement and explicit evidence gaps.
     await page.goto(origin+"commonwealth-browser/index.html",{waitUntil:"load"});
     assert.equal(await page.locator("#cwexp").isVisible(),true,"Guided civic entrance hidden");
