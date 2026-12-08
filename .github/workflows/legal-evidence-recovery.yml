@@ -1,0 +1,44 @@
+name: Recover supplemental legal evidence
+on:
+  push:
+    branches: [legal-integrity-lint]
+    paths:
+      - "scripts/recover_supplemental_legal_evidence.py"
+      - "scripts/test_supplemental_legal_evidence.py"
+      - ".github/workflows/legal-evidence-recovery.yml"
+permissions:
+  contents: write
+concurrency:
+  group: commonwealth-supplemental-evidence
+  cancel-in-progress: false
+jobs:
+  recover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: legal-integrity-lint
+      - name: Recover exact supplemental evidence and audit all links
+        run: |
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          command -v zstd || (sudo apt-get update && sudo apt-get install -y zstd)
+          python3 scripts/recover_supplemental_legal_evidence.py
+          python3 scripts/test_supplemental_legal_evidence.py
+          python3 scripts/test_legal_review_histories.py
+          python3 scripts/test_full_legal_corpus.py
+          python3 scripts/test_standalone.py .
+      - name: Commit vendored supplemental evidence to integration branch
+        run: |
+          git config user.name "Commonwealth corpus importer"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/legal-evidence legal-evidence site/build-manifest.json build-manifest.json site/commonwealth-warrant.html commonwealth-warrant.html site/commonwealth-legal-findings.mjs commonwealth-legal-findings.mjs
+          if ! git diff --cached --quiet; then
+            git commit -m "Vendor inherited verdicts, layout judgments and exact structural proof references"
+            git push origin HEAD:refs/heads/legal-integrity-lint
+          fi
+          git rev-parse HEAD
+      - uses: actions/upload-artifact@v4
+        with:
+          name: supplemental-legal-evidence-catalog
+          path: site/legal-evidence/catalog.json

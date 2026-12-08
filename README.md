@@ -100,3 +100,7 @@ Run `python3 scripts/import_full_legal_corpus.py [optional-pinned-export.jsonl]`
 ## Complete federal review-history import
 
 `python3 scripts/recover_legal_review_histories.py` downloads eleven immutable upstream compressed archives, checks their previously observed SHA-256 values, streams every row, and joins exact stable IDs to the entire 65,288-record corpus. Original matched judgments are stored once, with archive name and line; per-record references are sharded separately. Unmatched records retain explicit empty histories. A second pass audits all original archive rows including exclusions, and `python3 scripts/test_legal_review_histories.py` checks every vendored join offline. The browser loads review evidence only when opening a finding. No inferred reviewer identity, dates, legal certification or independent Lean replay.
+
+## Supplemental upstream evidence
+
+The supplemental recovery imports exact-ID layout decisions and separately labelled presidential status context, reconstructs inherited triage verdicts only when the original candidate hash, exact three-part pattern, first-seen verdict, source and rationale agree, and locates the upstream Fault.ok and evidence.proves theorem statements for every upstream-proved record. It does not guess parser-remapped candidate identities or claim independent Lean replay. Run `python3 scripts/recover_supplemental_legal_evidence.py` and `python3 scripts/test_supplemental_legal_evidence.py` for the pinned import and offline link audit. Coverage and remaining gaps are recorded in the generated catalog.

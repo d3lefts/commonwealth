@@ -48,6 +48,35 @@ if(typeof document!=="undefined"){
     const p=node("p","");p.append(link("Pinned compressed source archive",sourceBase+"data/verify/"+entry.archive));a.append(p);review.append(a);
    }
   }
+  const extra=(await get("record-"+id.slice(0,2)+".json","legal-evidence"))[id];
+  if(!extra)throw Error("Missing supplemental evidence record");
+  async function showSupplement(ref,heading){
+   const e=(await get("event-"+ref[0]+".json","legal-evidence"))[ref[1]];
+   if(!e)throw Error("Missing supplemental judgment");
+   const a=node("article","");a.append(node("h5",heading+" · "+e.archive+" · line "+e.line));
+   const j=e.judgment;
+   for(const k of ["v","op","kind","why","reason","by"])if(j[k]!==undefined&&j[k]!=="")field(a,k,String(j[k]));
+   const raw=node("details","");raw.append(node("summary","Original upstream evidence (all fields)"));
+   const pre=node("pre",JSON.stringify(j,null,2));pre.style.whiteSpace="pre-wrap";pre.style.overflowWrap="anywhere";raw.append(pre);a.append(raw);
+   const p=node("p","");p.append(link("Pinned archive",sourceBase+"data/verify/"+e.archive));a.append(p);review.append(a);
+  }
+  if(extra.inherited){
+   const i=extra.inherited;await showSupplement([i.bucket,i.event],"Inherited pattern judgment (not an individual review)");
+   field(review,"Exact pattern key",JSON.stringify(i.pattern_key));field(review,"Candidate ID preimage",i.candidate_id_preimage);
+  }
+  for(const ref of extra.layout)await showSupplement(ref,"Layout / classification decision");
+  for(const ref of extra.presidential_status_context)await showSupplement(ref,"Presidential status context (not a finding judgment)");
+  if(extra.proof){
+   const p=extra.proof,m=(await get("proof-"+p.bucket+".json","legal-evidence"))[p.file];
+   if(!m)throw Error("Missing proof source");
+   const a=node("article","");a.append(node("h5","Structural proof (upstream source located; not independently replayed)"));
+   for(const [label,k] of [["Fault declaration","declaration_line"],["Evidence checks","ok"],["Evidence is of a proving kind","proved"],["Count correspondence","counted"]]){
+    if(p[k]===undefined)continue;const t=k==="declaration_line"?{line:p[k]}:m.theorems[p[k]];
+    const q=node("p","");q.append(link(label+(k==="declaration_line"?"":": "+p[k]),sourceBase+p.file+"#L"+t.line));a.append(q);
+    if(t.statement){const d=node("details","");d.append(node("summary","Exact theorem statement"));const pre=node("pre",t.statement);pre.style.whiteSpace="pre-wrap";pre.style.overflowWrap="anywhere";d.append(pre);a.append(d);}
+   }
+   field(a,"Pinned Lean source Git blob",m.blob_sha);review.append(a);
+  }
   const note=node("p","");note.append(link("Upstream review evidence archive",evidenceBase),document.createTextNode(" · Imported judgments are upstream evidence, not independent Commonwealth legal review or proof replay. Archive order and source line numbers are retained; no reviewer identity or date is inferred."));review.append(note);box.append(review);
  }
  async function render(){

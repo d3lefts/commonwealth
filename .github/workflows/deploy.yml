@@ -49,6 +49,8 @@ jobs:
         run: python3 scripts/test_full_legal_corpus.py
       - name: Exhaustively audit vendored review-history joins offline
         run: python3 scripts/test_legal_review_histories.py
+      - name: Audit inherited verdicts and exact structural proof source links offline
+        run: python3 scripts/test_supplemental_legal_evidence.py
       - name: Audit legislative integrity and external source boundaries
         run: node scripts/test_legal_integrity.mjs
       - name: Install pinned Lean toolchain

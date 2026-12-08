@@ -140,6 +140,7 @@ try{
     await page.locator(".cw-legal-review").waitFor({state:"visible"});
     assert.match(await page.locator(".cw-legal-review").innerText(),/exact-ID judgment/);
     assert.equal(await page.locator(".cw-legal-review a").first().isVisible(),true);
+    assert.match(await page.locator(".cw-legal-review").innerText(),/Structural proof/);
     await page.locator("#cw-find-query").fill("");
     await page.locator("#cw-find-basis").selectOption("");
     assert.equal(await page.locator("#budget-warrant").isVisible(),true);
