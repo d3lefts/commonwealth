@@ -53,3 +53,6 @@ assert n["proof_records"]==26199 and len(modules)==c["proof_files"]
 for k,v in n.items():assert c[k]==v,(k,c[k],v)
 assert len(covered)==c["review_layout_or_proof_records"] and len(reviewed)==c["review_or_layout_records"] and len(records)-len(covered)==c["remaining_without_these"]
 print("PASS supplemental joins, exact candidate preimages, proof membership, and complete evidence coverage accounting",flush=True)
+
+for rid in sorted(records.keys()-covered):
+    print("UNRESOLVED",json.dumps(records[rid],ensure_ascii=False,sort_keys=True),flush=True)

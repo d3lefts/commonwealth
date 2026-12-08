@@ -1,0 +1,16 @@
+name: Audit residual legal evidence gap
+on:
+  push:
+    branches: [legal-integrity-lint]
+    paths:
+      - ".github/workflows/audit-legal-evidence-gap.yml"
+      - "scripts/test_supplemental_legal_evidence.py"
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check every supplemental evidence link and identify remaining gap
+        run: python3 scripts/test_supplemental_legal_evidence.py
