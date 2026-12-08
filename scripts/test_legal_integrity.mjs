@@ -35,3 +35,6 @@ for(const r of records.records){
  for(const row of r.source_rows)assert.ok(row.line>0&&row.blob_sha.length===40);
 }
 console.log("PASS: individual source records, evidence categories, local filtering and provenance fields.");
+
+for(const r of records.records.filter(r=>r.basis==="proved")){const p=r.proof_reference;assert.ok(p&&p.line>0&&p.statement.includes(r.lean_decl.split(".").pop()));assert.equal(p.file,r.lean_file);assert.equal(p.status,"SOURCE_LOCATED_NOT_REPLAYED");}
+assert.equal(records.records.filter(r=>r.proof_reference).length,32);
