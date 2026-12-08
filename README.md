@@ -86,3 +86,9 @@ Real fiscal imports, data custody, resident participation, policy predictions, b
 ## Legislative integrity and external formal-law research
 
 The Warrant now has a proposed legal-integrity section with an original closed-register amendment simulation and a CC0 Lexifina federal-law summary pinned to an upstream commit. See [transfer and audit plan](research/legal-integrity-integration.md). The reported upstream findings are not Commonwealth proof receipts. The example's checker is JavaScript, not Lean or legal review. Replay with `node scripts/test_legal_integrity.mjs`.
+
+## Formalized Law (2026-12-07)
+
+The former public Warrant name is retired. The site uses plain **Formalized Law**, legal evidence and technical checks. Historical filenames, DOM anchors and machine identifiers are deliberately retained for existing links and integrations. Earlier sections document the historical terminology, not a current product name.
+
+The initial local explorer vendors 146 distinct findings from a pinned Lexifina CC0 snapshot, including 32 upstream-proved, 7 mechanical and 107 reading-based records. Each retains the official source URL, citation, provision and target IDs, source words, upstream explanation, review summary, screening note, and Lean declaration/file. The explorer distinguishes Lean data declarations from proof claims. It does not claim independent proof replay, current-law validation, or full upstream coverage. The compressed detailed reviewer judgments are not included in this initial import. See the research transfer document.

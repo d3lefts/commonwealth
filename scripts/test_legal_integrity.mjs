@@ -15,3 +15,23 @@ assert.equal(s.assurance,"EXTERNAL_REPORTED_NOT_REPLAYED");
 for(const group of [s.summary.by_family,s.summary.by_basis])assert.equal(Object.values(group).reduce((a,b)=>a+b,0),s.summary.faults);
 assert.equal(s.summary.rows.reduce((a,b)=>a+b.faults,0),s.summary.faults);
 console.log("PASS: fictional structural regression and external aggregate consistency; no legal or kernel certification.");
+
+import records from "../site/commonwealth-legal-findings-data.mjs";
+import {searchFindings} from "../site/commonwealth-legal-findings.mjs";
+assert.equal(records.records.length,146);
+assert.equal(new Set(records.records.map(r=>r.id)).size,146);
+assert.equal(records.upstream_commit,s.commit);
+assert.equal(searchFindings("","","proved").length,32);
+assert.equal(searchFindings("","","mechanical").length,7);
+assert.equal(searchFindings("","","reading").length,107);
+assert.equal(searchFindings("","logic").length,60);
+assert.equal(searchFindings("eb43df64fbc3").length,1);
+assert.equal(searchFindings("nonexistent unique record").length,0);
+for(const r of records.records){
+ assert.match(r.id,/^[a-f0-9]{12}$/);
+ assert.ok(r.citation&&r.provision_id&&r.source&&r.explanation&&r.lean_file&&r.lean_decl);
+ assert.equal(new URL(r.official_url).protocol,"https:");
+ assert.ok(r.source_rows.length);
+ for(const row of r.source_rows)assert.ok(row.line>0&&row.blob_sha.length===40);
+}
+console.log("PASS: individual source records, evidence categories, local filtering and provenance fields.");
