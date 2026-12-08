@@ -75,7 +75,7 @@
       "source_sha256": "0ae25a20b94bd1db5148762698c7926c93b035989d4d739ecdb99bb0c56e547b"
     },
     "commonwealth-browser/index.html": {
-      "published_sha256": "ab79a98c1a584f3b8b8ce7863675e904fdfd7aa625e332eae356602dfd89cff7",
+      "published_sha256": "ffc4ffce9130ae63213d5871f58c873f9db23026ca1b9242c4cb68c8aa2d65a9",
       "source_sha256": "f901dc38a02553145915438092f3e79599ef388ba9603921cc6b856662396baa",
       "independent_site_edit": "2026-12-07: coherent representative-first Commonwealth product narrative; scoped status and actual federal corpus coverage."
     },
@@ -85,7 +85,7 @@
       "independent_site_edit": "2026-11-22: scoped Warrant language, living-voter trade-off bridge, exact replay and privacy boundaries; historical origin SHA retained where applicable."
     },
     "commonwealth-browser/participation-section.html": {
-      "published_sha256": "0e63fe018a12e3aa0e67e29bd778f9e175be287befb3b8b7e4151dcab396694b",
+      "published_sha256": "ce9c0a17b0923a0024379a3ed454c205542070a2b88963880b1655151fe81cf1",
       "source_sha256": "58198f480620ba22793992e60effebfef5d692917bd3cb7327593488ca76cbd4",
       "independent_site_edit": "2026-12-07: coherent representative-first Commonwealth product narrative; scoped status and actual federal corpus coverage."
     },
@@ -116,7 +116,7 @@
       "independent_site_edit": "2026-11-22: scoped Warrant language, living-voter trade-off bridge, exact replay and privacy boundaries; historical origin SHA retained where applicable."
     },
     "commonwealth-demos/living-voter.html": {
-      "published_sha256": "1e800fac6f226f780267851f4a04920bffe3af85dc50be58bd860ca341ff7122",
+      "published_sha256": "4e94d173e81e8c23dbe4f97aabafbe18b0a3d1d6f36b54a6f8d1440b2be70ede",
       "source_sha256": "abc31211c36b1b6ea117b9904a954fd6c9b73cec9df745547cc6cf66620f9d1d",
       "independent_site_edit": "2026-12-07: coherent representative-first Commonwealth product narrative; scoped status and actual federal corpus coverage."
     },
@@ -145,7 +145,7 @@
       "source_sha256": "b5452c15473542fc9f7f943dbf6d2ba906e48001e6f951f291f3cc5ae107d565"
     },
     "commonwealth-intelligence.html": {
-      "published_sha256": "6a0cd3c91793eec9cfb00e46ab0de858c296c291d80bee77b60093575e681068",
+      "published_sha256": "2a82ac4b4d15950f552f53722fc5f348dbb2096a91995eaaaaa6c6c65928fe63",
       "source_sha256": "85597186f1f5c5f443f453445a94325b64695e8fbb43441808584a0aaea594b3",
       "independent_site_edit": "2026-12-07: coherent representative-first Commonwealth product narrative; scoped status and actual federal corpus coverage."
     },
@@ -162,7 +162,7 @@
       "source_sha256": "7ebaea8cf2e57f9e1c76bed104c2b0c85428e8876303cb7f58d23423038b4386"
     },
     "commonwealth-os.html": {
-      "published_sha256": "d5945c0ef620a154828d07d6f850c81ca8ed6fb4eb45c849e26f3011ec2ab9d9",
+      "published_sha256": "2828587bea8dac8a03fb9041e8f10f8fc5f7b2ce2847a38b52daf1154e10de39",
       "source_sha256": "36898a7d3153069813243337d6483b7b0b5c99e2f450d6ac8c1728e0be29edcc",
       "independent_site_edit": "2026-12-07: coherent representative-first Commonwealth product narrative; scoped status and actual federal corpus coverage."
     },
@@ -201,7 +201,7 @@
     },
     "journey.html": {
       "source_sha256": "cb1ad3f9ff322f9d6fb35935b408c1259255fd15bbb9f5eab88f98a80566d656",
-      "published_sha256": "788d3a2c0ad12797d9595ee16404b87dd530a41220a141629b4978c82c679404",
+      "published_sha256": "ff0354b4b4ac9186f1c3436513b1875ddeabe64e965de0d068385367cdab6fac",
       "source_repository": "d3lefts/commonwealth",
       "provenance_scope": "independent product-owned asset; not part of historical NIGHTFALL source commit",
       "independent_site_edit": "2026-12-07: coherent representative-first Commonwealth product narrative; scoped status and actual federal corpus coverage."
@@ -235,7 +235,7 @@
     },
     "commonwealth-warrant.html": {
       "source_sha256": "b3e331a474c6b911a4881472eacc53db1167f1bd9574bd3ee82d00d45384bf75",
-      "published_sha256": "0ecb5c92ee499051fa2c10e7ad88ae3b7c0e7413fcaa4c97a546a1111af25c7d",
+      "published_sha256": "72f58f6d6d43e1cbf3cce706e651032da97dbe74f2de01b0e1c7772bde7c588c",
       "source_repository": "d3lefts/d3lefts",
       "source_ref": "1eac242d5b6250b50ee4d0d05e8e38aaadf08ca9",
       "provenance_scope": "Fictional Warrant legal-evidence interface, independently released by Commonwealth",
@@ -257,7 +257,7 @@
       "provenance_scope": "Fictional Warrant legal-evidence interface, independently released by Commonwealth"
     },
     "civic-tradeoffs.html": {
-      "published_sha256": "396c0915982a4c44559924e9679f46bc201c70d15f7102f65b9823120f2ace3b",
+      "published_sha256": "3a336f52a85edcbc07be6f8ee3d7acdf9cdd8b1e1c2ce2d414480a4604e8da7a",
       "source_sha256": "2edacdc4174c4b7cbd559dac22124857758e0ab1e614b33ba4b07ecbeff73fd9",
       "source_repository": "d3lefts/commonwealth",
       "provenance_scope": "Original synthetic Commonwealth Civic Trade-off Lab; external site contributed interaction concepts only, no copied code or media.",

@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#142b49">
   <meta name="description" content="Commonwealth OS: an interactive synthetic-only demonstration of civic preference profiles, historical legislative records, legal evidence and assured governance workflows.">
-  <meta property="og:title" content="Commonwealth Discover — What is your civic archetype?">
-  <meta property="og:description" content="Twenty fictional civic questions, 12 collectible archetype stickers, one optional private profile. An illustrative demo, not a vote.">
+  <meta property="og:title" content="Commonwealth Discover — Civic priorities and representation">
+  <meta property="og:description" content="Twenty optional illustrative questions. Explore civic priorities privately and distinguish personal judgment from public votes.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://d3lefts.github.io/commonwealth/commonwealth-intelligence.html">
   <link rel="canonical" href="https://d3lefts.github.io/commonwealth/commonwealth-intelligence.html">
@@ -32,7 +32,7 @@
 <section class="cw-hero cw-container" aria-labelledby="cw-title">
   <div class="cw-hero-copy">
     <p class="cw-eyebrow">COMMONWEALTH DISCOVER / EXPLORE YOUR CIVIC PRIORITIES</p>
-    <h1 id="cw-title">Discover your <em>civic archetype.</em><span class="cw-hero-doodle" aria-hidden="true">✦</span></h1>
+    <h1 id="cw-title">Explore what <em>matters to you.</em><span class="cw-hero-doodle" aria-hidden="true">✦</span></h1>
     <p class="cw-lead">Explore competing civic priorities through 20 optional hypothetical questions. The 12 illustrated themes are conversation starters, not political identities or predictions of how you will vote.</p>
     <div class="cw-actions"><a class="cw-primary cw-quiz-cta" href="#cw-quiz-start">Take the Discover Quiz <span aria-hidden="true">➜</span></a><a class="cw-secondary" href="#cw-archetype-gallery">Meet the 12 archetypes ↓</a></div>
     <div class="cw-hero-facts"><span>⚡ 20 QUESTIONS</span><span>◉ 12 ARCHETYPES</span><span>▣ PRIVATE & OPTIONAL</span><span>✱ NOT A VOTING SITE</span></div>
@@ -47,7 +47,7 @@
   </aside>
 </section>
 <section class="cw-container cw-collection" aria-labelledby="cw-collection-title">
-  <div class="cw-collection-heading"><div><p class="cw-eyebrow">THE LINEUP / PICK YOUR LENS</p><h2 id="cw-collection-title">12 political archetypes.<br><em>Zero boring personality tests.</em></h2></div><p>Original illustrated stickers. Different civic priorities, no better-or-worse rankings. A result is an invitation to explore, not a political identity claim.</p></div>
+  <div class="cw-collection-heading"><div><p class="cw-eyebrow">THE LINEUP / PICK YOUR LENS</p><h2 id="cw-collection-title">Twelve perspectives<br><em>on civic life.</em></h2></div><p>Original illustrated stickers. Different civic priorities, no better-or-worse rankings. A result is an invitation to explore, not a political identity claim.</p></div>
   <div id="cw-archetype-gallery" class="cw-archetype-grid" aria-label="Twelve illustrative civic archetype cards"></div>
   <noscript><p>JavaScript is required to render the collectible cards. Review all 12 profiles in the <a href="https://github.com/d3lefts/d3lefts/blob/main/projects/commonwealth-os/product-design/GENZ_ARCHETYPES_REFERENCE_v1.md">illustration reference guide</a>.</p></noscript>
 </section>
@@ -62,7 +62,7 @@
 <div class="cw-container cw-guide-status" role="status" aria-live="polite" id="cw-guide-status">START HERE · Discover is an optional, unvalidated questionnaire. No vote is cast or stored.</div>
 
 <section class="cw-section cw-container" id="discover" aria-labelledby="quiz-title">
-  <div class="cw-heading"><div><p class="cw-eyebrow">01 / DISCOVER / PROPOSED ACQUISITION EXPERIENCE</p><h2 id="quiz-title">Pick a stance. <em>Get a sticker.</em></h2><p>Answer 20 hypothetical policy prompts. The topics map to 12 descriptive civic themes, not a validated personality test. No response becomes a ballot, and skipping does not turn into an inferred political view.</p></div><span class="cw-evidence-tag">EXPERIMENTAL UI / UNVALIDATED</span></div>
+  <div class="cw-heading"><div><p class="cw-eyebrow">01 / DISCOVER / PROPOSED ACQUISITION EXPERIENCE</p><h2 id="quiz-title">Explore the <em>questions.</em></h2><p>Answer 20 hypothetical policy prompts. The topics map to 12 descriptive civic themes, not a validated personality test. No response becomes a ballot, and skipping does not turn into an inferred political view.</p></div><span class="cw-evidence-tag">EXPERIMENTAL UI / UNVALIDATED</span></div>
   <div class="cw-quiz cw-card">
     <div id="cw-quiz-start"><p class="cw-mini">20 OPTIONAL QUESTIONS · 12 ILLUSTRATED THEMES</p><h3>Which priorities matter to you?</h3><p>Suggested for adults. No account, no storage, no right or wrong answers. You can skip every question and still see a clearly marked <strong>starter sticker</strong>—not an inferred political stance.</p><button id="cw-start-quiz" class="cw-primary cw-quiz-cta" type="button">Let’s find out ➜</button></div>
     <div id="cw-quiz-step" hidden><div class="cw-quiz-meter"><span id="cw-quiz-number">Question 1 of 20</span><span id="cw-quiz-progress-label">0% complete</span></div><progress id="cw-quiz-progress" max="20" value="0"></progress><p class="cw-mini">HYPOTHETICAL INSTITUTIONAL POLICY</p><h3 id="cw-quiz-question"></h3><div class="cw-option-row"><button type="button" data-quiz-choice="1">Support</button><button type="button" data-quiz-choice="-1">Do not support</button><button type="button" data-quiz-choice="0">No preference</button><button type="button" data-quiz-choice="skip">Skip</button></div><div class="cw-quiz-controls"><button type="button" class="cw-quiet-button" id="cw-quiz-back">Previous question</button><button type="button" class="cw-quiet-button" id="cw-quiz-restart">Start over</button></div></div>
@@ -71,7 +71,7 @@
 </section>
 
 <section class="cw-section cw-container" id="profile" aria-labelledby="profile-title">
-  <div class="cw-heading"><div><p class="cw-eyebrow">02 / THE LIVING VOTER / PRIVATE DEMONSTRATION</p><h2 id="profile-title">Your stance is yours to <em>state and revise.</em></h2><p>This browser-only prototype records a voluntary response to the selected fictional question, separately from historical member roll calls. It does not infer a vote or submit a ballot.</p></div><span class="cw-evidence-tag">LOCAL INTERACTION / NOT SAVED</span></div>
+  <div class="cw-heading"><div><p class="cw-eyebrow">02 / THE LIVING VOTER / PRIVATE DEMONSTRATION</p><h2 id="profile-title">Your positions <em>belong to you.</em></h2><p>This browser-only prototype records a voluntary response to the selected fictional question, separately from historical member roll calls. It does not infer a vote or submit a ballot.</p></div><span class="cw-evidence-tag">LOCAL INTERACTION / NOT SAVED</span></div>
   <div class="cw-profile-grid">
     <div class="cw-card">
       <span class="cw-mini">SELECTED QUESTION</span><h3 id="cw-profile-issue"></h3>
@@ -85,7 +85,7 @@
 </section>
 
 <section class="cw-section cw-container" id="explore" aria-labelledby="history-title">
-  <div class="cw-heading"><div><p class="cw-eyebrow">03 / RUNNABLE SYNTHETIC HISTORICAL INTELLIGENCE</p><h2 id="history-title">What did the record <em>actually say?</em></h2><p>Explore fictional House, Senate and municipal proceedings. Tenure is matched at the date of each question, and a procedural vote is never silently converted into support for the underlying policy.</p></div><span class="cw-evidence-tag">IMPLEMENTED / FIXTURE SNAPSHOT</span></div>
+  <div class="cw-heading"><div><p class="cw-eyebrow">03 / RUNNABLE SYNTHETIC HISTORICAL INTELLIGENCE</p><h2 id="history-title">What did representatives <em>actually decide?</em></h2><p>Explore fictional House, Senate and municipal proceedings. Tenure is matched at the date of each question, and a procedural vote is never silently converted into support for the underlying policy.</p></div><span class="cw-evidence-tag">IMPLEMENTED / FIXTURE SNAPSHOT</span></div>
   <div class="cw-workbench">
     <div class="cw-controls">
       <div><label for="cw-issue">Civic question</label><select id="cw-issue"></select></div>
@@ -99,7 +99,7 @@
 </section>
 
 <section class="cw-section cw-container" id="passport" aria-labelledby="passport-title">
-  <div class="cw-heading"><div><p class="cw-eyebrow">04 / EVIDENCE / DEMOCRATIC ASSURANCE</p><h2 id="passport-title">Formalized Law: evidence with <em>visible limits.</em></h2><p>The selected historical issue has an inspectable fixture manifest. The production vision extends this to current legal authority, verified source chains, approved procedure and change-stable certification. This historical fixture does not certify law. The federal findings and upstream proof references are available in <a href="commonwealth-warrant.html">Formalized Law</a>; technical-check and process records remain separately scoped.</p></div><span class="cw-evidence-tag">DEMONSTRATION / NOT LEGAL CERTIFICATION</span></div>
+  <div class="cw-heading"><div><p class="cw-eyebrow">04 / EVIDENCE / DEMOCRATIC ASSURANCE</p><h2 id="passport-title">Connect the question to <em>governing evidence.</em></h2><p>The selected historical issue has an inspectable fixture manifest. The production vision extends this to current legal authority, verified source chains, approved procedure and change-stable certification. This historical fixture does not certify law. The federal findings and upstream proof references are available in <a href="commonwealth-warrant.html">Formalized Law</a>; technical-check and process records remain separately scoped.</p></div><span class="cw-evidence-tag">DEMONSTRATION / NOT LEGAL CERTIFICATION</span></div>
   <div class="cw-proof-layout">
     <div class="cw-card"><span class="cw-mini">technical check / ILLUSTRATIVE MANIFEST</span><h3>Historical issue correspondence</h3><dl id="cw-passport-facts" class="cw-facts"></dl><p class="cw-muted">Fixture digests, append-only vote storage, tenure matching and dashboard queries are implemented in the separate backend. This public page is a static snapshot, not an independently executing evidence record checker.</p></div>
     <div class="cw-card"><span class="cw-mini">THE ASSURANCE BOUNDARY</span><div class="cw-proof-state"><span class="cw-dot"></span><strong>Not certified for official use</strong></div><ul><li>Source accuracy: fictional fixture, not government evidence.</li><li>Issue semantics: typed correspondence; procedural differences remain visible.</li><li>Authority to cast an official ballot: unavailable.</li><li>Proof kernel: separate synthetic-only legal derivation and independent checker.</li><li>Freshness, completeness and external legal review: not established.</li></ul><a href="commonwealth-warrant.html">Explore Formalized Law and four evidence conditions ↗</a> · <a href="civic-tradeoffs.html#living-voter-decision">Explore costs, choices and a private stance in the Civic Trade-off Lab ↗</a> · <a href="https://github.com/d3lefts/d3lefts/tree/main/projects/commonwealth-os/legal/">Inspect the technical legal proof kernel ↗</a></div>
@@ -118,7 +118,7 @@
 </section>
 
 <section class="cw-section cw-container" id="architecture" aria-labelledby="architecture-title">
-  <div class="cw-heading"><div><p class="cw-eyebrow">06 / SYSTEM ARCHITECTURE AND RELEASE GATES</p><h2 id="architecture-title">Built in parts. <em>Certified in scope.</em></h2><p>The public release distinguishes working interfaces, imported public records, formal research and the institutional capabilities still to be authorized.</p></div></div>
+  <div class="cw-heading"><div><p class="cw-eyebrow">06 / SYSTEM ARCHITECTURE AND RELEASE GATES</p><h2 id="architecture-title">Explore what <em>is built today.</em></h2><p>The public release distinguishes working interfaces, imported public records, formal research and the institutional capabilities still to be authorized.</p></div></div>
   <div class="cw-module-grid">
     <article class="cw-module"><span>IMPLEMENTED / SYNTHETIC</span><h3>Historical Intelligence</h3><p>Offline fixture adapters, immutable votes, tenure-aware matching, typed correspondences and read-only dashboard API.</p><a href="https://github.com/d3lefts/d3lefts/tree/main/projects/commonwealth-os/historical/">Inspect source ↗</a></article>
     <article class="cw-module"><span>IMPLEMENTED / FICTIONAL</span><h3>Chamber &amp; legislative flow</h3><p>Version-locked motions, fictional roles, demo-only ballots and internal replay checks. No government authority.</p><a href="https://github.com/d3lefts/d3lefts/tree/main/projects/commonwealth-os/app/">Inspect source ↗</a></article>
