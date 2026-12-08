@@ -9,7 +9,7 @@ export function searchFindings(rows,query="",basis=""){
  return rows.filter(r=>(!basis||r[2]===basis)&&terms.every(t=>r.join(" ").toLowerCase().includes(t)));
 }
 const cache=new Map();
-function get(path){if(!cache.has(path))cache.set(path,fetch(new URL("./legal-findings/"+path,import.meta.url)).then(r=>{if(!r.ok)throw Error("HTTP "+r.status);return r.json()}).catch(e=>{cache.delete(path);throw e}));return cache.get(path);}
+function get(path,folder="legal-findings"){const key=folder+"/"+path;if(!cache.has(key))cache.set(key,fetch(new URL("./"+key,import.meta.url)).then(r=>{if(!r.ok)throw Error("HTTP "+r.status);return r.json()}).catch(e=>{cache.delete(key);throw e}));return cache.get(key);}
 if(typeof document!=="undefined"){
  const root=document.getElementById("legal-findings");
  if(root){
@@ -27,7 +27,28 @@ if(typeof document!=="undefined"){
   if(r.lean_file&&r.lean_decl){field(box,"Lean fault data declaration (not itself a theorem)",r.lean_decl);const p=node("p","");p.append(link("Pinned Lean source",sourceBase+r.lean_file));box.append(p);}
   if(item.proof_reference){const proof=item.proof_reference;const p=node("p","");p.append(link("Exact theorem source line: "+proof.theorem,sourceBase+proof.file+"#L"+proof.line),document.createTextNode(" · Source located; not independently replayed."));box.append(p);}
   const p=node("p","");p.append(link("Pinned result row "+item.source_line,sourceBase+"results/faults.jsonl#L"+item.source_line));box.append(p);
-  const review=node("p","");review.append(link("Upstream review evidence archive",evidenceBase),document.createTextNode(" · Detailed reviewer judgments not included here. No independent Commonwealth legal review or proof replay."));box.append(review);
+  const review=node("section","");review.className="cw-legal-review";review.append(node("h4","Upstream review history"));
+  const refs=(await get("history-"+id.slice(0,2)+".json","legal-reviews"))[id];
+  if(!Array.isArray(refs))throw Error("Missing review index");
+  if(!refs.length)review.append(node("p","No exact-ID judgment in the imported archives. This does not establish that no review occurred."));
+  else{
+   review.append(node("p",refs.length+" exact-ID judgment"+(refs.length===1?"":"s")+" from the pinned upstream archives."));
+   const buckets=await Promise.all([...new Set(refs.map(x=>x[0]))].map(async b=>[b,await get("judgments-"+b+".json","legal-reviews")]));
+   const lookup=new Map(buckets);
+   for(const [b,eid] of refs){
+    const entry=lookup.get(b)?.[eid];if(!entry)throw Error("Missing review judgment");
+    const j=entry.judgment, a=node("article","");
+    const stage=entry.archive.startsWith("verify_")?"Verification":entry.archive.startsWith("triage")?"Triage":entry.archive.startsWith("def_triage")?"Definition triage":"Round 3";
+    a.append(node("h5",stage+" · "+entry.archive+" · line "+entry.line));
+    for(const [key,label] of [["v","Verdict"],["op","Action"],["why","Reviewer rationale"],["reason","Reason"],["why0","Original rationale"],["q","Reviewed text"],["type0","Original classification"],["t","Classification"],["kind","Finding kind"],["sev","Severity"],["by","Review method"]]){
+     if(j[key]!==undefined&&j[key]!==null&&j[key]!=="")field(a,label,typeof j[key]==="string"?j[key]:JSON.stringify(j[key]));
+    }
+    const raw=node("details","");raw.append(node("summary","Original upstream judgment (all fields)"));
+    const pre=node("pre",JSON.stringify(j,null,2));pre.style.whiteSpace="pre-wrap";pre.style.overflowWrap="anywhere";raw.append(pre);a.append(raw);
+    const p=node("p","");p.append(link("Pinned compressed source archive",sourceBase+"data/verify/"+entry.archive));a.append(p);review.append(a);
+   }
+  }
+  const note=node("p","");note.append(link("Upstream review evidence archive",evidenceBase),document.createTextNode(" · Imported judgments are upstream evidence, not independent Commonwealth legal review or proof replay. Archive order and source line numbers are retained; no reviewer identity or date is inferred."));review.append(note);box.append(review);
  }
  async function render(){
   const seq=++sequence;count.textContent="Loading local index…";prev.disabled=next.disabled=true;

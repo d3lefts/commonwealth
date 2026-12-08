@@ -137,6 +137,9 @@ try{
     await page.waitForFunction(()=>document.getElementById("cw-find-list").textContent.includes("49 U.S.C. 1657"));
     assert.match(await page.locator("#cw-find-list").innerText(),/49 U.S.C. 1657/);
     assert.equal(await page.locator('#cw-find-list a[href^="https://www.ecfr.gov/"]').count(),1);
+    await page.locator(".cw-legal-review").waitFor({state:"visible"});
+    assert.match(await page.locator(".cw-legal-review").innerText(),/exact-ID judgment/);
+    assert.equal(await page.locator(".cw-legal-review a").first().isVisible(),true);
     await page.locator("#cw-find-query").fill("");
     await page.locator("#cw-find-basis").selectOption("");
     assert.equal(await page.locator("#budget-warrant").isVisible(),true);

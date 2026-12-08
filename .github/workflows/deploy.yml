@@ -47,6 +47,8 @@ jobs:
         run: node scripts/test_legislative_stress.mjs
       - name: Exhaustively audit the vendored federal corpus offline
         run: python3 scripts/test_full_legal_corpus.py
+      - name: Exhaustively audit vendored review-history joins offline
+        run: python3 scripts/test_legal_review_histories.py
       - name: Audit legislative integrity and external source boundaries
         run: node scripts/test_legal_integrity.mjs
       - name: Install pinned Lean toolchain
