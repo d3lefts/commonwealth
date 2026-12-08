@@ -59,6 +59,15 @@ try{
     await page.goto(origin+"index.html",{waitUntil:"load"});
     assert.match(await page.locator("h1").innerText(),/Democracy,\s*in the present tense/);
     assert.match(await page.locator(".cw-intro").innerText(),/65,288/);
+    assert.equal(await page.locator(".cw2-product-map a").count(),4);
+    assert.equal(await page.locator(".cw2-foundation").isVisible(),true);
+    assert.equal(await page.locator(".cw-system").evaluate(e=>getComputedStyle(e).backgroundColor),"rgb(246, 245, 239)");
+    await page.screenshot({path:"browser-artifacts/commonwealth-independent-home-"+width+".png"});
+    await page.goto(origin+"commonwealth-warrant.html",{waitUntil:"load"});
+    assert.match(await page.locator(".cw2-law-summary").innerText(),/65,288/);
+    assert.equal(await page.locator(".cw2-law-search").isVisible(),true);
+    assert.equal(await page.locator("#cw-find-query").evaluate(e=>e.getBoundingClientRect().height>=44),true);
+    await page.screenshot({path:"browser-artifacts/commonwealth-independent-law-"+width+".png"});
     assert.match(await page.locator("#legislative-workbench").innerText(),/Chamber.*Steward/s);
     assert.ok(await page.evaluate(()=>document.getElementById("legislative-workbench").compareDocumentPosition(document.getElementById("living-voter")) & Node.DOCUMENT_POSITION_FOLLOWING));
     // New role-specific first visit, synthetic disagreement and explicit evidence gaps.
