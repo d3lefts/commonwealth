@@ -188,16 +188,16 @@
       "source_sha256": "d50a769ae69fab83db927b07779fb38b952d7556760168dba9a8f28ca4257a7f"
     },
     "commonwealth.html": {
-      "published_sha256": "69336b50d0f34be6307a7c4638cac1b9e55f256f74e76ead1152904359ed8dbb",
+      "published_sha256": "bb7a23d25169f33fd52ce5328b1482fc4d25432de0892c31ccf4a4d5f914fa66",
       "source_sha256": "be7cab3eb313c0e1daa6fc356eaaaf940eb61f846c4f56c0f2a642b760c5af82",
-      "independent_site_edit": "2026-12-09: measured accessibility remediation and search-first task layout; historical source provenance retained."
+      "independent_site_edit": "2026-12-09: public-purpose editorial redesign, source-linked record, native task navigation; source provenance retained."
     },
     "index.html": {
       "source_sha256": "5acb3fdf39076b76626e31975fbbb32bddf78c5e8acd83d7d5230a0a46dc6dac",
-      "published_sha256": "69336b50d0f34be6307a7c4638cac1b9e55f256f74e76ead1152904359ed8dbb",
+      "published_sha256": "bb7a23d25169f33fd52ce5328b1482fc4d25432de0892c31ccf4a4d5f914fa66",
       "source_repository": "d3lefts/commonwealth",
       "provenance_scope": "independent product-owned asset; not part of historical NIGHTFALL source commit",
-      "independent_site_edit": "2026-12-09: measured accessibility remediation and search-first task layout; historical source provenance retained."
+      "independent_site_edit": "2026-12-09: public-purpose editorial redesign, source-linked record, native task navigation; source provenance retained."
     },
     "journey.html": {
       "source_sha256": "cb1ad3f9ff322f9d6fb35935b408c1259255fd15bbb9f5eab88f98a80566d656",
@@ -10757,8 +10757,8 @@
       "source_sha256": "12b36b3d5ee62dc59b0f86fad8eeadec68f18e31f0858689872f91742ef85942",
       "source_repository": "d3lefts/commonwealth",
       "provenance_scope": "Original Commonwealth product visual system",
-      "published_sha256": "d17063b7ad5515ad170379b2773419561a3de0f421a6de8b4573f79f522617e0",
-      "independent_site_edit": "2026-12-09: measured accessibility remediation and search-first task layout; historical source provenance retained."
+      "published_sha256": "bb7fb0599ab4a17b6b4dff74b682316ae526048dcc449e9a2ddcaff61dfd1751",
+      "independent_site_edit": "2026-12-09: public-purpose editorial redesign, source-linked record, native task navigation; source provenance retained."
     }
   },
   "format": "commonwealth-static-release/v1",
