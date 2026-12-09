@@ -38,7 +38,7 @@ try{
         errors.push("HTTP "+response.status()+" "+response.url());
     });
     const journeys=[
-      ["index.html","A clearer way to govern together"],
+      ["index.html","Self-government, made workable"],
       ["commonwealth-os.html","Commonwealth"],
       ["commonwealth-intelligence.html","Commonwealth"],
       ["commonwealth-browser/index.html","Commonwealth"],
@@ -57,11 +57,13 @@ try{
       await page.waitForTimeout(200);
     }
     await page.goto(origin+"index.html",{waitUntil:"load"});
-    assert.match(await page.locator("h1").innerText(),/A clearer way\s*to govern together/);
+    assert.match(await page.locator("h1").innerText(),/Self-government,\s*made workable/);
     assert.match(await page.locator(".cw-intro").innerText(),/65,288/);
     assert.equal(await page.locator(".cw2-product-map a").count(),4);
-    assert.equal(await page.locator(".cw2-foundation").isVisible(),true);
-    assert.equal(await page.locator(".cw-system").evaluate(e=>getComputedStyle(e).backgroundColor),"rgb(246, 245, 239)");
+    assert.equal(await page.locator(".cw3-evidence-card").isVisible(),true);
+    assert.equal(await page.locator(".cw3-trace li").count(),4);
+    assert.equal(await page.locator(".cw3-evidence-card a").getAttribute("href"),"commonwealth-warrant.html#finding=eb43df64fbc3");
+    assert.equal(await page.locator("main iframe").count(),0,"Homepage must not preload entire demos");
     // Homepage-only assertions must run before navigating to the law explorer.
     assert.match(await page.locator("#legislative-workbench").innerText(),/Representatives propose.*administrators maintain/s);
     assert.ok(await page.evaluate(()=>document.getElementById("legislative-workbench").compareDocumentPosition(document.getElementById("living-voter")) & Node.DOCUMENT_POSITION_FOLLOWING),"Representative workspace must precede Living Voter on homepage");
