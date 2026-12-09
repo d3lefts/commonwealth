@@ -69,7 +69,7 @@ try{
     await page.goto(origin+"commonwealth-warrant.html",{waitUntil:"load"});
     assert.match(await page.locator(".cw2-law-summary").innerText(),/65,288/);
     assert.equal(await page.locator(".cw2-law-search").isVisible(),true);
-    assert.equal(await page.locator("#cw-find-query").evaluate(e=>e.getBoundingClientRect().height>=44),true);
+    assert.equal(await page.locator("#cw-find-query").evaluate(e=>{const r=e.getBoundingClientRect();return r.height>=44&&r.top>=0&&r.bottom<=innerHeight;}),true,"Legal search must be usable on the first viewport");
     await page.screenshot({path:"browser-artifacts/commonwealth-independent-law-"+width+".png"});
     // Stable evidence links are usable without downloading any family index.
     const deepRequests=[];

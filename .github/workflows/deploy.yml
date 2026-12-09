@@ -40,7 +40,7 @@ jobs:
       - name: Audit all static files, provenance, links and root/site parity
         run: python3 scripts/test_standalone.py .
       - name: Install browser test dependencies
-        run: npm install --no-save --no-package-lock playwright-core@1.56.1
+        run: npm install --no-save --no-package-lock playwright-core@1.56.1 axe-core@4.10.3
       - name: Independently audit fictional civic budget arithmetic
         run: node scripts/test_civic_tradeoffs.mjs
       - name: Audit dated legislative stress-test arithmetic
@@ -69,6 +69,16 @@ jobs:
         run: |
           CHROME_BIN="$(command -v google-chrome)" \
             node scripts/test_commonwealth_browser.mjs site
+      - name: Measure accessibility and privacy across civic routes
+        run: |
+          CHROME_BIN="$(command -v google-chrome)" node scripts/audit_public_quality.mjs site
+      - name: Preserve public quality evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: commonwealth-public-quality
+          path: browser-artifacts/public-quality.json
+          if-no-files-found: error
       - name: Preserve browser smoke screenshots
         if: always()
         uses: actions/upload-artifact@v4
