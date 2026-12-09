@@ -15,7 +15,7 @@ const server=createServer(async(req,res)=>{
   const path=decodeURIComponent(new URL(req.url,"http://localhost").pathname).replace(/^\/+/, "")||"index.html";
   const file=resolve(join(root,path));
   if(!file.startsWith(root+sep)){res.writeHead(403).end();return;}
-  res.writeHead(200,{"Content-Type":mime[extname(file)]||"application/octet-stream","X-Content-Type-Options":"nosniff"}).end(await readFile(file));
+  const bytes=await readFile(file);res.writeHead(200,{"Content-Type":mime[extname(file)]||"application/octet-stream","X-Content-Type-Options":"nosniff"}).end(bytes);
  }catch{if(!res.headersSent)res.writeHead(404);res.end();}
 });
 await new Promise(ok=>server.listen(0,"127.0.0.1",ok));
@@ -46,12 +46,13 @@ try{
    output.axeVersion=result.version;
    for(const frame of page.frames()){
     if(!frame.url().startsWith(origin))continue;
-    frames.push(await frame.evaluate(()=>({path:location.pathname,viewport:innerWidth,documentWidth:document.documentElement.scrollWidth,bodyWidth:document.body.scrollWidth,storage:localStorage.length+sessionStorage.length,cookies:document.cookie.length})));
+    frames.push(await frame.evaluate(()=>({path:location.pathname,viewport:innerWidth,documentWidth:document.documentElement.scrollWidth,bodyWidth:document.body.scrollWidth,storage:localStorage.length+sessionStorage.length,cookies:document.cookie.length,overflowElements:[...document.querySelectorAll("body *")].filter(e=>{const r=e.getBoundingClientRect();return r.width>0&&r.right>innerWidth+4&&getComputedStyle(e).position!=="fixed"}).slice(0,15).map(e=>({tag:e.tagName,id:e.id,classes:typeof e.className==="string"?e.className:"",right:Math.round(e.getBoundingClientRect().right)}))})));
    }
    const row={route,width,load,frames,external,faults,...result};output.runs.push(row);
    const issues=result.violations.map(v=>v.id+":"+v.nodes.length).join(", ");
    console.log(width,route,"violations",issues||"none","manual review",result.incomplete.length,"overflow",frames.filter(f=>Math.max(f.documentWidth,f.bodyWidth)>f.viewport+4).map(f=>f.path).join(",")||"none","external",external.length,"faults",faults.length);
-   for(const v of result.violations)for(const n of v.nodes.slice(0,5))console.log("  ",v.id,JSON.stringify(n.target),n.summary?.replace(/\s+/g," ").slice(0,450));
+   for(const f of frames)if(Math.max(f.documentWidth,f.bodyWidth)>f.viewport+4)console.log("OVERFLOW",JSON.stringify(f));
+   for(const v of result.violations)for(const n of v.nodes)console.log("  ",v.id,JSON.stringify(n.target),n.summary?.replace(/\s+/g," ").slice(0,450));
    if(external.length||faults.length||frames.some(f=>f.storage||f.cookies))output.errors.push({route,width,external,faults,storage:frames.filter(f=>f.storage||f.cookies)});
    await context.close();
   }
@@ -66,8 +67,6 @@ const overflows=output.runs.flatMap(r=>r.frames.filter(f=>Math.max(f.documentWid
 console.log("QUALITY SUMMARY",JSON.stringify({runs:output.runs.length,violations:violations.length,affectedNodes:violations.reduce((n,v)=>n+v.nodes,0),overflows,errors:output.errors.length}));
 assert.equal(output.runs.length,routes.length*3,"Every route and viewport must be inspected");
 assert.deepEqual(output.errors,[],"No third-party calls, script faults, or persistent data on initial routes");
-// Baseline is deliberately diagnostic; every observed violation remains visible in the artifact.
-// A separate clean-result gate should be enabled after repairing the baseline rather than
-// concealing pre-existing failures or labeling a machine-only result conformance.
-if(violations.length||overflows.length)console.log("ACCESSIBILITY BASELINE NOT CLEAN; remediation required");
-else console.log("AUTOMATED BASELINE CLEAN; manual review still required");
+assert.deepEqual(violations,[],"Automated WCAG A/AA findings must be remediated");
+assert.deepEqual(overflows,[],"No page-level horizontal overflow at supported viewports");
+console.log("AUTOMATED BASELINE CLEAN; manual review still required");

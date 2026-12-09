@@ -218,3 +218,29 @@ body.cw-visual-voter{--bg:#10272f;--s1:#17363c;--s2:#22434a;--line:#48635e;--tex
 .cw2-example a,.cw-finding-permalink{color:var(--cw2-pine);text-decoration:underline;text-underline-offset:3px;font-weight:650}
 .cw2-product-map a:focus-visible,.cw2-foundation:focus-visible,.cw2-example a:focus-visible,.cw-finding-permalink:focus-visible{outline:3px solid #ad6d24;outline-offset:3px}
 .cw-finding-permalink{display:inline-block;padding-block:12px;min-height:44px;box-sizing:border-box}
+
+/* Accessibility repairs from the measured 320/390/1280px audit. */
+body.cw-republic .cw-table-wrap:focus-visible{outline:3px solid #235d50;outline-offset:3px}
+body.cw-family-os .cw-demo-tabs button span{color:#b9d4d8}
+body.cw-family-os .cw-device-top,body.cw-family-os .cw-stat-row small,body.cw-family-os .cw-item-label,body.cw-family-os .cw-mini-note,body.cw-family-os .cw-device-bottom,body.cw-family-os .cw-ballot-row span,body.cw-family-os .cw-history-record small{color:#3b5359}
+body.cw-family-os .cw-small-alert{color:#405a3c}
+body.cw-family-os .cw-device-bottom span:first-child{color:#1d6054}
+body.cw-family-os .cw-motion p,body.cw-family-os .cw-history-record p,body.cw-family-os .cw-history-position{color:#405a60}
+body.cw-family-os .nf-permission-bridge-links>a{display:inline-flex;align-items:center;min-height:44px;padding-block:7px}
+body.cw-visual-lab .lab-scenario-options small,body.cw-visual-lab .lab-range-labels>span{color:#505c6a}
+body.cw-warrant main p a:not(.cw-warrant-primary):not(.cw-warrant-secondary){text-decoration:underline;text-underline-offset:3px}
+body.cw-warrant #cw-stress-income{display:block;width:100%;min-height:44px;margin-top:4px}
+@media(max-width:360px){
+ .cw-visual-browser .masthead{flex-wrap:wrap;gap:.55rem}
+ .cw-visual-browser .mode{max-width:100%;white-space:normal}
+ .cw-visual-browser main{padding:12px}
+ .cw-visual-browser .columns,.cw-visual-browser .cwexp-steps,.cw-visual-browser .cwui-answer-grid{grid-template-columns:minmax(0,1fr)}
+ .cw-visual-browser .tabs,.cw-visual-browser .trace{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .cw-visual-browser .panel,.cw-visual-browser .cwui-card,.cw-visual-browser .cwpart-card,.cw-visual-browser .cwexp-panel{min-width:0;padding:12px}
+ .cw-visual-browser .cwui-facts{grid-template-columns:minmax(0,1fr);gap:.2rem}
+ .cw-visual-browser .cwexp-stepnav,.cw-visual-browser .cwpart-feature-strip{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .cw-visual-browser .cwui-between,.cw-visual-browser .cwpart-toolbar{flex-wrap:wrap}
+ .cw-visual-browser pre{max-width:100%;white-space:pre-wrap;overflow-wrap:anywhere}
+ .cw-visual-browser main :is(h1,h2,h3,h4,p,dd,button,a,small,strong,span,code){overflow-wrap:anywhere}
+ .cw-visual-browser main :is(input,select,textarea,button){max-width:100%;min-width:0}
+}

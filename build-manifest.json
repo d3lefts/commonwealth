@@ -188,16 +188,16 @@
       "source_sha256": "d50a769ae69fab83db927b07779fb38b952d7556760168dba9a8f28ca4257a7f"
     },
     "commonwealth.html": {
-      "published_sha256": "75caee5f42455c131c15bff1ce59711cb7205006c4de49e2fec82659a8839bd8",
+      "published_sha256": "3fbcb3ca57e7397c93ec8a18b15ab00b8f48b7c6cdd1d46bee4fba46195caa7d",
       "source_sha256": "be7cab3eb313c0e1daa6fc356eaaaf940eb61f846c4f56c0f2a642b760c5af82",
-      "independent_site_edit": "2026-12-08: task-oriented civic entry and direct evidence access; preserve historical source provenance."
+      "independent_site_edit": "2026-12-09: measured accessibility remediation; historical source provenance retained."
     },
     "index.html": {
       "source_sha256": "5acb3fdf39076b76626e31975fbbb32bddf78c5e8acd83d7d5230a0a46dc6dac",
-      "published_sha256": "75caee5f42455c131c15bff1ce59711cb7205006c4de49e2fec82659a8839bd8",
+      "published_sha256": "3fbcb3ca57e7397c93ec8a18b15ab00b8f48b7c6cdd1d46bee4fba46195caa7d",
       "source_repository": "d3lefts/commonwealth",
       "provenance_scope": "independent product-owned asset; not part of historical NIGHTFALL source commit",
-      "independent_site_edit": "2026-12-08: task-oriented civic entry and direct evidence access; preserve historical source provenance."
+      "independent_site_edit": "2026-12-09: measured accessibility remediation; historical source provenance retained."
     },
     "journey.html": {
       "source_sha256": "cb1ad3f9ff322f9d6fb35935b408c1259255fd15bbb9f5eab88f98a80566d656",
@@ -10757,8 +10757,8 @@
       "source_sha256": "12b36b3d5ee62dc59b0f86fad8eeadec68f18e31f0858689872f91742ef85942",
       "source_repository": "d3lefts/commonwealth",
       "provenance_scope": "Original Commonwealth product visual system",
-      "published_sha256": "6498b58a68d63a9f86a0efd8c71dcb71eea3da109349cc5acc29a84c0a7d6881",
-      "independent_site_edit": "2026-12-08: task-oriented civic entry and direct evidence access; preserve historical source provenance."
+      "published_sha256": "419904d0bf1a39767e19df16c80ce7f781849287e498827735cbb4c1e3b32c03",
+      "independent_site_edit": "2026-12-09: measured accessibility remediation; historical source provenance retained."
     }
   },
   "format": "commonwealth-static-release/v1",
