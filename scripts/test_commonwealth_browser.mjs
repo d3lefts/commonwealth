@@ -38,14 +38,14 @@ try{
         errors.push("HTTP "+response.status()+" "+response.url());
     });
     const journeys=[
-      ["index.html","A More Informed Republic"],
+      ["index.html","A clearer way to govern together"],
       ["commonwealth-os.html","Commonwealth"],
       ["commonwealth-intelligence.html","Commonwealth"],
       ["commonwealth-browser/index.html","Commonwealth"],
       ["commonwealth-demos/living-voter.html","Living Voter"],
       ["journey.html","Commonwealth"],
       ["civic-tradeoffs.html","Commonwealth"],
-      ["commonwealth-warrant.html","Formalized Law"]
+      ["commonwealth-warrant.html","Law and evidence"]
     ];
     for(const [route,title] of journeys){
       const response=await page.goto(origin+route,{waitUntil:"load",timeout:30000});
@@ -56,6 +56,36 @@ try{
         route+" overflows "+width+"px screen");
       await page.waitForTimeout(200);
     }
+    await page.goto(origin+"index.html",{waitUntil:"load"});
+    assert.match(await page.locator("h1").innerText(),/A clearer way\s*to govern together/);
+    assert.match(await page.locator(".cw-intro").innerText(),/65,288/);
+    assert.equal(await page.locator(".cw2-product-map a").count(),4);
+    assert.equal(await page.locator(".cw2-foundation").isVisible(),true);
+    assert.equal(await page.locator(".cw-system").evaluate(e=>getComputedStyle(e).backgroundColor),"rgb(246, 245, 239)");
+    // Homepage-only assertions must run before navigating to the law explorer.
+    assert.match(await page.locator("#legislative-workbench").innerText(),/Representatives propose.*administrators maintain/s);
+    assert.ok(await page.evaluate(()=>document.getElementById("legislative-workbench").compareDocumentPosition(document.getElementById("living-voter")) & Node.DOCUMENT_POSITION_FOLLOWING),"Representative workspace must precede Living Voter on homepage");
+    await page.screenshot({path:"browser-artifacts/commonwealth-independent-home-"+width+".png"});
+    await page.goto(origin+"commonwealth-warrant.html",{waitUntil:"load"});
+    assert.match(await page.locator(".cw2-law-summary").innerText(),/65,288/);
+    assert.equal(await page.locator(".cw2-law-search").isVisible(),true);
+    assert.equal(await page.locator("#cw-find-query").evaluate(e=>e.getBoundingClientRect().height>=44),true);
+    await page.screenshot({path:"browser-artifacts/commonwealth-independent-law-"+width+".png"});
+    // Stable evidence links are usable without downloading any family index.
+    const deepRequests=[];
+    const track=req=>deepRequests.push(req.url());
+    page.on("request",track);
+    await page.goto(origin+"commonwealth-warrant.html#finding=eb43df64fbc3",{waitUntil:"load"});
+    await page.locator(".cw-legal-review").waitFor({state:"visible"});
+    assert.match(await page.locator("#cw-find-list").innerText(),/49 U.S.C. 1657/);
+    assert.match(await page.locator("#cw-find-count").innerText(),/1 linked finding/);
+    assert.equal(await page.locator(".cw-finding-permalink").getAttribute("href"),"#finding=eb43df64fbc3");
+    assert.equal(deepRequests.some(url=>/legal-findings\/index-/.test(url)),false,"Direct link must not load search indexes");
+    await page.evaluate(()=>location.hash="finding=000000000000");
+    await page.waitForFunction(()=>document.getElementById("cw-find-count").textContent.includes("not present"));
+    await page.evaluate(()=>location.hash="finding=invalid");
+    await page.waitForFunction(()=>document.getElementById("cw-find-count").textContent.includes("Invalid finding link"));
+    page.off("request",track);
     // New role-specific first visit, synthetic disagreement and explicit evidence gaps.
     await page.goto(origin+"commonwealth-browser/index.html",{waitUntil:"load"});
     assert.equal(await page.locator("#cwexp").isVisible(),true,"Guided civic entrance hidden");

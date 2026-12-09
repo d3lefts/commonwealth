@@ -13,8 +13,9 @@
 <link rel="stylesheet" href="civic-tradeoffs.css">
 <script type="module" src="civic-tradeoffs.mjs"></script>
 <title>Civic Trade-off Lab | Commonwealth</title>
+<link rel="stylesheet" href="commonwealth-visual.css">
 </head>
-<body>
+<body class="cw-visual-lab">
 <a class="skip" href="#main">Skip to the exercise</a>
 <div class="flag-line" aria-hidden="true"></div>
 <header class="lab-header">
@@ -27,9 +28,9 @@
   <section class="lab-hero" aria-labelledby="lab-title">
     <div class="lab-wrap lab-hero-grid">
       <div>
-        <p class="eyebrow">COMMONWEALTH / CIVIC TRADE-OFF LAB · EXPERIMENT 01</p>
-        <h1 id="lab-title">A public budget.<br><em>Your perspective.</em></h1>
-        <p class="lab-lede">Real civic choices involve both benefits and costs. Explore a fictional community's budget, try alternative priorities, and inspect exactly how each choice changes the arithmetic.</p>
+        <p class="eyebrow">COMMONWEALTH / PUBLIC BUDGET WORKBENCH</p>
+        <h1 id="lab-title">What should a<br><em>community prioritize?</em></h1>
+        <p class="lab-lede">Every public budget is a choice about what a community can do together. Explore competing priorities, see what they cost, and decide whether the resulting plan is one you could support.</p>
         <div class="lab-hero-actions"><a class="lab-button lab-primary" href="#builder">Build a scenario <span aria-hidden="true">↓</span></a><a class="lab-button lab-secondary" href="#assumptions">Read the assumptions <span aria-hidden="true">↗</span></a></div>
         <p class="lab-boundary"><strong>Fictional and nonbinding.</strong> Harborview is invented. Every dollar is a deliberately constructed teaching value, not a government estimate, tax proposal, prediction, election, survey or recommendation. No responses are transmitted or stored.</p>
       </div>
@@ -46,7 +47,7 @@
   </section>
   <nav class="lab-stages" aria-label="Exercise steps"><div class="lab-wrap"><a href="#context"><span>01</span> Understand the constraint</a><a href="#builder"><span>02</span> Make trade-offs</a><a href="#review"><span>03</span> Inspect costs</a><a href="#living-voter-decision"><span>04</span> State a view</a><a href="#plan-warrant"><span>05</span> Formalized Law</a></div></nav>
   <section class="lab-context lab-wrap" id="context" aria-labelledby="context-heading">
-    <div class="lab-section-heading"><p class="eyebrow">01 / UNDERSTAND</p><h2 id="context-heading">The numbers are the beginning. <em>Not the decision.</em></h2><p>We begin with an invented annual service budget and two clearly defined funding scenarios. The arithmetic is exact; the human consequences are qualitative prompts for deliberation, not measured forecasts.</p></div>
+    <div class="lab-section-heading"><p class="eyebrow">01 / UNDERSTAND</p><h2 id="context-heading">Start with <em>the constraint.</em></h2><p>We begin with an invented annual service budget and two clearly defined funding scenarios. The arithmetic is exact; the human consequences are qualitative prompts for deliberation, not measured forecasts.</p></div>
     <div class="lab-explainer-grid">
       <article class="lab-explainer"><span>01 / FUNDING</span><strong>$10.0M</strong><h3>Baseline revenue</h3><p>A fixed illustrative amount available to support the community's annual services.</p></article>
       <article class="lab-explainer"><span>02 / SERVICES</span><strong>$12.4M</strong><h3>Illustrative costs</h3><p>The baseline operating plan would need more than the available funding.</p></article>
@@ -90,14 +91,14 @@
     </div>
   </section>
   <section class="lab-review lab-wrap" id="review" aria-labelledby="review-heading">
-    <div class="lab-section-heading"><p class="eyebrow">03 / REVIEW</p><h2 id="review-heading">Inspect the <em>consequences.</em></h2><p>A balanced total does not mean an equitable or workable policy. Review each choice, the people who could experience its effects, and the evidence this simple model cannot supply.</p></div>
+    <div class="lab-section-heading"><p class="eyebrow">03 / REVIEW</p><h2 id="review-heading">Who would <em>be affected?</em></h2><p>A balanced total does not mean an equitable or workable policy. Review each choice, the people who could experience its effects, and the evidence this simple model cannot supply.</p></div>
     <div class="lab-review-grid">
       <div class="lab-receipt"><div class="lab-receipt-header"><span>SCENARIO RECEIPT</span><strong id="receipt-status">Gap not yet closed</strong></div><div id="receipt-choices" class="lab-choices"><p>No choices selected yet.</p></div><dl class="lab-summary"><div><dt>Target</dt><dd id="receipt-target">$2,400,000</dd></div><div><dt>Addressed</dt><dd id="receipt-addressed">$0</dd></div><div><dt>Remaining / surplus</dt><dd id="receipt-balance">$2,400,000 remaining</dd></div></dl></div>
       <div class="lab-reflection"><span class="lab-mini-label">BEFORE ANY REAL DECISION</span><h3>What this model cannot tell you</h3><ul><li>Whether a service reduction is lawful, feasible or safe.</li><li>Who bears the costs and who receives the benefits.</li><li>Whether modeled revenue would actually be collected.</li><li>What happens in later years or under economic changes.</li><li>Whether residents or their representatives support a choice.</li></ul><a href="commonwealth-warrant.html">Explore Commonwealth's evidence evidence record ↗</a></div>
     </div>
     
     <section class="lab-civic-bridge" id="living-voter-decision" aria-labelledby="living-voter-decision-title">
-      <div class="lab-bridge-heading"><p class="eyebrow">04 / LIVING VOTER · VOLUNTARY</p><h3 id="living-voter-decision-title">A budget is a question of <em>representation.</em></h3>
+      <div class="lab-bridge-heading"><p class="eyebrow">04 / LIVING VOTER · VOLUNTARY</p><h3 id="living-voter-decision-title">Would you <em>support this plan?</em></h3>
         <p>Now that you have seen the costs, would you support <strong>this exact fictional package</strong>? State a hypothetical preference, or leave it unstated. The choice is attached only to the currently visible plan; editing the numbers clears it.</p></div>
       <fieldset id="lab-voter-stance" class="lab-voter-fieldset">
         <legend>How would you respond to the Harborview budget package displayed above?</legend>
@@ -112,7 +113,7 @@
       <p class="lab-civic-note"><strong>Living Voter boundary:</strong> This is a private, in-memory illustration of one voluntary stance. It is not a poll, ballot, durable Living Voter profile, representative comparison or transmission. <a href="commonwealth-demos/living-voter.html#preview-top">Visit the separate Living Voter demonstration ↗</a> (this plan and stance do not transfer).</p>
     </section>
     <section class="lab-civic-bridge lab-warrant-bridge" id="plan-warrant" aria-labelledby="plan-warrant-title">
-      <div class="lab-bridge-heading"><p class="eyebrow">05 / LEGAL EVIDENCE · LIVE EVIDENCE AND COSTS</p><h3 id="plan-warrant-title">Every claim needs <em>an evidence record.</em></h3>
+      <div class="lab-bridge-heading"><p class="eyebrow">05 / LEGAL EVIDENCE · LIVE EVIDENCE AND COSTS</p><h3 id="plan-warrant-title">Keep the reasoning <em>with the decision.</em></h3>
         <p>Your selections, fiscal arithmetic, qualitative consequences and evidence gaps are assembled into an <strong>illustrative evidence record</strong>. The fiscal calculation is reproducible within this teaching model; its assumptions and real-world impacts are not independently established.</p></div>
       <div class="lab-warrant-id"><span>DECISION RECORD / CW-W-HARBORVIEW-001</span><strong>ILLUSTRATIVE ONLY · NO AUTHORITY</strong></div>
       <div class="lab-warrant-grid">

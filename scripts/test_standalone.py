@@ -91,7 +91,8 @@ def audit(root: Path):
     for dangerous in ("localStorage", "sessionStorage", "sendBeacon", "fetch(", "XMLHttpRequest"):
         assert dangerous not in guided_script, "Guided preferences must be local-only: " + dangerous
     assert "not saved" in (site / "journey.html").read_text().lower()
-    assert "Formalized Law" in (site / "commonwealth.html").read_text()
+    assert "Law and evidence" in (site / "commonwealth.html").read_text()
+    assert 'href="commonwealth-warrant.html#finding=eb43df64fbc3"' in (site / "index.html").read_text()
     assert 'id="legal-findings"' in warrant
     assert "commonwealth-legal-findings-data.mjs" in manifest["files"]
     assert "commonwealth-legal-findings.mjs" in manifest["files"]
