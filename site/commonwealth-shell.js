@@ -1,6 +1,7 @@
 "use strict";
 /* Commonwealth navigation only. No NIGHTFALL state, analytics, or remote requests. */
 (()=>{
+  if(window.self!==window.top)document.body.classList.add("cw-embedded");
   const menu=document.getElementById("menu-button");
   const nav=document.getElementById("site-nav");
   if(!menu||!nav)return;

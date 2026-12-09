@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#111827">
+  <meta name="theme-color" content="#142b32">
   <meta name="description" content="Commonwealth OS: synthetic proposals, deliberation, amendments, budgets, accountable outcomes, 72 draft pilot questions, historical roll calls, source evidence and scoped evidence records. No real ballots or records.">
   <title>Commonwealth OS | Civic workbench</title>
   <link rel="stylesheet" href="./styles.css">
@@ -16,14 +16,12 @@
   <script type="module" src="./participation-ui.mjs"></script>
   <script type="module" src="./experience.mjs"></script>
 <link rel="stylesheet" href="../commonwealth-visual.css">
+<script defer src="../commonwealth-shell.js"></script>
 </head>
 <body class="cw-visual-browser">
   <a class="skip" href="#main">Skip to main content</a>
-  <header class="masthead">
-    <div class="brand"><span class="mark" aria-hidden="true">◈</span><div><strong>COMMONWEALTH OS</strong><small>Democratic assurance workbench</small></div></div>
-    <span class="mode">SYNTHETIC DEMONSTRATION</span>
-  </header>
-  <main id="main">
+  <header class="cw4-header"><div class="cw4-header-inner"><a class="cw4-brand" href="../" aria-label="Commonwealth home"><span class="cw4-mark" aria-hidden="true">✦</span><span><strong>COMMONWEALTH</strong><small>PUBLIC RESEARCH</small></span></a><button type="button" class="cw4-menu" id="menu-button" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation">MENU +</button><nav class="cw4-nav" id="site-nav" aria-label="Main navigation"><a href="../journey.html">Decisions</a><a href="../commonwealth-demos/living-voter.html">Representation</a><a href="../commonwealth-browser/index.html" aria-current="page">Institutions</a><a href="../commonwealth-warrant.html">Law and evidence</a><a href="../civic-tradeoffs.html">Budgets</a></nav></div></header>
+  <main id="main"><div class="cw4-workspace-context"><span>INSTITUTIONAL PROCEDURE</span><span class="mode">SYNTHETIC DEMONSTRATION</span></div>
 <section id="cwexp" aria-labelledby="cwexp-title">
   <div class="cwexp-top">
     <div>
@@ -34,7 +32,7 @@
     </div>
     <div class="cwexp-signet" aria-hidden="true"><span class="cwexp-kicker">THE PUBLIC RECORD</span><b>✦</b><p>VOICE · REASON · EVIDENCE</p></div>
   </div>
-  <div class="cwexp-steps" aria-label="Three stages of civic participation">
+  <div class="cwexp-steps" role="group" aria-label="Three stages of civic participation">
     <div><span>01 / UNDERSTAND</span><strong>Discover the issue</strong><small>What is actually being proposed?</small></div>
     <div><span>02 / EXPRESS</span><strong>Consider a preference</strong><small>Private exploration, not a cast vote</small></div>
     <div><span>03 / TRACK</span><strong>Follow the response</strong><small>Reasons, versions and unresolved steps</small></div>
@@ -67,7 +65,7 @@
       <div class="cwexp-results-header"><h4>Where a fictional room might disagree</h4><span>ILLUSTRATIVE COUNTS / NOT SURVEY DATA</span></div>
       <p id="cwexp-reveal-context" aria-live="polite"></p>
       <p><strong id="cwexp-viewpoint-total">24</strong> invented example positions, not respondents, sampling, polling, votes or verified public sentiment.</p>
-      <div class="cwexp-groups" aria-label="Fictional example viewpoints">
+      <div class="cwexp-groups" role="group" aria-label="Fictional example viewpoints">
         <div class="cwexp-group"><h5>Expand access</h5><span class="cwexp-count"><span id="cwexp-group-access">11</span> example positions</span><p>Later hours might help commuting students.</p></div>
         <div class="cwexp-group"><h5>Protect staffing</h5><span class="cwexp-count"><span id="cwexp-group-staffing">7</span> example positions</span><p>Worker safety and scheduling need safeguards.</p></div>
         <div class="cwexp-group"><h5>Request evidence</h5><span class="cwexp-count"><span id="cwexp-group-evidence">6</span> example positions</span><p>Costs, use and accessibility should be measured first.</p></div>
@@ -123,11 +121,11 @@
 
     <section class="intro"><p class="eyebrow">proposed pilot architecture · browser proof of concept</p><h1>Work on a proposal.<br><em>Follow it through.</em></h1><p>Explore versioned fictional proposals, deliberation, amendments, advisory budgeting, reasoned decisions, implementation tracking, the original procedural checker, 72 draft institutional questions, historical representation and public evidence. The checker includes a separate union example. All scenarios and personal details are synthetic; this app is not an election system.</p></section>
     <div class="notice" role="note"><strong>Nonbinding demonstration only.</strong> No real ballots, personal voter data, city sources, official decisions, or live municipal integration. A supported simulated decision is not a legal certification.</div>
-    <div class="cwpart-showcase" role="list" aria-label="Commonwealth differentiators">
-  <a role="listitem" href="#cwpart-app"><span>01 / COMPLETE PARTICIPATION LOOP</span><strong>Propose → Debate → Explain → Deliver</strong><small>Every fictional response retains a rationale, a revision, milestones and a correction path.</small></a>
-  <a role="listitem" href="#cwui-representation"><span>02 / REPRESENTATION OVER TIME</span><strong>Whose vote was it, exactly?</strong><small>Recorded individual positions, time-effective officeholders, procedural distinctions and unknowns.</small></a>
-  <a role="listitem" href="#cwui-assurance"><span>03 / SOURCE-BOUND ASSURANCE</span><strong>Inspect evidence, not confidence theater.</strong><small>Independent-scope procedural checks with visible assumptions and missing evidence.</small></a>
-</div>
+    <nav class="cwpart-showcase" aria-label="Explore civic tasks">
+  <a href="#cwpart-app"><span>01 / COMPLETE PARTICIPATION LOOP</span><strong>Propose → Debate → Explain → Deliver</strong><small>Every fictional response retains a rationale, a revision, milestones and a correction path.</small></a>
+  <a href="#cwui-representation"><span>02 / REPRESENTATION OVER TIME</span><strong>Whose vote was it, exactly?</strong><small>Recorded individual positions, time-effective officeholders, procedural distinctions and unknowns.</small></a>
+  <a href="#cwui-assurance"><span>03 / SOURCE-BOUND ASSURANCE</span><strong>What evidence supports this decision?</strong><small>Independent-scope procedural checks with visible assumptions and missing evidence.</small></a>
+</nav>
     <nav class="cwui-nav" aria-label="Commonwealth workspace navigation">
   <a href="#cwui-chamber">Chamber</a><a href="#cwpart-app">Participation</a><a href="#cwui-issues">Issue questions</a>
   <a href="#cwui-representation">Representation</a><a href="#cwui-public">Public records</a>
@@ -143,7 +141,7 @@
     </div>
 <section id="cwpart-app" class="cwpart-section" aria-labelledby="cwpart-title">
   <div class="cwpart-heading">
-    <div><p class="eyebrow">NEW / PARTICIPATION → EVIDENCE → ACCOUNTABILITY</p><h2 id="cwpart-title">A proposal should have <em>a life after the vote.</em></h2><p>Draft, deliberate, amend, review, plan budgets and track milestones in a fictional institution. Every decision retains its version and rationale; unresolved steps stay visible rather than disappearing into a vote total.</p></div>
+    <div><p class="eyebrow">NEW / PARTICIPATION → EVIDENCE → ACCOUNTABILITY</p><h2 id="cwpart-title">Follow a proposal <em>after the decision.</em></h2><p>Draft, deliberate, amend, review, plan budgets and track milestones in a fictional institution. Every decision retains its version and rationale; unresolved steps stay visible rather than disappearing into a vote total.</p></div>
     <span class="cwpart-badge">ALL CONTENT FICTIONAL · NO PUBLIC SUBMISSION</span>
   </div>
   <div class="cwpart-toolbar cwpart-card">

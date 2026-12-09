@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#142b49">
+<meta name="theme-color" content="#142b32">
 <meta name="description" content="Explore fictional civic budget trade-offs with transparent calculations, a live funding-gap meter, and a private downloadable scenario receipt. Commonwealth research demo; no official decisions.">
 <meta property="og:title" content="Civic Trade-off Lab | Commonwealth">
 <meta property="og:description" content="Understand the constraints, choose trade-offs, inspect assumptions. A fictional, nonbinding civic budget experience.">
@@ -14,16 +14,11 @@
 <script type="module" src="civic-tradeoffs.mjs"></script>
 <title>Civic Trade-off Lab | Commonwealth</title>
 <link rel="stylesheet" href="commonwealth-visual.css">
+<script defer src="commonwealth-shell.js"></script>
 </head>
 <body class="cw-visual-lab">
 <a class="skip" href="#main">Skip to the exercise</a>
-<div class="flag-line" aria-hidden="true"></div>
-<header class="lab-header">
-  <div class="lab-wrap lab-header-inner">
-    <a class="lab-brand" href="./" aria-label="Commonwealth home"><span class="lab-mark" aria-hidden="true">✦</span><span>COMMONWEALTH<small>A MORE INFORMED REPUBLIC</small></span></a>
-    <nav aria-label="Page navigation"><a href="#context">Understand</a><a href="#builder">Build</a><a href="#review">Review</a><a href="#living-voter-decision">Living Voter</a><a href="#plan-warrant">Formalized Law</a><a class="lab-back" href="./">Home ↗</a></nav>
-  </div>
-</header>
+<header class="cw4-header"><div class="cw4-header-inner"><a class="cw4-brand" href="./" aria-label="Commonwealth home"><span class="cw4-mark" aria-hidden="true">✦</span><span><strong>COMMONWEALTH</strong><small>PUBLIC RESEARCH</small></span></a><button type="button" class="cw4-menu" id="menu-button" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation">MENU +</button><nav class="cw4-nav" id="site-nav" aria-label="Main navigation"><a href="journey.html">Decisions</a><a href="commonwealth-demos/living-voter.html">Representation</a><a href="commonwealth-browser/index.html">Institutions</a><a href="commonwealth-warrant.html">Law and evidence</a><a href="civic-tradeoffs.html" aria-current="page">Budgets</a></nav></div></header><details class="cw4-local"><summary>On this page</summary><nav aria-label="Sections on this page"><a href="#context">Understand</a><a href="#builder">Build a budget</a><a href="#review">Review</a><a href="#living-voter-decision">Your judgment</a><a href="#plan-warrant">Governing evidence</a></nav></details>
 <main id="main">
   <section class="lab-hero" aria-labelledby="lab-title">
     <div class="lab-wrap lab-hero-grid">

@@ -4,9 +4,20 @@ const sourceBase="https://github.com/lexifina/lean-us-law/blob/"+PIN+"/";
 const evidenceBase="https://github.com/lexifina/lean-us-law/tree/"+PIN+"/data/verify";
 const families=["reference","numbering","wording","logic","outdated"];
 const labels={proved:"Upstream kernel-checked structural finding",mechanical:"Upstream mechanical finding",reading:"Upstream reviewed reading"};
+export function normalizeQuery(value){
+ return String(value??"").toLowerCase()
+  .replace(/\bu\.?\s*s\.?\s*c\.?/g,"usc")
+  .replace(/\bc\.?\s*f\.?\s*r\.?/g,"cfr")
+  .replace(/§+|\bsections?\b/g," ")
+  .replace(/\s+/g," ").trim();
+}
 export function searchFindings(rows,query="",basis=""){
- const terms=query.toLowerCase().trim().split(/\s+/).filter(Boolean);
- return rows.filter(r=>(!basis||r[2]===basis)&&terms.every(t=>r.join(" ").toLowerCase().includes(t)));
+ const normalized=normalizeQuery(query),terms=normalized.split(" ").filter(Boolean);
+ const result=rows.filter(r=>(!basis||r[2]===basis)&&terms.every(t=>normalizeQuery(r.join(" ")).includes(t)));
+ // Exact affected citation first, exact referenced citation second, then retain source order.
+ if(!normalized)return result;
+ const rank=r=>normalizeQuery(r[3])===normalized?2:normalizeQuery(r[5])===normalized?1:0;
+ return result.sort((a,b)=>rank(b)-rank(a));
 }
 const cache=new Map();
 function get(path,folder="legal-findings"){const key=folder+"/"+path;if(!cache.has(key))cache.set(key,fetch(new URL("./"+key,import.meta.url)).then(r=>{if(!r.ok)throw Error("HTTP "+r.status);return r.json()}).catch(e=>{cache.delete(key);throw e}));return cache.get(key);}
@@ -86,15 +97,15 @@ if(typeof document!=="undefined"){
   details.append(node("summary","Inspect source, affected provisions and review evidence"),body);
   let loaded=false;
   details.addEventListener("toggle",async()=>{if(!details.open||loaded)return;loaded=true;body.textContent="Loading record…";try{body.replaceChildren();await detail(body,id);}catch(e){body.textContent="Record unavailable; close and reopen to retry.";loaded=false;}});
-  const permalink=node("a","Link directly to this finding");permalink.href="#finding="+id;permalink.className="cw-finding-permalink";
+  const permalink=node("a","Link directly to this finding");permalink.setAttribute("aria-label","Direct link to "+citation+", finding "+id);permalink.href="#finding="+id;permalink.className="cw-finding-permalink";
   const p=node("p","");p.append(permalink);article.append(details,p);list.append(article);
   if(open)details.open=true;
  }
- function currentFinding(){return /^#finding=([a-f0-9]{12})$/.exec(location.hash)?.[1]||null;}
+ function currentFinding(){return /^#finding=([a-f0-9]{12})$/i.exec(location.hash)?.[1].toLowerCase()||null;}
  function clearFindingHash(){if(location.hash.startsWith("#finding="))history.replaceState(null,"","#legal-findings");}
  async function openFinding(){
   const id=currentFinding();if(!id)return;const seq=++sequence;
-  q.value=id;family.value="";basis.value="";page=0;prev.disabled=next.disabled=true;list.replaceChildren();
+  q.value=id;family.value="";basis.value="";page=0;prev.disabled=next.disabled=true;list.replaceChildren();list.setAttribute("aria-busy","true");
   count.textContent="Loading linked finding…";
   try{
    const item=(await get("records-"+id.slice(0,2)+".json"))[id];
@@ -102,27 +113,34 @@ if(typeof document!=="undefined"){
    if(!item||item.record.id!==id){count.textContent="Finding not present in this pinned snapshot. Search by citation or ID.";return;}
    const r=item.record;count.textContent="1 linked finding in the pinned snapshot; 65,288 total.";
    appendResult(id,r.citation,r.kind,r.basis,true);
-  }catch(e){if(seq===sequence)count.textContent="Finding unavailable. Select Search records to retry.";}
+  }catch(e){if(seq===sequence)count.textContent="Finding unavailable. Select Search records to retry.";}finally{if(seq===sequence)list.setAttribute("aria-busy","false");}
  }
  async function render(){
-  const seq=++sequence;count.textContent="Loading local index…";prev.disabled=next.disabled=true;
+  const seq=++sequence;const query=q.value.trim(),familyValue=family.value,basisValue=basis.value;count.textContent="Searching the pinned records…";prev.disabled=next.disabled=true;list.replaceChildren();list.setAttribute("aria-busy","true");
   try{
-   const selected=family.value?[family.value]:families;
-   const arrays=await Promise.all(selected.map(f=>get("index-"+f+".json")));
+   let rows;
+   if(/^[a-f0-9]{12}$/i.test(query)){
+    const id=query.toLowerCase(),item=(await get("records-"+id.slice(0,2)+".json"))[id],r=item?.record;
+    rows=r&&r.id===id&&(!familyValue||r.family===familyValue)&&(!basisValue||r.basis===basisValue)?[[r.id,r.kind,r.basis,r.citation,r.provision_id,r.target_citation,r.target_id]]:[];
+   }else{
+    const selected=familyValue?[familyValue]:families;
+    const arrays=await Promise.all(selected.map(f=>get("index-"+f+".json")));
+    rows=searchFindings(arrays.flat(),query,basisValue);
+   }
    if(seq!==sequence)return;
-   const rows=searchFindings(arrays.flat(),q.value,basis.value);
    page=Math.max(0,Math.min(page,Math.ceil(rows.length/size)-1));
    count.textContent=rows.length+" matching imported records; 65,288 total. "+(rows.length?"Showing "+(page*size+1)+"–"+Math.min(rows.length,(page+1)*size)+".":"");
    list.replaceChildren();prev.disabled=page===0;next.disabled=(page+1)*size>=rows.length;
    for(const r of rows.slice(page*size,(page+1)*size)) appendResult(r[0],r[3],r[1],r[2]);
-  }catch(e){if(seq===sequence){count.textContent="Index unavailable. Select Search to retry.";list.replaceChildren();}}
+   if(!rows.length)list.append(node("p","No matching finding. Try a shorter citation, clear the filters, or search for an exact record ID. This is not a search of all U.S. law."));
+  }catch(e){if(seq===sequence){count.textContent="Records unavailable. Select Search records to retry.";list.replaceChildren();}}finally{if(seq===sequence)list.setAttribute("aria-busy","false");}
  }
  function startSearch(){clearFindingHash();page=0;render();}
  load.addEventListener("click",startSearch);
- for(const el of [q,family,basis])el.addEventListener("change",startSearch);
+ for(const el of [family,basis])el.addEventListener("change",startSearch);
  q.addEventListener("keydown",e=>{if(e.key==="Enter"){e.preventDefault();startSearch();}});
  prev.addEventListener("click",()=>{page--;render();});next.addEventListener("click",()=>{page++;render();});
- function routeFinding(){if(currentFinding()){openFinding();root.scrollIntoView({block:"start"});}else if(location.hash.startsWith("#finding=")){++sequence;list.replaceChildren();prev.disabled=next.disabled=true;count.textContent="Invalid finding link. Search by citation or ID.";root.scrollIntoView({block:"start"});}}
+ function routeFinding(){if(currentFinding()){openFinding();root.scrollIntoView({block:"start"});}else if(location.hash.startsWith("#finding=")){++sequence;list.replaceChildren();list.setAttribute("aria-busy","false");prev.disabled=next.disabled=true;count.textContent="Invalid finding link. Search by citation or ID.";root.scrollIntoView({block:"start"});}}
  window.addEventListener("hashchange",routeFinding);routeFinding();
  }
 }
