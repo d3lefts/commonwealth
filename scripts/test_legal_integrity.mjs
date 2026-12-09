@@ -17,7 +17,7 @@ assert.equal(s.summary.rows.reduce((a,b)=>a+b.faults,0),s.summary.faults);
 console.log("PASS: fictional structural regression and external aggregate consistency; no legal or kernel certification.");
 
 import records from "../site/commonwealth-legal-findings-data.mjs";
-import {searchFindings} from "../site/commonwealth-legal-findings.mjs";
+import {searchFindings,normalizeQuery} from "../site/commonwealth-legal-findings.mjs";
 const all=Object.keys(s.summary.by_family).flatMap(f=>JSON.parse(fs.readFileSync(new URL("../site/legal-findings/index-"+f+".json",import.meta.url),"utf8")));
 assert.equal(records.records.length,146);
 assert.equal(new Set(records.records.map(r=>r.id)).size,146);
@@ -39,3 +39,11 @@ console.log("PASS: individual source records, evidence categories, local filteri
 
 for(const r of records.records.filter(r=>r.basis==="proved")){const p=r.proof_reference;assert.ok(p&&p.line>0&&p.statement.includes(r.lean_decl.split(".").pop()));assert.equal(p.file,r.lean_file);assert.equal(p.status,"SOURCE_LOCATED_NOT_REPLAYED");}
 assert.equal(records.records.filter(r=>r.proof_reference).length,32);
+
+assert.equal(normalizeQuery("1 C.F.R. § 21.45"),"1 cfr 21.45");
+assert.equal(normalizeQuery("49 U.S.C. 1657"),"49 usc 1657");
+assert.equal(searchFindings(all,"EB43DF64FBC3").length,1);
+assert.ok(searchFindings(all,"1 CFR § 21.45").some(r=>r[0]==="eb43df64fbc3"));
+const exact=searchFindings(all,"1 C.F.R. § 21.45");
+assert.equal(normalizeQuery(exact[0][3]),"1 cfr 21.45");
+assert.deepEqual(searchFindings(all,"49 USC 1657").map(r=>r[0]),searchFindings(all,"49 U.S.C. § 1657").map(r=>r[0]));

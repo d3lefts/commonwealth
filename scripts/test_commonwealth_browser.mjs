@@ -54,6 +54,9 @@ try{
       assert.ok(await page.locator("main").count()>0,"No main element: "+route);
       assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+4),
         route+" overflows "+width+"px screen");
+      assert.equal(await page.locator(".cw4-header .cw4-nav a").count(),5,"Unified navigation on "+route);
+      if(width===390){await page.locator("#menu-button").click();assert.equal(await page.locator("#site-nav").isVisible(),true);await page.keyboard.press("Escape");assert.equal(await page.locator("#menu-button").getAttribute("aria-expanded"),"false");}
+      await page.screenshot({path:"browser-artifacts/route-"+route.replaceAll("/","-").replace(".html","")+"-"+width+".png",fullPage:false});
       await page.waitForTimeout(200);
     }
     await page.goto(origin+"index.html",{waitUntil:"load"});
@@ -87,6 +90,11 @@ try{
     await page.waitForFunction(()=>document.getElementById("cw-find-count").textContent.includes("not present"));
     await page.evaluate(()=>location.hash="finding=invalid");
     await page.waitForFunction(()=>document.getElementById("cw-find-count").textContent.includes("Invalid finding link"));
+    await page.locator("#cw-find-query").fill("EB43DF64FBC3");
+    await page.locator("#cw-find-load").click();
+    await page.waitForFunction(()=>document.getElementById("cw-find-count").textContent.includes("1 matching imported records"));
+    assert.equal(await page.locator(".cw-finding-permalink").getAttribute("href"),"#finding=eb43df64fbc3");
+    assert.equal(deepRequests.some(url=>/legal-findings\/index-/.test(url)),false,"Exact-ID search must not load family indexes");
     page.off("request",track);
     // New role-specific first visit, synthetic disagreement and explicit evidence gaps.
     await page.goto(origin+"commonwealth-browser/index.html",{waitUntil:"load"});
