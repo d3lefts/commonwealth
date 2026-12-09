@@ -188,16 +188,16 @@
       "source_sha256": "d50a769ae69fab83db927b07779fb38b952d7556760168dba9a8f28ca4257a7f"
     },
     "commonwealth.html": {
-      "published_sha256": "3fbcb3ca57e7397c93ec8a18b15ab00b8f48b7c6cdd1d46bee4fba46195caa7d",
+      "published_sha256": "69336b50d0f34be6307a7c4638cac1b9e55f256f74e76ead1152904359ed8dbb",
       "source_sha256": "be7cab3eb313c0e1daa6fc356eaaaf940eb61f846c4f56c0f2a642b760c5af82",
-      "independent_site_edit": "2026-12-09: measured accessibility remediation; historical source provenance retained."
+      "independent_site_edit": "2026-12-09: measured accessibility remediation and search-first task layout; historical source provenance retained."
     },
     "index.html": {
       "source_sha256": "5acb3fdf39076b76626e31975fbbb32bddf78c5e8acd83d7d5230a0a46dc6dac",
-      "published_sha256": "3fbcb3ca57e7397c93ec8a18b15ab00b8f48b7c6cdd1d46bee4fba46195caa7d",
+      "published_sha256": "69336b50d0f34be6307a7c4638cac1b9e55f256f74e76ead1152904359ed8dbb",
       "source_repository": "d3lefts/commonwealth",
       "provenance_scope": "independent product-owned asset; not part of historical NIGHTFALL source commit",
-      "independent_site_edit": "2026-12-09: measured accessibility remediation; historical source provenance retained."
+      "independent_site_edit": "2026-12-09: measured accessibility remediation and search-first task layout; historical source provenance retained."
     },
     "journey.html": {
       "source_sha256": "cb1ad3f9ff322f9d6fb35935b408c1259255fd15bbb9f5eab88f98a80566d656",
@@ -235,11 +235,11 @@
     },
     "commonwealth-warrant.html": {
       "source_sha256": "b3e331a474c6b911a4881472eacc53db1167f1bd9574bd3ee82d00d45384bf75",
-      "published_sha256": "3489effa98834c923c540b25ea122aca730198314805e57e60d56b7e581256ad",
+      "published_sha256": "6a5454af2e8930287685490880a0d83e8487068dec1c1809b7e7aa3e614b2f8e",
       "source_repository": "d3lefts/d3lefts",
       "source_ref": "1eac242d5b6250b50ee4d0d05e8e38aaadf08ca9",
       "provenance_scope": "Fictional Warrant legal-evidence interface, independently released by Commonwealth",
-      "independent_site_edit": "2026-12-08: task-oriented civic entry and direct evidence access; preserve historical source provenance."
+      "independent_site_edit": "2026-12-09: measured accessibility remediation and search-first task layout; historical source provenance retained."
     },
     "commonwealth-warrant.css": {
       "source_sha256": "7ef02ca1ba4f87a84fbf9810c04db1993cd4ea0efa28cb83082d2c241fc05205",
@@ -10757,8 +10757,8 @@
       "source_sha256": "12b36b3d5ee62dc59b0f86fad8eeadec68f18e31f0858689872f91742ef85942",
       "source_repository": "d3lefts/commonwealth",
       "provenance_scope": "Original Commonwealth product visual system",
-      "published_sha256": "419904d0bf1a39767e19df16c80ce7f781849287e498827735cbb4c1e3b32c03",
-      "independent_site_edit": "2026-12-09: measured accessibility remediation; historical source provenance retained."
+      "published_sha256": "d17063b7ad5515ad170379b2773419561a3de0f421a6de8b4573f79f522617e0",
+      "independent_site_edit": "2026-12-09: measured accessibility remediation and search-first task layout; historical source provenance retained."
     }
   },
   "format": "commonwealth-static-release/v1",
