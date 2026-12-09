@@ -79,6 +79,31 @@ if(typeof document!=="undefined"){
   }
   const note=node("p","");note.append(link("Upstream review evidence archive",evidenceBase),document.createTextNode(" · Imported judgments are upstream evidence, not independent Commonwealth legal review or proof replay. Archive order and source line numbers are retained; no reviewer identity or date is inferred."));review.append(note);box.append(review);
  }
+ function appendResult(id,citation,kind,evidence,open=false){
+  const article=node("article","");article.className="cw-warrant-view";
+  article.append(node("h3",citation+" · "+kind),node("p",labels[evidence]||"Unknown evidence basis"));
+  const details=node("details",""),body=node("div","");
+  details.append(node("summary","Inspect source, affected provisions and review evidence"),body);
+  let loaded=false;
+  details.addEventListener("toggle",async()=>{if(!details.open||loaded)return;loaded=true;body.textContent="Loading record…";try{body.replaceChildren();await detail(body,id);}catch(e){body.textContent="Record unavailable; close and reopen to retry.";loaded=false;}});
+  const permalink=node("a","Link directly to this finding");permalink.href="#finding="+id;permalink.className="cw-finding-permalink";
+  const p=node("p","");p.append(permalink);article.append(details,p);list.append(article);
+  if(open)details.open=true;
+ }
+ function currentFinding(){return /^#finding=([a-f0-9]{12})$/.exec(location.hash)?.[1]||null;}
+ function clearFindingHash(){if(location.hash.startsWith("#finding="))history.replaceState(null,"","#legal-findings");}
+ async function openFinding(){
+  const id=currentFinding();if(!id)return;const seq=++sequence;
+  q.value=id;family.value="";basis.value="";page=0;prev.disabled=next.disabled=true;list.replaceChildren();
+  count.textContent="Loading linked finding…";
+  try{
+   const item=(await get("records-"+id.slice(0,2)+".json"))[id];
+   if(seq!==sequence)return;
+   if(!item||item.record.id!==id){count.textContent="Finding not present in this pinned snapshot. Search by citation or ID.";return;}
+   const r=item.record;count.textContent="1 linked finding in the pinned snapshot; 65,288 total.";
+   appendResult(id,r.citation,r.kind,r.basis,true);
+  }catch(e){if(seq===sequence)count.textContent="Finding unavailable. Select Search records to retry.";}
+ }
  async function render(){
   const seq=++sequence;count.textContent="Loading local index…";prev.disabled=next.disabled=true;
   try{
@@ -89,17 +114,15 @@ if(typeof document!=="undefined"){
    page=Math.max(0,Math.min(page,Math.ceil(rows.length/size)-1));
    count.textContent=rows.length+" matching imported records; 65,288 total. "+(rows.length?"Showing "+(page*size+1)+"–"+Math.min(rows.length,(page+1)*size)+".":"");
    list.replaceChildren();prev.disabled=page===0;next.disabled=(page+1)*size>=rows.length;
-   for(const r of rows.slice(page*size,(page+1)*size)){
-    const article=node("article","");article.className="cw-warrant-view";article.append(node("h3",r[3]+" · "+r[1]),node("p",labels[r[2]]||"Unknown evidence basis"));
-    const details=node("details",""),body=node("div","");details.append(node("summary","Inspect source, affected provisions and review evidence"),body);
-    let loaded=false;details.addEventListener("toggle",async()=>{if(!details.open||loaded)return;loaded=true;body.textContent="Loading record…";try{body.replaceChildren();await detail(body,r[0]);}catch(e){body.textContent="Record unavailable; close and reopen to retry.";loaded=false;}});
-    article.append(details);list.append(article);
-   }
+   for(const r of rows.slice(page*size,(page+1)*size)) appendResult(r[0],r[3],r[1],r[2]);
   }catch(e){if(seq===sequence){count.textContent="Index unavailable. Select Search to retry.";list.replaceChildren();}}
  }
- load.addEventListener("click",()=>{page=0;render()});
- for(const el of [q,family,basis])el.addEventListener("change",()=>{page=0;render()});
- q.addEventListener("keydown",e=>{if(e.key==="Enter"){page=0;render();}});
+ function startSearch(){clearFindingHash();page=0;render();}
+ load.addEventListener("click",startSearch);
+ for(const el of [q,family,basis])el.addEventListener("change",startSearch);
+ q.addEventListener("keydown",e=>{if(e.key==="Enter"){e.preventDefault();startSearch();}});
  prev.addEventListener("click",()=>{page--;render();});next.addEventListener("click",()=>{page++;render();});
+ function routeFinding(){if(currentFinding()){openFinding();root.scrollIntoView({block:"start"});}else if(location.hash.startsWith("#finding=")){++sequence;list.replaceChildren();prev.disabled=next.disabled=true;count.textContent="Invalid finding link. Search by citation or ID.";root.scrollIntoView({block:"start"});}}
+ window.addEventListener("hashchange",routeFinding);routeFinding();
  }
 }

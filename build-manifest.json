@@ -145,9 +145,9 @@
       "source_sha256": "b5452c15473542fc9f7f943dbf6d2ba906e48001e6f951f291f3cc5ae107d565"
     },
     "commonwealth-intelligence.html": {
-      "published_sha256": "8599a2439468f98a603cf84ccc2b582410eb8e31bcb24f864d7734a6bd9e935f",
+      "published_sha256": "424bf0197759d07e4041d86e5de4b88e6ed9c1843ab9d29e1e5ac08d3a0299ea",
       "source_sha256": "85597186f1f5c5f443f453445a94325b64695e8fbb43441808584a0aaea594b3",
-      "independent_site_edit": "2026-12-08: civic editorial visual system and navigable product architecture."
+      "independent_site_edit": "2026-12-08: task-oriented civic entry and direct evidence access; preserve historical source provenance."
     },
     "commonwealth-intelligence.js": {
       "published_sha256": "af244d50dcdd9d30fee4edc9a1c7ed41675f11d462def1407bc4d343197abdf1",
@@ -162,9 +162,9 @@
       "source_sha256": "7ebaea8cf2e57f9e1c76bed104c2b0c85428e8876303cb7f58d23423038b4386"
     },
     "commonwealth-os.html": {
-      "published_sha256": "4f04ec51780ce958721434395a6ea8feaba90246a899292723e776d5ddcf36d1",
+      "published_sha256": "443c68ad15a4fadbd2b2ee7e625207cfdacb983f7fe70bab08e899b6808f7135",
       "source_sha256": "36898a7d3153069813243337d6483b7b0b5c99e2f450d6ac8c1728e0be29edcc",
-      "independent_site_edit": "2026-12-08: civic editorial visual system and navigable product architecture."
+      "independent_site_edit": "2026-12-08: task-oriented civic entry and direct evidence access; preserve historical source provenance."
     },
     "commonwealth-os.js": {
       "published_sha256": "4d7b4149c66bb8653acb3e0ced5816eee2093bf0811dbba428e9f0859edbf281",
@@ -188,16 +188,16 @@
       "source_sha256": "d50a769ae69fab83db927b07779fb38b952d7556760168dba9a8f28ca4257a7f"
     },
     "commonwealth.html": {
-      "published_sha256": "598603b39a301d598a43daa12d0d06e2a6eb88079c6287b91c387e2a764488ac",
+      "published_sha256": "75caee5f42455c131c15bff1ce59711cb7205006c4de49e2fec82659a8839bd8",
       "source_sha256": "be7cab3eb313c0e1daa6fc356eaaaf940eb61f846c4f56c0f2a642b760c5af82",
-      "independent_site_edit": "2026-12-08: civic editorial visual system and navigable product architecture."
+      "independent_site_edit": "2026-12-08: task-oriented civic entry and direct evidence access; preserve historical source provenance."
     },
     "index.html": {
       "source_sha256": "5acb3fdf39076b76626e31975fbbb32bddf78c5e8acd83d7d5230a0a46dc6dac",
-      "published_sha256": "598603b39a301d598a43daa12d0d06e2a6eb88079c6287b91c387e2a764488ac",
+      "published_sha256": "75caee5f42455c131c15bff1ce59711cb7205006c4de49e2fec82659a8839bd8",
       "source_repository": "d3lefts/commonwealth",
       "provenance_scope": "independent product-owned asset; not part of historical NIGHTFALL source commit",
-      "independent_site_edit": "2026-12-08: civic editorial visual system and navigable product architecture."
+      "independent_site_edit": "2026-12-08: task-oriented civic entry and direct evidence access; preserve historical source provenance."
     },
     "journey.html": {
       "source_sha256": "cb1ad3f9ff322f9d6fb35935b408c1259255fd15bbb9f5eab88f98a80566d656",
@@ -235,11 +235,11 @@
     },
     "commonwealth-warrant.html": {
       "source_sha256": "b3e331a474c6b911a4881472eacc53db1167f1bd9574bd3ee82d00d45384bf75",
-      "published_sha256": "b535def2168510ceefd0cb3ce14e47e1588abe1c35d3b52f3167147ea8c4278f",
+      "published_sha256": "3489effa98834c923c540b25ea122aca730198314805e57e60d56b7e581256ad",
       "source_repository": "d3lefts/d3lefts",
       "source_ref": "1eac242d5b6250b50ee4d0d05e8e38aaadf08ca9",
       "provenance_scope": "Fictional Warrant legal-evidence interface, independently released by Commonwealth",
-      "independent_site_edit": "2026-12-08: civic editorial visual system and navigable product architecture."
+      "independent_site_edit": "2026-12-08: task-oriented civic entry and direct evidence access; preserve historical source provenance."
     },
     "commonwealth-warrant.css": {
       "source_sha256": "7ef02ca1ba4f87a84fbf9810c04db1993cd4ea0efa28cb83082d2c241fc05205",
@@ -304,10 +304,10 @@
     },
     "commonwealth-legal-findings.mjs": {
       "source_sha256": "3062b5ceb369d245eba3cbfaebb4ad035677991ca3c7f46706ad0229bea417f4",
-      "published_sha256": "77c14dfd7980f7c3d60cbf424bbe31cefa8128168e39dcb817f172dc43e91ff0",
+      "published_sha256": "559d88e1992be40c5dfc706d5baf3be6639488f106286dea18d662a8ed025cd6",
       "source_repository": "d3lefts/commonwealth",
       "provenance_scope": "Original local explorer",
-      "independent_site_edit": "Full exact-ID reviewer judgment import; original judgments preserved separately from legal findings."
+      "independent_site_edit": "2026-12-08: task-oriented civic entry and direct evidence access; preserve historical source provenance."
     },
     "commonwealth-legal-findings-data.mjs": {
       "source_sha256": "a38dc358116b2619bbfc25de1a118e7c6a96ca75abcefafb0b22af02a614fb45",
@@ -10757,8 +10757,8 @@
       "source_sha256": "12b36b3d5ee62dc59b0f86fad8eeadec68f18e31f0858689872f91742ef85942",
       "source_repository": "d3lefts/commonwealth",
       "provenance_scope": "Original Commonwealth product visual system",
-      "published_sha256": "12b36b3d5ee62dc59b0f86fad8eeadec68f18e31f0858689872f91742ef85942",
-      "independent_site_edit": "2026-12-08: civic editorial visual system and navigable product architecture."
+      "published_sha256": "6498b58a68d63a9f86a0efd8c71dcb71eea3da109349cc5acc29a84c0a7d6881",
+      "independent_site_edit": "2026-12-08: task-oriented civic entry and direct evidence access; preserve historical source provenance."
     }
   },
   "format": "commonwealth-static-release/v1",
