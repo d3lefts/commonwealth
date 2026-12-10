@@ -189,16 +189,16 @@
       "source_sha256": "d50a769ae69fab83db927b07779fb38b952d7556760168dba9a8f28ca4257a7f"
     },
     "commonwealth.html": {
-      "published_sha256": "f1adc9a438f69875d7b6d16dea5777a7f3e641f182ef18202cd54507b5154d07",
+      "published_sha256": "72eb60d929894410307f94c3aeb4ebcf3aaaa9014eabcede52bc76395cd23d9c",
       "source_sha256": "be7cab3eb313c0e1daa6fc356eaaaf940eb61f846c4f56c0f2a642b760c5af82",
-      "independent_site_edit": "2026-12-09: unified civic navigation and interaction design; source provenance retained."
+      "independent_site_edit": "2026-12-09: evidence-first publication design informed by Our World in Data, with direct URL search and original Commonwealth content."
     },
     "index.html": {
       "source_sha256": "5acb3fdf39076b76626e31975fbbb32bddf78c5e8acd83d7d5230a0a46dc6dac",
-      "published_sha256": "f1adc9a438f69875d7b6d16dea5777a7f3e641f182ef18202cd54507b5154d07",
+      "published_sha256": "72eb60d929894410307f94c3aeb4ebcf3aaaa9014eabcede52bc76395cd23d9c",
       "source_repository": "d3lefts/commonwealth",
       "provenance_scope": "independent product-owned asset; not part of historical NIGHTFALL source commit",
-      "independent_site_edit": "2026-12-09: unified civic navigation and interaction design; source provenance retained."
+      "independent_site_edit": "2026-12-09: evidence-first publication design informed by Our World in Data, with direct URL search and original Commonwealth content."
     },
     "journey.html": {
       "source_sha256": "cb1ad3f9ff322f9d6fb35935b408c1259255fd15bbb9f5eab88f98a80566d656",
@@ -305,10 +305,10 @@
     },
     "commonwealth-legal-findings.mjs": {
       "source_sha256": "3062b5ceb369d245eba3cbfaebb4ad035677991ca3c7f46706ad0229bea417f4",
-      "published_sha256": "81ea920974c5ccfdc69791ded40910a977c1f09e8b20c586d567d426849e8c11",
+      "published_sha256": "26304e7b23f55643fcbad90a5d6a859109f7c0626f97f4f4eb847bf68b8b214f",
       "source_repository": "d3lefts/commonwealth",
       "provenance_scope": "Original local explorer",
-      "independent_site_edit": "2026-12-09: normalized citation search, exact-ID shard lookup, accessible loading and empty states."
+      "independent_site_edit": "2026-12-09: evidence-first publication design informed by Our World in Data, with direct URL search and original Commonwealth content."
     },
     "commonwealth-legal-findings-data.mjs": {
       "source_sha256": "a38dc358116b2619bbfc25de1a118e7c6a96ca75abcefafb0b22af02a614fb45",
@@ -10758,8 +10758,8 @@
       "source_sha256": "12b36b3d5ee62dc59b0f86fad8eeadec68f18e31f0858689872f91742ef85942",
       "source_repository": "d3lefts/commonwealth",
       "provenance_scope": "Original Commonwealth product visual system",
-      "published_sha256": "6fa48d06f364c622b572e730c992ca11133fa7a4676837044bf9155ed0f97cb7",
-      "independent_site_edit": "2026-12-09: unified civic navigation and interaction design; source provenance retained."
+      "published_sha256": "10fb4141b682b13eae27d9e83ee5791f6d2d36cc866cf0d5c4168bfc974209dc",
+      "independent_site_edit": "2026-12-09: evidence-first publication design informed by Our World in Data, with direct URL search and original Commonwealth content."
     }
   },
   "format": "commonwealth-static-release/v1",
