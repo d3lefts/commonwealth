@@ -1,5 +1,6 @@
 /* Commonwealth OS v1.2 — pure, fictional and nonbinding participation engine.
    NO institution, public source or member identity is authenticated here. */
+import {metricPlan,assess,replayEvidence,decisionRecord} from "../decision-record.mjs";
 export const INSTITUTIONS=Object.freeze({
  UAH:{label:'University student government · fictional',budget:50000,unit:'demo credits'},
  HOA:{label:'Residential association · fictional',budget:25000,unit:'demo credits'},
@@ -38,6 +39,14 @@ export function validateBoard(board){
  const ids=new Set();
  for(const p of board.proposals){
   if(ids.has(p.id)||!INSTITUTIONS[p.institution]||!STATUS.includes(p.stage)||!Number.isSafeInteger(p.revision)||p.revision<1||p.sourceStatus!=='FICTIONAL_UNVERIFIED')throw Error('Invalid proposal fixture');
+  for(const k of ["learningPlans","observations","modelEvidence"])if(p[k]!==undefined&&!Array.isArray(p[k]))throw Error("Invalid learning record");
+  const plans=p.learningPlans||[],obs=p.observations||[],attachments=p.modelEvidence||[];
+  const validRevision=r=>Number.isSafeInteger(r)&&r>=1&&r<=p.revision;
+  if(new Set(plans.map(x=>x.revision)).size!==plans.length||new Set(obs.map(x=>x.revision)).size!==obs.length)throw Error("Duplicate learning revision");
+  for(const x of plans){if(!validRevision(x.revision)||JSON.stringify(metricPlan(x,x.revision))!==JSON.stringify(x))throw Error("Invalid predecision plan");}
+  for(const x of obs){const plan=plans.find(y=>y.revision===x.revision);if(!validRevision(x.revision)||!plan||JSON.stringify(assess(plan,x))!==JSON.stringify(x))throw Error("Invalid observation");}
+  for(const x of attachments){if(!validRevision(x.revision)||!clean(x.relation,12,400))throw Error("Invalid evidence relation");/* Full replay occurs at admission; the derived dossier remains unauthenticated. */if(x.record?.official!==false||x.record?.scope!=="SYNTHETIC_REFERENCE_MODEL_ONLY")throw Error("Invalid evidence scope");}
+  if(p.predecessor){const prev=board.proposals.find(y=>y.id===p.predecessor.id&&y.institution===p.institution);if(!prev||prev.id===p.id||!prev.observations?.some(x=>x.revision===p.predecessor.revision))throw Error("Invalid predecessor");}
   ids.add(p.id);if(p.events.some((e,i)=>e.sequence!==i+1||!e.demo))throw Error('Invalid demo event sequence');
   if(!Array.isArray(p.revisions)||p.revisions.length!==p.revision||p.revisions.some((r,i)=>r.revision!==i+1)||p.revisions[p.revision-1]?.text!==p.text)throw Error('Inconsistent immutable revision trail');
  }
@@ -56,6 +65,35 @@ export function transact(input,cmd){
  }
  const p=next.proposals.find(x=>x.id===cmd.id&&x.institution===institution);
  if(!p)return good(false,'Proposal not found in this institution',input);
+ // New commands are opt-in and revision-locked. They never convert model evidence into authority.
+ if(["ATTACH_MODEL","PLAN_LEARNING","OBSERVE_OUTCOME","FOLLOWUP"].includes(cmd.type)){
+  if(cmd.role!=="DEMO_STEWARD"||cmd.revision!==p.revision)return good(false,"Use the fictional steward and exact current revision",input);
+  const plans=p.learningPlans||[],observations=p.observations||[];
+  try{
+   if(cmd.type==="ATTACH_MODEL"){
+    if(!["OPEN","REVIEW"].includes(p.stage)||!clean(cmd.relation,12,400))throw Error("Attach a reference model before decision and explain its relevance.");
+    const record=replayEvidence(cmd.record);
+    if((p.modelEvidence||[]).some(x=>x.revision===p.revision&&JSON.stringify(x.record)===JSON.stringify(record)))throw Error("This model is already attached to the revision.");
+    (p.modelEvidence??=[]).push({revision:p.revision,relation:cmd.relation.trim(),record});event(p,"REFERENCE_MODEL_ATTACHED",record.title+" · reference only, not authority");
+   }else if(cmd.type==="PLAN_LEARNING"){
+    if(!["OPEN","REVIEW"].includes(p.stage)||plans.some(x=>x.revision===p.revision))throw Error("The metric plan must be set once, before the decision, for this revision.");
+    (p.learningPlans??=[]).push(metricPlan(cmd,p.revision));event(p,"LEARNING_PLAN_RECORDED","Predecision metric and target fixed for revision "+p.revision);
+   }else if(cmd.type==="OBSERVE_OUTCOME"){
+    if(p.stage!=="COMPLETED"||p.progress!==100||observations.some(x=>x.revision===p.revision))throw Error("A completed fictional implementation and one observation per revision are required.");
+    const plan=plans.find(x=>x.revision===p.revision);
+    (p.observations??=[]).push(assess(plan,cmd));event(p,"OUTCOME_OBSERVED","Fictional result compared with predecision target; no causal conclusion");
+   }else{
+    const observation=observations.find(x=>x.revision===p.revision);
+    if(p.stage!=="COMPLETED"||!observation||!clean(cmd.title,10,110)||!clean(cmd.text,30,600))throw Error("An evaluated completed proposal and valid successor draft are required.");
+    const created=transact(next,{type:"CREATE",institution,title:cmd.title,text:cmd.text});
+    if(!created.ok)return good(false,created.reason,input);
+    const child=created.board.proposals[0];
+    child.predecessor={id:p.id,revision:p.revision};event(child,"LEARNED_FROM",p.id+" · revision "+p.revision);
+    validateBoard(created.board);return good(true,"Follow-up draft linked to the evaluated predecessor; no preferences copied",created.board);
+   }
+   validateBoard(next);return good(true,"Fictional decision evidence updated locally",next);
+  }catch(e){return good(false,e.message,input);}
+ }
  if(cmd.type==='COMMENT'){
   if(!['OPEN','REVIEW'].includes(p.stage))return good(false,'Discussion is closed in this example',input);
   if(!clean(cmd.text,10,500)||!['SUPPORT','QUESTION','CONCERN'].includes(cmd.stance))return good(false,'A 10–500 character contribution and stance are required',input);
@@ -81,7 +119,7 @@ export function transact(input,cmd){
  }
  if(cmd.type==='REVIEW_AMEND'){
   const a=p.amendments.find(x=>x.id===cmd.amendmentId&&x.status==='PENDING');
-  if(!a||cmd.role!=='DEMO_STEWARD'||!['ACCEPT','DECLINE'].includes(cmd.decision)||!clean(cmd.reason,12,400))return good(false,'Demo steward review and a 12–400 character reason are required',input);
+  if(!['OPEN','REVIEW'].includes(p.stage)||!a||cmd.role!=='DEMO_STEWARD'||!['ACCEPT','DECLINE'].includes(cmd.decision)||!clean(cmd.reason,12,400))return good(false,'Demo steward review and a 12–400 character reason are required',input);
   if(cmd.decision==='ACCEPT'){
    if(a.fromRevision!==p.revision)return good(false,'Stale amendment does not target current revision',input);
    a.status='ACCEPTED';a.reviewReason=cmd.reason.trim();p.text=a.text;p.revision++;p.revisions.push({revision:p.revision,text:p.text,reason:'Accepted fictional amendment '+a.id+' · '+cmd.reason.trim()});p.stage='OPEN';p.response=null;p.progress=0;p.milestones=[];
@@ -119,5 +157,5 @@ export function budgetSlate(institution,selected){
  return {mode:'SYNTHETIC_ONLY',institution,limit:INSTITUTIONS[institution].budget,selected:[...selected],total,remaining:INSTITUTIONS[institution].budget-total,feasible:total<=INSTITUTIONS[institution].budget,authority:'NONE',funding:'NOT_ALLOCATED'};
 }
 export function publicDossier(p){
- return {kind:'COMMONWEALTH_SYNTHETIC_DOSSIER_V1',id:p.id,title:p.title,institution:p.institution,text:p.text,revision:p.revision,stage:p.stage,source:p.source,sourceStatus:p.sourceStatus,response:p.response,revisions:clone(p.revisions),milestones:clone(p.milestones),events:clone(p.events),commentCount:p.comments.length,answeredCount:p.comments.filter(x=>x.status==='ANSWERED_IN_SIMULATION').length,unansweredCount:p.comments.filter(x=>x.status!=='ANSWERED_IN_SIMULATION').length,amendmentCount:p.amendments.length,official:false,verifiedSource:false,recordCompleteness:'NOT_ASSESSED',warnings:['No real vote, institution response, public release or government source.','Local browser data is mutable and unauthenticated; this dossier is not an issued or verified Warrant.']};
+ return {kind:'COMMONWEALTH_SYNTHETIC_DOSSIER_V1',id:p.id,title:p.title,institution:p.institution,text:p.text,revision:p.revision,stage:p.stage,source:p.source,sourceStatus:p.sourceStatus,response:p.response,revisions:clone(p.revisions),milestones:clone(p.milestones),events:clone(p.events),commentCount:p.comments.length,answeredCount:p.comments.filter(x=>x.status==='ANSWERED_IN_SIMULATION').length,unansweredCount:p.comments.filter(x=>x.status!=='ANSWERED_IN_SIMULATION').length,amendmentCount:p.amendments.length,official:false,verifiedSource:false,recordCompleteness:'NOT_ASSESSED',decisionRecord:decisionRecord(p),warnings:['No real vote, institution response, public release or government source.','Local browser data is mutable and unauthenticated; this dossier is not an issued or verified Warrant.']};
 }

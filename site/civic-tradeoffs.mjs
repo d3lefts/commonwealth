@@ -1,6 +1,8 @@
 "use strict";
 import {MODEL,evaluatePlan,decisionWarrant,money,receipt,exportedPlan} from "./civic-tradeoffs-core.mjs";
 
+import {modelEvidence} from "./decision-record.mjs";
+import {downloadModel} from "./decision-record-ui.mjs";
 /* No network, cookies, browser storage, analytics or public submissions. */
 const byId=id=>document.getElementById(id);
 const selected=new Set();
@@ -174,3 +176,5 @@ byId("download-plan").addEventListener("click",()=>{
   actionMessage.textContent="JSON scenario generated locally. No government submission occurred.";
 });
 render();
+
+byId("cw-budget-model-export").addEventListener("click",()=>downloadModel(modelEvidence("budget",currentPlan())));

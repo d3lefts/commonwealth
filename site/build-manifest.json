@@ -54,9 +54,9 @@
       "source_sha256": "c7c3bb33e3eaf18a9b5bc2cc947c4ad4de5d5d2629ceb5c30ac39e69faab5209"
     },
     "commonwealth-browser/app.mjs": {
-      "published_sha256": "09324f7da6a7f349efe13845dc9668138e007c6962823e3fb21802411bc52151",
+      "published_sha256": "af8ae6c8b1f93642aeb83d6981c05664084919b473556ea3a6607231aa999b23",
       "source_sha256": "bd7aa24df595d677d0080122205cdd6b46683af99b61607f39fedb85f2f6b049",
-      "independent_site_edit": "2026-11-22: scoped Warrant language, living-voter trade-off bridge, exact replay and privacy boundaries; historical origin SHA retained where applicable."
+      "independent_site_edit": "2026-12-09: shared revision-scoped decision evidence and learning lifecycle; synthetic scope only."
     },
     "commonwealth-browser/core.mjs": {
       "published_sha256": "417f40b6607c1f7ea84861e8103a1d9d98a5d64d011d2964a54500d1e892423a",
@@ -75,14 +75,14 @@
       "source_sha256": "0ae25a20b94bd1db5148762698c7926c93b035989d4d739ecdb99bb0c56e547b"
     },
     "commonwealth-browser/index.html": {
-      "published_sha256": "b53b3374df0004b15212eeecf8ead1c7544d03e3582e04c7ac33f5744035db20",
+      "published_sha256": "8759080dc041f40c1b23f4ae2f5e79e87d4f64263ce38d698223c1cec13fb027",
       "source_sha256": "f901dc38a02553145915438092f3e79599ef388ba9603921cc6b856662396baa",
-      "independent_site_edit": "2026-12-09: unified civic navigation and interaction design; source provenance retained."
+      "independent_site_edit": "2026-12-09: shared revision-scoped decision evidence and learning lifecycle; synthetic scope only."
     },
     "commonwealth-browser/participation-core.mjs": {
-      "published_sha256": "42087d37826bcfc3f3e3125a80c7ab900a9bbf673efc7fbe876c4ccf58220ea9",
+      "published_sha256": "185c0a8abe1beb16e0d2c7e44b00907b4039b0b7df5ddd74242dfc81ce19b8e5",
       "source_sha256": "2d32f8bfa745601886805aa42cff6ce91c0d9b522acf11942fd224444c4dfc45",
-      "independent_site_edit": "2026-11-22: scoped Warrant language, living-voter trade-off bridge, exact replay and privacy boundaries; historical origin SHA retained where applicable."
+      "independent_site_edit": "2026-12-09: shared revision-scoped decision evidence and learning lifecycle; synthetic scope only."
     },
     "commonwealth-browser/participation-section.html": {
       "published_sha256": "ce9c0a17b0923a0024379a3ed454c205542070a2b88963880b1655151fe81cf1",
@@ -90,9 +90,9 @@
       "independent_site_edit": "2026-12-07: coherent representative-first Commonwealth product narrative; scoped status and actual federal corpus coverage."
     },
     "commonwealth-browser/participation-ui.mjs": {
-      "published_sha256": "9214332785e3dd4c1e1a8d63653e15b7fb35dfe566ca0a888c3d6804a0122dcc",
+      "published_sha256": "41bb1b0503c011e46ac4cde5a8aafbf50993f3130ddda9697379ba855a3856c7",
       "source_sha256": "302908b45772043a394357af9a345ed1eba5ef29867e9d0a963090a389aeb66b",
-      "independent_site_edit": "2026-11-22: scoped Warrant language, living-voter trade-off bridge, exact replay and privacy boundaries; historical origin SHA retained where applicable."
+      "independent_site_edit": "2026-12-09: shared revision-scoped decision evidence and learning lifecycle; synthetic scope only."
     },
     "commonwealth-browser/participation.css": {
       "published_sha256": "f02693f21694683ff89048a5bc49e8ff7090108da7f9088b80770c6a7f793215",
@@ -190,16 +190,16 @@
       "source_sha256": "d50a769ae69fab83db927b07779fb38b952d7556760168dba9a8f28ca4257a7f"
     },
     "commonwealth.html": {
-      "published_sha256": "b21a5256408954b38859259a6df0c06a4f93e3730921455b27446c640d8e5a2d",
+      "published_sha256": "5f99065178c103643a8c7c6a83c1102d64ab5014eafd7b06f39593f768e51543",
       "source_sha256": "be7cab3eb313c0e1daa6fc356eaaaf940eb61f846c4f56c0f2a642b760c5af82",
-      "independent_site_edit": "2026-12-09: Federal-era editorial identity and original thirteen-star folio mark; existing content and interactive behavior retained."
+      "independent_site_edit": "2026-12-09: shared revision-scoped decision evidence and learning lifecycle; synthetic scope only."
     },
     "index.html": {
       "source_sha256": "5acb3fdf39076b76626e31975fbbb32bddf78c5e8acd83d7d5230a0a46dc6dac",
-      "published_sha256": "b21a5256408954b38859259a6df0c06a4f93e3730921455b27446c640d8e5a2d",
+      "published_sha256": "5f99065178c103643a8c7c6a83c1102d64ab5014eafd7b06f39593f768e51543",
       "source_repository": "d3lefts/commonwealth",
       "provenance_scope": "independent product-owned asset; not part of historical NIGHTFALL source commit",
-      "independent_site_edit": "2026-12-09: Federal-era editorial identity and original thirteen-star folio mark; existing content and interactive behavior retained."
+      "independent_site_edit": "2026-12-09: shared revision-scoped decision evidence and learning lifecycle; synthetic scope only."
     },
     "journey.html": {
       "source_sha256": "cb1ad3f9ff322f9d6fb35935b408c1259255fd15bbb9f5eab88f98a80566d656",
@@ -237,11 +237,11 @@
     },
     "commonwealth-warrant.html": {
       "source_sha256": "b3e331a474c6b911a4881472eacc53db1167f1bd9574bd3ee82d00d45384bf75",
-      "published_sha256": "054659e59193965c9a678bf2dbe55d51bbc60905d73c41bb63f508d73fd9dd38",
+      "published_sha256": "9d3b3119680f45b3cca19e2f899ee962bb89c2328d5f418a1554e7b9c92df52e",
       "source_repository": "d3lefts/d3lefts",
       "source_ref": "1eac242d5b6250b50ee4d0d05e8e38aaadf08ca9",
       "provenance_scope": "Fictional Warrant legal-evidence interface, independently released by Commonwealth",
-      "independent_site_edit": "2026-12-09: unified civic navigation and interaction design; source provenance retained."
+      "independent_site_edit": "2026-12-09: shared revision-scoped decision evidence and learning lifecycle; synthetic scope only."
     },
     "commonwealth-warrant.css": {
       "source_sha256": "7ef02ca1ba4f87a84fbf9810c04db1993cd4ea0efa28cb83082d2c241fc05205",
@@ -259,11 +259,11 @@
       "provenance_scope": "Fictional Warrant legal-evidence interface, independently released by Commonwealth"
     },
     "civic-tradeoffs.html": {
-      "published_sha256": "2c2450f3626c52fb60eea47b020ec845579d65bb0968df06445bf58b3311f6cd",
+      "published_sha256": "5756b7377978b09d05c4bf52d962e9a42bbeb4c300fe1c8167f1edc0e5d88602",
       "source_sha256": "2edacdc4174c4b7cbd559dac22124857758e0ab1e614b33ba4b07ecbeff73fd9",
       "source_repository": "d3lefts/commonwealth",
       "provenance_scope": "Original synthetic Commonwealth Civic Trade-off Lab; external site contributed interaction concepts only, no copied code or media.",
-      "independent_site_edit": "2026-12-09: unified civic navigation and interaction design; source provenance retained."
+      "independent_site_edit": "2026-12-09: shared revision-scoped decision evidence and learning lifecycle; synthetic scope only."
     },
     "civic-tradeoffs.css": {
       "published_sha256": "4f52d0e9c67a0bc7b51375812432565d736d0abc7cc859144d1c028a1872116f",
@@ -273,11 +273,11 @@
       "independent_site_edit": "2026-11-22: scoped Warrant language, living-voter trade-off bridge, exact replay and privacy boundaries; historical origin SHA retained where applicable."
     },
     "civic-tradeoffs.mjs": {
-      "published_sha256": "dd6eee2873aa23fb94b5ef728f9a0cee2510394949e66e5a3a92c7e65ab94351",
+      "published_sha256": "193194e3346f58ba5ce385d5a0b5dfa6ca6682fd9734be45c5f4c3af8ca53480",
       "source_sha256": "2a744d00670f9d971420b1e4c2975dad11a8fbfd20c33563e7b3126f1dfe8202",
       "source_repository": "d3lefts/commonwealth",
       "provenance_scope": "Original synthetic Commonwealth Civic Trade-off Lab; external site contributed interaction concepts only, no copied code or media.",
-      "independent_site_edit": "2026-11-22: scoped Warrant language, living-voter trade-off bridge, exact replay and privacy boundaries; historical origin SHA retained where applicable."
+      "independent_site_edit": "2026-12-09: shared revision-scoped decision evidence and learning lifecycle; synthetic scope only."
     },
     "civic-tradeoffs-core.mjs": {
       "published_sha256": "e22b47d31af799627953c87bb5b91f9d149cd5964d6b1296bb4a9492caf1159c",
@@ -10759,8 +10759,23 @@
       "source_sha256": "12b36b3d5ee62dc59b0f86fad8eeadec68f18e31f0858689872f91742ef85942",
       "source_repository": "d3lefts/commonwealth",
       "provenance_scope": "Original Commonwealth product visual system",
-      "published_sha256": "faf6fac076757a7cf19dcfdddce6c7eb6472d5f755102ba9e0d224b28405fc91",
-      "independent_site_edit": "2026-12-09: Federal-era editorial identity and original thirteen-star folio mark; existing content and interactive behavior retained."
+      "published_sha256": "731c8c2ebec0cb48ba5446aa1f9de5fbf2b572a0397a3023bae2ba5e59458baa",
+      "independent_site_edit": "2026-12-09: shared revision-scoped decision evidence and learning lifecycle; synthetic scope only."
+    },
+    "decision-record.mjs": {
+      "source_sha256": null,
+      "published_sha256": "fd7f760e3bae50bc7b769a8c2da9697c9f24082ac38d8b3073eb64697eda99a6",
+      "independent_site_edit": "2026-12-09: shared revision-scoped decision evidence and learning lifecycle; synthetic scope only."
+    },
+    "decision-record-ui.mjs": {
+      "source_sha256": null,
+      "published_sha256": "523a131548dd6077916ad490e3957bfb1c6188bcc4a3bc392403fba0d5996ae3",
+      "independent_site_edit": "2026-12-09: shared revision-scoped decision evidence and learning lifecycle; synthetic scope only."
+    },
+    "decision-rule-export.mjs": {
+      "source_sha256": null,
+      "published_sha256": "a766858fea9ddb958795cb962ad76d26c52b2315af4aff241f714760483ca784",
+      "independent_site_edit": "2026-12-09: shared revision-scoped decision evidence and learning lifecycle; synthetic scope only."
     }
   },
   "format": "commonwealth-static-release/v1",
