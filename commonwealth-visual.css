@@ -196,7 +196,7 @@ body.cw-visual-browser{background:#142844;color:#f6f5ef}
 .cw-visual-browser .cwexp-top h1{font-family:var(--cw2-serif);font-weight:400;letter-spacing:-.04em}
 .cw-visual-browser .cwexp-panel,.cw-visual-browser .cwexp-story,.cw-visual-browser .cwexp-group{border-radius:10px}
 .cw-visual-browser .panel,.cw-visual-browser .cwui-card,.cw-visual-browser .cwui-source-card,.cw-visual-browser .cwui-section{border-radius:12px;box-shadow:none}
-.cw-visual-browser .panel{background:#25415e;border-color:#59718b}
+.cw-visual-browser .panel{background:#1e344e;border-color:#59718b}
 .cw-visual-browser #run,.cw-visual-browser #download{background:var(--cw2-mint);color:var(--cw2-ink)}
 .cw-visual-browser .cwexp-switcher button,.cw-visual-browser .cwexp-options button,.cw-visual-browser .cwexp-stepnav button{min-height:44px;border-radius:7px}
 body.cw-visual-voter{--bg:#142844;--s1:#203b5a;--s2:#2c4969;--line:#59718b;--text:#f6f5ef;--muted:#ccd9e8;--mint:#d1e1f2;--mint2:#345b86;--gold:#ead7b0;--r:12px;background:#142844}
