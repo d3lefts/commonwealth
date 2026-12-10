@@ -190,13 +190,13 @@
       "source_sha256": "d50a769ae69fab83db927b07779fb38b952d7556760168dba9a8f28ca4257a7f"
     },
     "commonwealth.html": {
-      "published_sha256": "5f99065178c103643a8c7c6a83c1102d64ab5014eafd7b06f39593f768e51543",
+      "published_sha256": "76fec9fee05fe7dfa7647770c23165f9851d706871ac0c06d96da8aaed25e882",
       "source_sha256": "be7cab3eb313c0e1daa6fc356eaaaf940eb61f846c4f56c0f2a642b760c5af82",
       "independent_site_edit": "2026-12-09: shared revision-scoped decision evidence and learning lifecycle; synthetic scope only."
     },
     "index.html": {
       "source_sha256": "5acb3fdf39076b76626e31975fbbb32bddf78c5e8acd83d7d5230a0a46dc6dac",
-      "published_sha256": "5f99065178c103643a8c7c6a83c1102d64ab5014eafd7b06f39593f768e51543",
+      "published_sha256": "76fec9fee05fe7dfa7647770c23165f9851d706871ac0c06d96da8aaed25e882",
       "source_repository": "d3lefts/commonwealth",
       "provenance_scope": "independent product-owned asset; not part of historical NIGHTFALL source commit",
       "independent_site_edit": "2026-12-09: shared revision-scoped decision evidence and learning lifecycle; synthetic scope only."
@@ -10759,7 +10759,7 @@
       "source_sha256": "12b36b3d5ee62dc59b0f86fad8eeadec68f18e31f0858689872f91742ef85942",
       "source_repository": "d3lefts/commonwealth",
       "provenance_scope": "Original Commonwealth product visual system",
-      "published_sha256": "731c8c2ebec0cb48ba5446aa1f9de5fbf2b572a0397a3023bae2ba5e59458baa",
+      "published_sha256": "5be708ae1e428e6e6fd51bc70f6817cd85afe7c0c6c044cf62d1a592b0890a6a",
       "independent_site_edit": "2026-12-09: shared revision-scoped decision evidence and learning lifecycle; synthetic scope only."
     },
     "decision-record.mjs": {
