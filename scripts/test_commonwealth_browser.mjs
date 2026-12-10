@@ -38,7 +38,7 @@ try{
         errors.push("HTTP "+response.status()+" "+response.url());
     });
     const journeys=[
-      ["index.html","Self-government, made workable"],
+      ["index.html","A blueprint for self-governance"],
       ["commonwealth-os.html","Commonwealth"],
       ["commonwealth-intelligence.html","Commonwealth"],
       ["commonwealth-browser/index.html","Commonwealth"],
@@ -60,17 +60,17 @@ try{
       await page.waitForTimeout(200);
     }
     await page.goto(origin+"index.html",{waitUntil:"load"});
-    assert.match(await page.locator("h1").innerText(),/Self-government,\s*made workable/);
-    assert.match(await page.locator(".cw-intro").innerText(),/65,288/);
-    assert.equal(await page.locator(".cw2-product-map a").count(),4);
-    assert.equal(await page.locator(".cw3-evidence-card").isVisible(),true);
-    assert.equal(await page.locator(".cw3-trace li").count(),4);
-    assert.equal(await page.locator(".cw3-evidence-card a").getAttribute("href"),"commonwealth-warrant.html#finding=eb43df64fbc3");
+    assert.match(await page.locator("h1").innerText(),/A blueprint for self-governance/);
+    assert.equal(await page.locator(".pub-chart-rows>div").count(),5);
+    assert.match(await page.locator(".pub-hero-links").innerText(),/65,288/);
     assert.equal(await page.locator("main iframe").count(),0,"Homepage must not preload entire demos");
-    // Homepage-only assertions must run before navigating to the law explorer.
-    assert.match(await page.locator("#legislative-workbench").innerText(),/Representatives propose.*administrators maintain/s);
-    assert.ok(await page.evaluate(()=>document.getElementById("legislative-workbench").compareDocumentPosition(document.getElementById("living-voter")) & Node.DOCUMENT_POSITION_FOLLOWING),"Representative workspace must precede Living Voter on homepage");
+    assert.equal(await page.locator('a[href="commonwealth-warrant.html#finding=eb43df64fbc3"]').count(),1);
+    assert.ok(await page.evaluate(()=>document.getElementById("legislative-workbench").compareDocumentPosition(document.getElementById("living-voter")) & Node.DOCUMENT_POSITION_FOLLOWING));
     await page.screenshot({path:"browser-artifacts/commonwealth-independent-home-"+width+".png"});
+    await page.locator("#pub-query").fill("EB43DF64FBC3");
+    await page.locator(".pub-search button").click();
+    await page.waitForFunction(()=>document.getElementById("cw-find-count")?.textContent.includes("1 matching imported records"));
+    assert.equal(await page.locator(".cw-finding-permalink").getAttribute("href"),"#finding=eb43df64fbc3");
     await page.goto(origin+"commonwealth-warrant.html",{waitUntil:"load"});
     assert.match(await page.locator(".cw2-law-summary").innerText(),/65,288/);
     assert.equal(await page.locator(".cw2-law-search").isVisible(),true);

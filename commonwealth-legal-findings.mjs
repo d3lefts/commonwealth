@@ -141,6 +141,15 @@ if(typeof document!=="undefined"){
  q.addEventListener("keydown",e=>{if(e.key==="Enter"){e.preventDefault();startSearch();}});
  prev.addEventListener("click",()=>{page--;render();});next.addEventListener("click",()=>{page++;render();});
  function routeFinding(){if(currentFinding()){openFinding();root.scrollIntoView({block:"start"});}else if(location.hash.startsWith("#finding=")){++sequence;list.replaceChildren();list.setAttribute("aria-busy","false");prev.disabled=next.disabled=true;count.textContent="Invalid finding link. Search by citation or ID.";root.scrollIntoView({block:"start"});}}
- window.addEventListener("hashchange",routeFinding);routeFinding();
+ window.addEventListener("hashchange",routeFinding);
+ const params=new URLSearchParams(location.search);
+ if(location.hash.startsWith("#finding=")){routeFinding();}
+ else if(params.has("q")||params.has("basis")||params.has("family")){
+  q.value=(params.get("q")||"").slice(0,500);
+  const wantedBasis=params.get("basis")||"",wantedFamily=params.get("family")||"";
+  if(Object.hasOwn(labels,wantedBasis))basis.value=wantedBasis;
+  if(families.includes(wantedFamily))family.value=wantedFamily;
+  render();
+ }
  }
 }
