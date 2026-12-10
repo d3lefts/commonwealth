@@ -547,3 +547,15 @@ body.cw-warrant .cw4-local{color:#2c5c86}
 @media(max-width:950px){.cw4-nav{background:#17324e}.cw4-header-inner{width:calc(100% - 36px)}.cw4-brand strong{font-size:17px}.cw-publication .pub-feature-grid{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr)}.cw-publication .pub-sidebar{grid-column:1/-1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 22px}.cw-publication .pub-sidebar h3{grid-column:1/-1}.cw-publication .pub-topic-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:620px){.cw-publication .pub-wrap{width:calc(100% - 32px)}.cw-publication .pub-topics .pub-wrap{gap:5px;padding-block:7px}.cw-publication .pub-topics .pub-wrap>span{margin-right:3px}.cw-publication .pub-topics a{font-size:11px;padding:5px 9px;min-height:32px}.cw-publication .pub-hero{padding:29px 0 23px}.cw-publication .pub-hero h1{font-size:36px;max-width:340px}.cw-publication .pub-hero p{font-size:14px;margin-bottom:17px}.cw-publication .pub-search input{font-size:14px;padding:12px 10px}.cw-publication .pub-search button{width:48px}.cw-publication .pub-hero-links{gap:0 9px}.cw-publication .pub-feature-grid,.cw-publication .pub-data-grid,.cw-publication .pub-about{grid-template-columns:minmax(0,1fr)}.cw-publication .pub-section-label{align-items:center}.cw-publication .pub-section-label h2{font-size:23px}.cw-publication .pub-section-label>a{font-size:11px}.cw-publication .pub-sidebar{grid-template-columns:minmax(0,1fr)}.cw-publication .pub-data-section,.cw-publication .pub-browse,.cw-publication .pub-about{margin-top:30px}.cw-publication .pub-topic-grid{gap:20px 15px;padding:16px}.cw-publication .pub-topic-grid h3{font-size:18px}.cw-publication .pub-topic-grid a{font-size:13px}.cw-publication .pub-about{gap:16px}.cw-publication .pub-chart-axis{font-size:8px}}
 @media(max-width:360px){.cw-publication .pub-chart{padding-inline:10px}.cw-publication .pub-chart-rows>div{grid-template-columns:66px minmax(0,1fr) 45px;font-size:10px}.cw-publication .pub-chart-axis{margin-left:72px;margin-right:51px}.cw-publication .pub-topic-grid{grid-template-columns:minmax(0,1fr)}}
+
+/* Exact tick positions for a zero-based chart with a 33,991 maximum. */
+.cw-publication .pub-chart-axis{display:grid;grid-template-columns:repeat(3,29.41955%) minmax(0,1fr);gap:0}
+.cw-publication .pub-chart-axis span{white-space:nowrap;justify-self:start;transform:translateX(-50%)}
+.cw-publication .pub-chart-axis span:first-child{transform:none}
+.cw-publication .pub-chart-rows i{background-size:29.41955% 100%}
+@media(max-width:620px){
+ .cw-publication .pub-topics .pub-wrap{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:thin;scrollbar-color:#a5b8c9 transparent;gap:7px;padding-block:9px;scroll-padding-inline:8px}
+ .cw-publication .pub-topics .pub-wrap>span,.cw-publication .pub-topics a{flex:none;white-space:nowrap}
+ .cw-publication .pub-topics a{min-height:36px}
+ .cw-publication .pub-hero h1{font-size:clamp(30px,8.7vw,36px)}
+}
