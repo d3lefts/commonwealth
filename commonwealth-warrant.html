@@ -20,6 +20,7 @@
 <script type="module" src="commonwealth-legal-findings.mjs"></script>
 <title>Law and evidence — Commonwealth</title>
 <link rel="stylesheet" href="commonwealth-visual.css">
+<script type="module" src="decision-rule-export.mjs"></script>
 </head>
 <body class="cw-warrant">
 <a class="skip" href="#main">Skip to the evidence record</a>
@@ -97,7 +98,7 @@
   </div>
   <div class="cw-warrant-board">
     <div class="cw-warrant-view">
-      <h3>Explore the two rule versions</h3>
+      <h3>Explore the two rule versions</h3><p><button type="button" class="cw-warrant-primary" id="cw-rule-model-export">Download reference model for selected rule</button></p>
       <p><label for="cw-stress-date">Example effective date</label> <select id="cw-stress-date"><option value="2026-12-31">December 31, 2026 — v1</option><option value="2027-01-01">January 1, 2027 — v2</option></select></p>
       <p><label for="cw-stress-income">Invented monthly earnings: <output id="cw-stress-income-label">$1000</output></label> <input id="cw-stress-income" type="range" min="0" max="1999" step="1" value="1000"></p>
       <p id="cw-stress-result" role="status" aria-live="polite">v1: earning one more dollar at $1,000 reduces modeled resources by $99.</p>

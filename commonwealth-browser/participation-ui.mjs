@@ -1,6 +1,7 @@
 /* Commonwealth OS participation & accountability workspace v1.2.
    All actions are voluntary, synthetic, in-memory and nonbinding. */
 import {INSTITUTIONS,STATUS,CHOICES,BUDGET_PROJECTS,MEETINGS,seededBoard,transact,budgetSlate,publicDossier,validateBoard} from './participation-core.mjs';
+import {decisionRecord} from "../decision-record.mjs";
 const byId=id=>document.getElementById(id);
 const element=(tag,cls,txt)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(txt!==undefined)n.textContent=String(txt);return n;};
 const append=(parent,...children)=>{parent.append(...children);return parent;};
@@ -54,6 +55,52 @@ function renderDirectory(){
  }
 }
 function field(id,title,tag='input'){const wrap=element('div','cwpart-field');const lab=element('label','',title);lab.htmlFor=id;const input=element(tag,'');input.id=id;if(tag==='textarea')input.rows=3;append(wrap,lab,input);return wrap;}
+function renderLearning(panel,p){
+ const record=decisionRecord(p),learning=record.learning;
+ const box=element("section","cwpart-subsection cw-learning");
+ box.append(element("h4","","Decision record · evidence to institutional learning"),message("Every item belongs to the exact proposal revision. Reference models and fictional outcomes do not establish actual authority or causality."));
+ const stages=element("dl","cw-learning-stages");
+ for(const s of record.stages){append(stages,append(element("div",""),element("dt","",s.name),element("dd","",s.status.replaceAll("_"," ")+" · "+s.detail)));}
+ box.append(stages);
+ if(learning.predecessor){
+  box.append(message("Learned from "+learning.predecessor.id+" · revision "+learning.predecessor.revision));
+  box.append(button("Inspect predecessor",()=>{selected=learning.predecessor.id;renderDirectory();renderDetail();},{secondary:true}));
+ }
+ if(learning.plan){const x=learning.plan;box.append(message("Predecision target: "+x.metric+" · baseline "+x.baseline+" "+x.unit+" · "+(x.comparator==="AT_LEAST"?"at least ":"at most ")+x.target+" "+x.unit+". Method: "+x.method));}
+ if(learning.observation){const x=learning.observation;box.append(message("Fictional observation: "+x.actual+" · change "+x.change+" · target "+(x.targetMet?"met":"missed")+". Source: "+x.source+". Lesson: "+x.lesson));}
+ for(const x of record.evidence){box.append(append(element("details","cwpart-amend"),element("summary","",x.record.title+" · replayed reference model"),element("p","",x.relation),element("p","",x.record.limit),element("pre","cw-learning-json",JSON.stringify(x.record.result,null,2))));}
+ const old=record.history.plans.filter(x=>x.revision!==p.revision).length+record.history.evidence.filter(x=>x.revision!==p.revision).length;
+ if(old)box.append(message(old+" historical plan/reference record(s) retained in the export, not carried into this revision."));
+ if(mode==="STEWARD"&&!backend){
+  const command=(type,fields)=>apply({type,id:p.id,revision:p.revision,role:"DEMO_STEWARD",...fields});
+  const input=(id,title,type="text")=>{const f=field(id,title);f.querySelector("input").type=type;box.append(f);return f.querySelector("input");};
+  if(["OPEN","REVIEW"].includes(p.stage)){
+   box.append(element("h5","","Attach a replayable reference model"));
+   const file=input("cw-learning-file","Download a model from the budget, rule or procedure tool, then choose its JSON file","file");file.accept=".json,application/json";
+   const relation=input("cw-learning-relation","Why is this reference model relevant? (12–400 characters)");
+   box.append(button("Attach model to this revision",async()=>{try{const f=file.files?.[0];if(!f||f.size>250000)throw Error("Choose a model JSON file no larger than 250 KB.");await command("ATTACH_MODEL",{record:JSON.parse(await f.text()),relation:relation.value});}catch(e){notice(e.message,"error");}},{secondary:true}));
+   const links=element("p","");for(const [href,label] of [["../civic-tradeoffs.html#plan-warrant","Budget model"],["../commonwealth-warrant.html#legislative-stress","Rule model"],["#cwui-assurance","Procedure model"]]){const a=element("a","",label);a.href=href;links.append(a,document.createTextNode(" · "));}box.append(links);
+   if(!learning.plan){
+    box.append(element("h5","","Set a success criterion before deciding"));
+    const metric=input("cw-learning-metric","Metric"),unit=input("cw-learning-unit","Unit"),baseline=input("cw-learning-baseline","Baseline (integer)","number"),target=input("cw-learning-target","Target (integer)","number"),method=input("cw-learning-method","Measurement method (12–400 characters)");
+    const direction=field("cw-learning-direction","Target direction","select");for(const [v,t] of [["AT_LEAST","At least"],["AT_MOST","At most"]]){const o=element("option","",t);o.value=v;direction.querySelector("select").append(o);}box.append(direction);
+    box.append(button("Fix predecision learning plan",()=>{if(baseline.value===""||target.value===""){notice("Enter baseline and target.","error");return;}command("PLAN_LEARNING",{metric:metric.value,unit:unit.value,baseline:Number(baseline.value),target:Number(target.value),method:method.value,comparator:direction.querySelector("select").value});}));
+   }
+  }
+  if(p.stage==="COMPLETED"&&learning.plan&&!learning.observation){
+   box.append(element("h5","","Compare a fictional observation with the target"));
+   const actual=input("cw-learning-actual","Observed value (integer)","number"),source=input("cw-learning-source","Fictional measurement source"),lesson=input("cw-learning-lesson","What should the institution learn?");
+   box.append(button("Record outcome and lesson",()=>{if(actual.value===""){notice("Enter an observed value.","error");return;}command("OBSERVE_OUTCOME",{actual:Number(actual.value),source:source.value,lesson:lesson.value});}));
+  }
+  if(p.stage==="COMPLETED"&&learning.observation){
+   box.append(element("h5","","Use this result in the next decision"));
+   const title=input("cw-learning-next-title","Follow-up proposal title"),text=input("cw-learning-next-text","Precise follow-up action (30–600 characters)");
+   box.append(button("Create linked follow-up",async()=>{if(await command("FOLLOWUP",{title:title.value,text:text.value})){selected=board.proposals[0].id;renderAll();}}));
+  }
+ }else if(backend){box.append(message("The new learning commands are available only in the static in-memory mode; local server migration is not implemented."));}
+ else box.append(message("Choose the fictional steward view to attach models, set targets and record outcomes."));
+ panel.append(box);
+}
 function renderDetail(){
  const panel=empty(byId('cwpart-detail'));const p=current();if(!p){panel.append(message('Select a proposal.'));return;}
  const header=element('div','cwpart-between');append(header,element('span','cwpart-meta',p.id+' · '+INSTITUTIONS[p.institution].label),element('span','cwpart-pill',p.stage.replaceAll('_',' ')));
@@ -67,6 +114,7 @@ function renderDetail(){
  const response=element('div','cwpart-response');append(response,element('strong','',p.response?'Institution response · '+p.response.decision:'Institutional response pending'),element('p','',p.response?.reason||'No simulated institution has issued a reasoned decision for this proposal. Feedback remains advisory.'));
  if(p.stage==='DECLINED')response.append(message('This fictional proposal was declined; the recorded rationale remains visible.'));
  panel.append(response);
+ renderLearning(panel,p);
  if(p.issueId){const link=button('Inspect related historical motions',()=>{
   const control=byId('cwui-issue-filter');if(control){control.value=p.issueId;control.dispatchEvent(new Event('change'));byId('cwui-representation')?.scrollIntoView({behavior:'smooth'});}else notice('Historical workspace is unavailable','error');
  },{secondary:true});panel.append(link);panel.append(message('This is a topic link only. It does not assert any actual official endorsed this proposal.'));}

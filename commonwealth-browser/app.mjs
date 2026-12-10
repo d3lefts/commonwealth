@@ -1,5 +1,7 @@
 import {profiles,syntheticCase,scenarios} from "./fixtures.mjs";
 import {evaluate} from "./core.mjs";
+import {modelEvidence} from "../decision-record.mjs";
+import {downloadModel} from "../decision-record-ui.mjs";
 const byId=(id)=>document.getElementById(id);
 let selected=profiles[0];
 let current=null;
@@ -84,3 +86,5 @@ byId("scenario").addEventListener("change",run);
 byId("run").addEventListener("click",run);
 byId("download").addEventListener("click",()=>{exportPassport().catch(()=>{alert("Export failed: WebCrypto requires a secure context, such as localhost or HTTPS.");});});
 render();
+
+byId("cw-procedure-model-export").addEventListener("click",()=>downloadModel(modelEvidence("procedure",{profileId:selected.id,scenario:byId("scenario").value})));

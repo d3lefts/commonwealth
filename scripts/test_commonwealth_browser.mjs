@@ -160,6 +160,51 @@ try{
     assert.equal(await page.evaluate(()=>localStorage.length+sessionStorage.length),0,
       "Trade-off lab must not persist preferences");
 
+    // Transfer actual model export to the existing participation workflow (no private stance).
+    await page.locator('[data-budget-option="parks"]').check();
+    await page.locator('input[name="lab-stance"][value="support"]').check();
+    const [modelFile]=await Promise.all([page.waitForEvent("download"),page.locator("#cw-budget-model-export").click()]);
+    const modelBytes=await readFile(await modelFile.path());
+    const exported=JSON.parse(modelBytes.toString("utf8"));
+    assert.equal(exported.result.covered,450000);
+    assert.equal(JSON.stringify(exported).includes('"stance"'),false);
+    await page.goto(origin+"commonwealth-browser/index.html#cwpart-app",{waitUntil:"load"});
+    await page.locator("#cwpart-role").selectOption("STEWARD");
+    await page.locator("#cw-learning-file").setInputFiles({name:"budget.json",mimeType:"application/json",buffer:modelBytes});
+    await page.locator("#cw-learning-relation").fill("Illustrative comparison of service and budget constraints.");
+    await page.getByRole("button",{name:"Attach model to this revision",exact:true}).click();
+    await page.waitForFunction(()=>document.querySelector(".cw-learning").textContent.includes("REFERENCE MODELS REPLAYED"));
+    await page.locator("#cw-learning-metric").fill("Passenger trips");
+    await page.locator("#cw-learning-unit").fill("trips");
+    await page.locator("#cw-learning-baseline").fill("40");
+    await page.locator("#cw-learning-target").fill("100");
+    await page.locator("#cw-learning-method").fill("Count trips using fictional weekly service logs.");
+    await page.getByRole("button",{name:"Fix predecision learning plan",exact:true}).click();
+    assert.match(await page.locator(".cw-learning").innerText(),/Predecision target: Passenger trips/);
+    const transition=async target=>{
+      await page.locator("#cwpart-target").selectOption(target);
+      await page.locator("#cwpart-decision-reason").fill("Fictional documented transition to "+target);
+      await page.getByRole("button",{name:"Record simulated institutional response",exact:true}).click();
+    };
+    await transition("REVIEW");await transition("ACCEPTED");await transition("IMPLEMENTING");
+    await page.locator("#cwpart-milestone-percent").fill("100");
+    await page.locator("#cwpart-milestone-text").fill("The fictional service trial has finished.");
+    await page.getByRole("button",{name:"Record fictional progress milestone",exact:true}).click();
+    await transition("COMPLETED");
+    await page.locator("#cw-learning-actual").fill("85");
+    await page.locator("#cw-learning-source").fill("Fictional end-of-trial log.");
+    await page.locator("#cw-learning-lesson").fill("Review the timetable because the target was missed.");
+    await page.getByRole("button",{name:"Record outcome and lesson",exact:true}).click();
+    assert.match(await page.locator(".cw-learning").innerText(),/target missed/);
+    await page.locator("#cw-learning-next-title").fill("Review trial schedule");
+    await page.locator("#cw-learning-next-text").fill("Compare two revised timetables in a subsequent fictional shuttle pilot.");
+    await page.getByRole("button",{name:"Create linked follow-up",exact:true}).click();
+    await page.waitForFunction(()=>document.querySelector(".cw-learning").textContent.includes("Learned from P-UAH-01"));
+    await page.getByRole("button",{name:"Inspect predecessor",exact:true}).click();
+    assert.match(await page.locator(".cw-learning").innerText(),/Fictional observation: 85/);
+    assert.equal(await page.evaluate(()=>localStorage.length+sessionStorage.length),0);
+    await page.screenshot({path:"browser-artifacts/commonwealth-independent-learning-"+width+".png",fullPage:false});
+
     // Public Warrant never promotes fictional evidence into legal authorization.
     await page.goto(origin+"commonwealth-warrant.html",{waitUntil:"load"});
     assert.equal(await page.locator("#warrant-case-status").innerText(),"ILLUSTRATIVE");
