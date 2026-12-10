@@ -45,8 +45,8 @@ export function validateBoard(board){
   if(new Set(plans.map(x=>x.revision)).size!==plans.length||new Set(obs.map(x=>x.revision)).size!==obs.length)throw Error("Duplicate learning revision");
   for(const x of plans){if(!validRevision(x.revision)||JSON.stringify(metricPlan(x,x.revision))!==JSON.stringify(x))throw Error("Invalid predecision plan");}
   for(const x of obs){const plan=plans.find(y=>y.revision===x.revision);if(!validRevision(x.revision)||!plan||JSON.stringify(assess(plan,x))!==JSON.stringify(x))throw Error("Invalid observation");}
-  for(const x of attachments){if(!validRevision(x.revision)||!clean(x.relation,12,400))throw Error("Invalid evidence relation");/* Full replay occurs at admission; the derived dossier remains unauthenticated. */if(x.record?.official!==false||x.record?.scope!=="SYNTHETIC_REFERENCE_MODEL_ONLY")throw Error("Invalid evidence scope");}
-  if(p.predecessor){const prev=board.proposals.find(y=>y.id===p.predecessor.id&&y.institution===p.institution);if(!prev||prev.id===p.id||!prev.observations?.some(x=>x.revision===p.predecessor.revision))throw Error("Invalid predecessor");}
+  for(const x of attachments){if(!validRevision(x.revision)||!clean(x.relation,12,400))throw Error("Invalid evidence relation");replayEvidence(x.record);}
+  if(p.predecessor){const prev=board.proposals.find(y=>y.id===p.predecessor.id&&y.institution===p.institution);if(!prev||prev.id===p.id||!prev.observations?.some(x=>x.revision===p.predecessor.revision))throw Error("Invalid predecessor");const seen=new Set([p.id]);let ancestor=prev;while(ancestor){if(seen.has(ancestor.id))throw Error("Cyclic learning lineage");seen.add(ancestor.id);ancestor=ancestor.predecessor?board.proposals.find(y=>y.id===ancestor.predecessor.id&&y.institution===ancestor.institution):null;}}
   ids.add(p.id);if(p.events.some((e,i)=>e.sequence!==i+1||!e.demo))throw Error('Invalid demo event sequence');
   if(!Array.isArray(p.revisions)||p.revisions.length!==p.revision||p.revisions.some((r,i)=>r.revision!==i+1)||p.revisions[p.revision-1]?.text!==p.text)throw Error('Inconsistent immutable revision trail');
  }
